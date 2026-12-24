@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f7fb" id="theme-color-meta" />
+    <title>AI Game Sniffer — AI-generated print &amp; play, with receipts</title>
+    <meta
+      name="description"
+      content="A public record of confirmed and suspected AI-generated print-and-play games: the tracker, the operators behind them, and the telltale signs — with evidence quoted from public listings."
+    />
+    <script>
+      (() => {
+        let savedTheme = null;
+        try {
+          savedTheme = localStorage.getItem("sniffer-theme");
+        } catch (error) {
+          // System appearance remains available when storage is blocked.
+        }
+        const theme =
+          savedTheme === "light" || savedTheme === "dark"
+            ? savedTheme
+            : window.matchMedia("(prefers-color-scheme: dark)").matches
+              ? "dark"
+              : "light";
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.style.colorScheme = theme;
+      })();
+    </script>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./styles.css?v=20261224" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="app-header">
+      <div class="header-inner">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path
+                d="M12 19.5c-1.3-1.5-5.4-4.7-5.4-8.3 0-2.9 2-5 4.3-5 .5 0 .8.15 1.1.4.3-.25.6-.4 1.1-.4 2.3 0 4.3 2.1 4.3 5 0 3.6-4.1 6.8-5.4 8.3z"
+                stroke="#2456b8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+              />
+              <path d="M19.6 9.2c1.1.5 1.6 1.5 1.3 2.5" stroke="#2456b8" stroke-width="1.7" stroke-linecap="round" />
+              <path d="M20.2 13.6c1 .35 1.45 1.2 1.2 2.2" stroke="#2456b8" stroke-width="1.7" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="brand-copy">
+            <strong>AI Game Sniffer</strong>
+            <span>AI-generated print &amp; play, with the receipts</span>
+          </span>
+        </div>
+
+        <div class="header-actions">
+          <details id="related-sites-menu" class="related-sites-menu">
+            <summary class="related-sites-trigger">
+              <svg class="related-sites-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="2" />
+                <rect x="14" y="3" width="7" height="7" rx="2" />
+                <rect x="3" y="14" width="7" height="7" rx="2" />
+                <rect x="14" y="14" width="7" height="7" rx="2" />
+              </svg>
+              <span class="related-sites-label-full">Related Sites</span>
+              <span class="related-sites-label-short">Sites</span>
+              <svg class="related-sites-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </summary>
+            <nav class="related-sites-panel" aria-label="Related print and play sites">
+              <a href="https://gonzhome.us" target="_blank" rel="noopener noreferrer">Gonzhome</a>
+              <a href="https://pnpfinder.com" target="_blank" rel="noopener noreferrer">PnPFinder</a>
+              <a href="https://pnpdaily.gonzhome.us" target="_blank" rel="noopener noreferrer">PnP Daily</a>
+              <a href="https://launchpad.gonzhome.us" target="_blank" rel="noopener noreferrer">PnP Launchpad</a>
+              <a href="https://pnptools.gonzhome.us" target="_blank" rel="noopener noreferrer">PnPTools</a>
+              <a href="https://prototyper.gonzhome.us" target="_blank" rel="noopener noreferrer">Card Prototyper</a>
+              <a href="https://formatter.gonzhome.us" target="_blank" rel="noopener noreferrer">Card Formatter</a>
+              <a href="https://boardsplitter.gonzhome.us" target="_blank" rel="noopener noreferrer">BoardSplitter</a>
+              <a href="https://geeklist.gonzhome.us" target="_blank" rel="noopener noreferrer">Geeklist Generator</a>
+              <a href="https://mgonzalvez.github.io/agent-decker/" target="_blank" rel="noopener noreferrer">Agent Decker</a>
+            </nav>
+          </details>
+
+          <button id="theme-toggle-btn" class="theme-toggle" type="button" aria-label="Switch appearance" title="Switch appearance">
+            <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M20.5 15.2A8.5 8.5 0 0 1 8.8 3.5 8.5 8.5 0 1 0 20.5 15.2z" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="12" cy="12" r="3.5" />
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3l1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3l1.42-1.42" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="app-shell" id="main-content">
+      <section class="intro">
+        <div class="intro-copy">
+          <h1>We read the listings so you don&rsquo;t have to.</h1>
+          <p>
+            A public record of print-and-play projects that are confirmed or suspected AI-generated:
+            the games, the brands behind them, and the telltale signs that gave them away.
+            Every entry quotes its evidence from public listings &mdash; you can go read the receipts yourself.
+          </p>
+        </div>
+        <svg class="intro-figure" viewBox="0 0 248 200" role="img" aria-label="Diagram: a store listing with one line of copy marked as evidence, under a magnifier">
+          <!-- Presentation attributes are light-theme fallbacks; styles.css overrides them for dark. Without them a stale stylesheet leaves shapes at default-black. -->
+          <g class="fig-crop" fill="none" stroke="#737d8e" stroke-width="1.1">
+            <path d="M34 14v-8M24 24h-8M194 14v-8M204 24h8M34 186v8M24 176h-8M194 186v8M204 176h8" />
+          </g>
+          <rect class="fig-listing" x="44" y="24" width="150" height="152" rx="3" fill="#ffffff" stroke="#cdd4e0" stroke-width="1.4" />
+          <g class="fig-lines" fill="none" stroke="#cdd4e0" stroke-width="2" stroke-linecap="round">
+            <path d="M58 46h96M58 60h120M58 74h104" />
+            <path d="M58 126h120M58 140h104M58 154h88" />
+          </g>
+          <rect class="fig-evidence" x="54" y="88" width="118" height="22" rx="4" fill="none" stroke="#2456b8" stroke-width="1.4" stroke-dasharray="5 4" />
+          <path class="fig-evidence-line" d="M62 99h100" fill="none" stroke="#2456b8" stroke-width="2" stroke-linecap="round" />
+          <circle class="fig-glass" cx="196" cy="112" r="27" fill="#edf1fa" fill-opacity="0.55" stroke="#2456b8" stroke-width="1.8" />
+          <path class="fig-glass-handle" d="M215 131l17 17" fill="none" stroke="#2456b8" stroke-width="2.6" stroke-linecap="round" />
+        </svg>
+      </section>
+
+      <nav class="section-nav" aria-label="Sections of this page">
+        <a href="#tracker">The tracker</a>
+        <a href="#operators">Operators</a>
+        <a href="#telltales">Telltale signs</a>
+        <a href="#method">How we decide</a>
+      </nav>
+
+      <section class="panel" id="tracker">
+        <div class="panel-head">
+          <h2>The tracker</h2>
+          <span class="status-pill" id="entry-count" role="status">Loading&hellip;</span>
+        </div>
+        <p class="section-lede">
+          Confirmed and suspected AI-generated projects. Filter by status, genre, or brand;
+          every entry carries its evidence.
+        </p>
+        <div class="filters">
+          <label>
+            Status
+            <select id="filter-status">
+              <option value="all" selected>All statuses</option>
+              <option value="confirmed">Confirmed</option>
+              <option value="suspected">Suspected</option>
+              <option value="cleared">Cleared</option>
+            </select>
+          </label>
+          <label>
+            Search
+            <input id="filter-search" type="search" placeholder="Game, brand, or note&hellip;" autocomplete="off" />
+          </label>
+        </div>
+        <div class="genre-chips" id="genre-chips" role="group" aria-label="Filter by genre"></div>
+        <p class="filter-count" id="filter-count" role="status" aria-live="polite"></p>
+        <ol class="entry-list" id="entry-list"></ol>
+        <noscript>
+          <p class="noscript-note">
+            The tracker needs JavaScript to render. The underlying data is plain JSON in the
+            repository &mdash; nothing is hidden behind it.
+          </p>
+        </noscript>
+      </section>
+
+      <section class="panel" id="operators">
+        <div class="panel-head">
+          <h2>Operators</h2>
+          <span class="status-pill" id="operator-count" role="status">Loading&hellip;</span>
+        </div>
+        <p class="section-lede">
+          The brands and studios behind the entries &mdash; their patterns, their cadence, and the
+          places where two brands turn out to be one operator.
+        </p>
+        <ul class="operator-list" id="operator-list"></ul>
+      </section>
+
+      <section class="panel" id="telltales">
+        <div class="panel-head">
+          <h2>Telltale signs</h2>
+          <span class="status-pill" id="telltale-count" role="status">Loading&hellip;</span>
+        </div>
+        <p class="section-lede">
+          A living list of the signs, by group and genre. Puzzle, deduction and mystery come first
+          &mdash; that is where this catalog is concentrated. New signs get added as the catalog grows.
+        </p>
+        <div id="telltale-groups"></div>
+      </section>
+
+      <section class="panel method" id="method">
+        <div class="panel-head">
+          <h2>How we decide</h2>
+        </div>
+        <p class="section-lede">
+          This site records decisions that were already made elsewhere &mdash; mostly removals from
+          the PnPFinder catalog, made by its maintainer against a written rubric. It does not start
+          fires. It quotes receipts.
+        </p>
+
+        <h3>Statuses</h3>
+        <p>
+          <strong>Confirmed</strong> &mdash; the developer disclosed AI involvement, or the listing
+          was removed or access-denied from the PnPFinder catalog. Every confirmed entry quotes the
+          disclosure or the recorded marker.
+        </p>
+        <p>
+          <strong>Suspected</strong> &mdash; signals observed, decision pending. A suspected entry
+          is never silent: it shows quoted evidence and an under-review label until the maintainer
+          decides. Suspected never means guilty.
+        </p>
+        <p>
+          <strong>Cleared</strong> &mdash; retracted. Cleared entries stay visible with a note.
+          A silent delete looks like a cover-up.
+        </p>
+
+        <h3>Evidence rules</h3>
+        <ul>
+          <li>Quotes come from public store pages and public submission text &mdash; the same text anyone can go read.</li>
+          <li>No contact information, no private identifiers. Mailbox patterns are described, never exposed.</li>
+          <li>Every marker is labeled: Tier 1 means explicit disclosure; Groups A&ndash;D cover infrastructure, business model, language and format, and identity.</li>
+        </ul>
+
+        <h3>One caveat worth stating</h3>
+        <p>
+          A disclosure with a named human reviewing is recorded as human-led. That is a note, not a
+          verdict &mdash; the maintainer decides what it means, and some human-led entries were
+          removed anyway. This site records; it does not prosecute.
+        </p>
+
+        <h3>What does not count</h3>
+        <ul>
+          <li>Two languages is not machine translation. The rule needs eight or more.</li>
+          <li>Counts that reconcile are not drift &mdash; 12 per edition across 3 editions is 36 puzzles, arithmetic, not a fingerprint.</li>
+          <li>Payment-platform CDNs prove nothing. Shared builder infrastructure alone carries little weight.</li>
+          <li>A &ldquo;no generative AI was used&rdquo; claim is weak and unverifiable. So is every denial that arrives as marketing.</li>
+        </ul>
+
+        <h3>Corrections</h3>
+        <p>
+          Think an entry is wrong?
+          <a href="mailto:help@pnpfinder.com?subject=AI%20Game%20Sniffer%20correction">Write to the maintainer</a>.
+          Retractions stay visible. The tracker mirrors the PnPFinder removal catalog and is curated
+          by hand against the same rubric used for PnPFinder moderation &mdash; entries are added
+          when a decision is made, not when a rumor arrives.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer-note">
+      <p>
+        AI Game Sniffer is maintained by Martin Gonzalvez as part of the
+        <a href="https://gonzhome.us">Gonzhome</a> print-and-play family.
+      </p>
+      <p>
+        Spotted something that belongs here &mdash; or something that doesn&rsquo;t?
+        <a href="mailto:help@pnpfinder.com?subject=AI%20Game%20Sniffer">Send a note</a>.
+      </p>
+    </footer>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

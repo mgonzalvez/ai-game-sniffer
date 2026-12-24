@@ -1,0 +1,55 @@
+# AGENTS.md — AI Game Sniffer
+
+Public tracker for AI-generated print-and-play projects: game entries, the operators behind them, and telltale signs. Static site, vanilla HTML/CSS/JS, no build step. Part of the gonzhome.us family; built to the Gonzhome PnP Design Standard (tokens verbatim from `card_extractor/`, the reference implementation).
+
+## Status
+
+- **Pre-go-live**: no GitHub remote, no DNS yet. Local only until the repo exists and `sniff.gonzhome.us` points at it.
+- Plan: `ai-game-sniffer-plan.md` (decisions locked 2026-12-24, all defaults approved).
+
+## Architecture
+
+- `index.html` — skeleton: family header (brand, Related Sites dropdown, theme toggle), intro band, four sections (tracker / operators / telltale signs / how-we-decide), footer. The method section is static HTML; everything data-driven renders via `app.js`.
+- `app.js` — ES module. Fetches `data/*.json`, builds DOM with `createElement`/`textContent` only (never `innerHTML` with data strings). Filters: status select, genre chips (single-toggle), text search. Theme toggle persists under localStorage key `sniffer-theme`; pre-render bootstrap in `<head>` prevents flash.
+- `styles.css` — DESIGN-STANDARD token block verbatim + site components. Link is versioned (`?v=YYYYMMDD`) — bump whenever tokens/markup change together.
+- `favicon.svg` — stroke-based sniffer-nose mark (per-site identity, not tokenized — family convention).
+- `data/entries.json` — tracker entries. Schema: `id`, `title`, `brand`, `operator`, `status` (confirmed|suspected|cleared), `basis` (disclosed|removed), `genres[]`, `price` (optional), `platform`, `evidence[{q, g}]`, `notes` (optional), `updated` (YYYY-MM-DD). Evidence groups: `T1` = disclosure, `A`–`D` = marker groups (infrastructure / business model / language+format / identity), `note` = Martin's verbatim removal note, `obs` = observation (e.g. RDAP age).
+- `data/operators.json` — `id`, `brand`, `entries[]`, `patterns` (optional), `related[]` (same-creator links).
+- `data/telltales.json` — `id`, `name`, `scope` (universal|puzzle-deduction-mystery), `group` (A–D), `body`, `examples[]` (entry ids), `added`.
+- `tools/validate.mjs` — `node tools/validate.mjs`: schema, enums, unique ids, referential integrity, and a PII guard that FAILS the build on any email-like string in `data/`.
+
+## Content rules (non-negotiable)
+
+1. **No PII in any file**: no email addresses (mailbox patterns are described, never addressed), no chatgpt.site parent IDs, no base44 workspace IDs, no contact info. The validator enforces the email rule; the rest is editorial discipline.
+2. Evidence quotes are verbatim from public listings or the removal catalog. Never invent or soften a quote. Marker labels must match the rubric groups.
+3. Status semantics: **confirmed** = developer disclosed or Martin removed/access-denied; **suspected** = under review, quoted evidence required, never "guilty"; **cleared** = retracted and stays visible (no silent deletes).
+4. Entries originate from decisions (removals, disclosures), not rumors. Human-led disclosures are recorded as notes, not verdicts.
+5. Seed provenance: the pnpfinder-ai-review skill's references (`known-operators.md` catalogs A/B/C, `rubric.md`). When Martin confirms new removals: add the entry here AND update `known-operators.md` (that skill owns the internal catalog; this site mirrors it).
+
+## Update workflow
+
+Martin forwards a row/URL/screenshot in chat → Hermes checks it against the pnpfinder-ai-review rubric → drafts the entry/operator/telltale edit → Martin approves → edit `data/*.json` → `node tools/validate.mjs` → bump the stylesheet version only if markup/tokens changed → commit locally; **push only on explicit go-ahead**.
+
+Hand-editing: the JSON is the source of truth; one entity per line; ids are kebab-case and stable (page anchors depend on them).
+
+## Testing
+
+- `node tools/validate.mjs` — data integrity + PII guard.
+- `node --check app.js` — syntax.
+- Anti-pattern greps per DESIGN-STANDARD §11: `gradient`, `violet`, `translateY(-`, `backdrop-filter` outside header/dropdown, `transition: all`, fractional `font-weight`, `...` in display strings (use `…`).
+- Local preview: `python3 -m http.server 8087` from the repo root (fetch() needs http://, not file://) → open `http://127.0.0.1:8087/index.html`.
+- No CI yet (no remote).
+
+## Go-live checklist (Martin's steps)
+
+1. Create GitHub repo `mgonzalvez/ai-game-sniffer`; add remote; push on go-ahead.
+2. Enable GitHub Pages from `main` (repo root). `CNAME` already contains `sniff.gonzhome.us` — Pages will warn "invalid CNAME" until DNS exists; expected.
+3. DNS: point `sniff.gonzhome.us` at GitHub Pages (CNAME record or the A/AAAA set GitHub Pages documents).
+4. Add AI Game Sniffer to the family Related Sites dropdowns on sibling sites (this site's dropdown already lists the family).
+5. Cloudflare beacon: only if the site ever moves behind Cloudflare (family rule: beacons on Cloudflare-fronted domains only). Not needed on GitHub Pages.
+
+## Known issues / phase 2
+
+- No per-entry standalone pages or OG tags (anchor links only) — add if sharing demands it.
+- No tip form (v1 read-only; footer mailto is the intake).
+- Telltale signs beyond puzzle/deduction/mystery get added as the catalog grows.

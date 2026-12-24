@@ -1,11 +1,13 @@
-// AI Game Sniffer — renders the tracker, operator index, and telltale signs
-// from data/*.json. Plain DOM construction; data strings go through textContent
-// only, never innerHTML.
+// AI Game Sniffer — multi-page static site.
+// One script serves every page: shared theme handling plus page-aware renderers
+// guarded by element presence. Renders from data/*.json using plain DOM
+// construction; data strings go through textContent only, never innerHTML.
 
 const THEME_KEY = "sniffer-theme";
+const VIEW_KEY = "sniffer-view";
 
 const data = { entries: [], operators: [], telltales: [] };
-const state = { status: "all", query: "", genre: null };
+const state = { status: "all", query: "", genre: null, view: "detailed" };
 
 const SCOPES = [
   {
@@ -16,7 +18,7 @@ const SCOPES = [
   {
     id: "puzzle-deduction-mystery",
     title: "Puzzle, deduction & mystery",
-    note: "The signs that concentrate in printable PDF puzzle products — where this catalog is overwhelmingly made.",
+    note: "Signs that concentrate in printable PDF puzzle products — where most catalog entries live.",
   },
 ];
 
@@ -27,6 +29,22 @@ function node(tag, className, text) {
   if (className) element.className = className;
   if (text != null) element.textContent = text;
   return element;
+}
+
+function readStored(key) {
+  try {
+    return localStorage.getItem(key);
+  } catch (error) {
+    return null;
+  }
+}
+
+function writeStored(key, value) {
+  try {
+    localStorage.setItem(key, value);
+  } catch (error) {
+    // Storage blocked; the choice still applies for this page load.
+  }
 }
 
 function applyTheme(theme) {
@@ -42,11 +60,7 @@ function applyTheme(theme) {
       theme === "dark" ? "Switch to light appearance" : "Switch to dark appearance"
     );
   }
-  try {
-    localStorage.setItem(THEME_KEY, theme);
-  } catch (error) {
-    // Storage blocked; the theme still applies for this page load.
-  }
+  writeStored(THEME_KEY, theme);
 }
 
 async function loadJson(path) {
@@ -63,12 +77,22 @@ function operatorById(id) {
   return data.operators.find((op) => op.id === id);
 }
 
-function renderEntries() {
-  const list = $("#entry-list");
-  list.textContent = "";
-  const query = state.query.trim().toLowerCase();
+/* ===== Tracker (tracker.html) ===== */
 
-  const visible = data.entries
+function buildEvidence(entry) {
+  const evidence = node("ul", "evidence");
+  for (const ev of entry.evidence) {
+    const li = node("li");
+    li.append(node("span", null, ev.q));
+    li.append(node("span", "ev-group", ev.g));
+    evidence.append(li);
+  }
+  return evidence;
+}
+
+function visibleEntries() {
+  const query = state.query.trim().toLowerCase();
+  return data.entries
     .filter((entry) => {
       if (state.status !== "all" && entry.status !== state.status) return false;
       if (state.genre && !entry.genres.includes(state.genre)) return false;
@@ -87,45 +111,80 @@ function renderEntries() {
       return true;
     })
     .sort((a, b) => b.updated.localeCompare(a.updated) || a.title.localeCompare(b.title));
+}
 
-  for (const entry of visible) {
-    const item = node("li", "entry");
-    item.id = `e-${entry.id}`;
+function renderDetailedEntry(entry) {
+  const item = node("li", "entry");
+  item.id = `e-${entry.id}`;
 
-    const head = node("div", "entry-head");
-    head.append(node("h3", "entry-title", entry.title));
-    head.append(node("span", `status-pill pill-${entry.status}`, entry.status));
-    item.append(head);
+  const head = node("div", "entry-head");
+  head.append(node("h3", "entry-title", entry.title));
+  head.append(node("span", `status-pill pill-${entry.status}`, entry.status));
+  item.append(head);
 
-    const brandLine = node("p", "entry-brand");
-    const brandLink = node("a", null, entry.brand);
-    brandLink.href = `#o-${entry.operator}`;
-    brandLine.append(brandLink);
-    item.append(brandLine);
+  const brandLine = node("p", "entry-brand");
+  const brandLink = node("a", null, entry.brand);
+  brandLink.href = `./operators.html#o-${entry.operator}`;
+  brandLine.append(brandLink);
+  item.append(brandLine);
 
-    const facts = [entry.platform, entry.price].filter(Boolean).join(" · ");
-    if (facts) item.append(node("p", "entry-facts", facts));
+  const facts = [entry.platform, entry.price].filter(Boolean).join(" · ");
+  if (facts) item.append(node("p", "entry-facts", facts));
 
-    if (entry.genres.length) {
-      const tags = node("div", "entry-tags");
-      for (const genre of entry.genres) tags.append(node("span", "tag-chip", genre));
-      item.append(tags);
-    }
-
-    const evidence = node("ul", "evidence");
-    for (const ev of entry.evidence) {
-      const li = node("li");
-      li.append(node("span", null, ev.q));
-      li.append(node("span", "ev-group", ev.g));
-      evidence.append(li);
-    }
-    item.append(evidence);
-
-    if (entry.notes) item.append(node("p", "entry-notes", entry.notes));
-    item.append(node("p", "entry-updated", `updated ${entry.updated}`));
-
-    list.append(item);
+  if (entry.genres.length) {
+    const tags = node("div", "entry-tags");
+    for (const genre of entry.genres) tags.append(node("span", "tag-chip", genre));
+    item.append(tags);
   }
+
+  item.append(buildEvidence(entry));
+  if (entry.notes) item.append(node("p", "entry-notes", entry.notes));
+  item.append(node("p", "entry-updated", `updated ${entry.updated}`));
+  return item;
+}
+
+function renderCompactEntry(entry) {
+  const item = node("li", "entry entry-compact");
+  item.id = `e-${entry.id}`;
+
+  const row = node("button", "compact-row");
+  row.type = "button";
+  row.setAttribute("aria-expanded", "false");
+  row.append(node("span", `status-pill pill-${entry.status}`, entry.status));
+  row.append(node("span", "compact-title", entry.title));
+  row.append(
+    node(
+      "span",
+      "compact-meta",
+      [entry.brand, entry.platform, ...entry.genres].filter(Boolean).join(" · ")
+    )
+  );
+  const caret = node("span", "compact-caret", "▸");
+  caret.setAttribute("aria-hidden", "true");
+  row.append(caret);
+
+  const details = node("div", "entry-details");
+  details.hidden = true;
+  details.append(buildEvidence(entry));
+  if (entry.notes) details.append(node("p", "entry-notes", entry.notes));
+  details.append(node("p", "entry-updated", `updated ${entry.updated}`));
+
+  row.addEventListener("click", () => {
+    const open = !details.hidden;
+    details.hidden = open;
+    row.setAttribute("aria-expanded", String(!open));
+  });
+
+  item.append(row, details);
+  return item;
+}
+
+function renderEntries() {
+  const list = $("#entry-list");
+  list.textContent = "";
+  const visible = visibleEntries();
+  const render = state.view === "compact" ? renderCompactEntry : renderDetailedEntry;
+  for (const entry of visible) list.append(render(entry));
 
   if (!visible.length) {
     list.append(node("li", "entry", "Nothing matches those filters."));
@@ -165,6 +224,38 @@ function renderGenreChips() {
   }
 }
 
+function syncViewToggle() {
+  const detailed = $("#view-detailed");
+  const compact = $("#view-compact");
+  if (!detailed || !compact) return;
+  detailed.setAttribute("aria-pressed", String(state.view === "detailed"));
+  compact.setAttribute("aria-pressed", String(state.view === "compact"));
+}
+
+function setView(view) {
+  state.view = view;
+  writeStored(VIEW_KEY, view);
+  syncViewToggle();
+  renderEntries();
+}
+
+function wireFilters() {
+  $("#filter-status").addEventListener("change", (event) => {
+    state.status = event.target.value;
+    renderEntries();
+  });
+  $("#filter-search").addEventListener("input", (event) => {
+    state.query = event.target.value;
+    renderEntries();
+  });
+  const detailed = $("#view-detailed");
+  const compact = $("#view-compact");
+  if (detailed) detailed.addEventListener("click", () => setView("detailed"));
+  if (compact) compact.addEventListener("click", () => setView("compact"));
+}
+
+/* ===== Operators (operators.html) ===== */
+
 function renderOperators() {
   const list = $("#operator-list");
   list.textContent = "";
@@ -191,7 +282,7 @@ function renderOperators() {
       if (!entry) return;
       if (index > 0) links.append(node("span", "sep", "·"));
       const link = node("a", null, entry.title);
-      link.href = `#e-${entryId}`;
+      link.href = `./tracker.html#e-${entryId}`;
       links.append(link);
     });
     for (const relatedId of op.related || []) {
@@ -207,8 +298,11 @@ function renderOperators() {
     list.append(item);
   }
 
-  $("#operator-count").textContent = `${data.operators.length} operators`;
+  const pill = $("#operator-count");
+  if (pill) pill.textContent = `${data.operators.length} operators`;
 }
+
+/* ===== Telltale signs (telltale-signs.html) ===== */
 
 function renderTelltales() {
   const container = $("#telltale-groups");
@@ -237,7 +331,7 @@ function renderTelltales() {
         examples.forEach((entry, index) => {
           if (index > 0) line.append(node("span", "sep", "·"));
           const link = node("a", null, entry.title);
-          link.href = `#e-${entry.id}`;
+          link.href = `./tracker.html#e-${entry.id}`;
           line.append(link);
         });
         card.append(line);
@@ -247,30 +341,38 @@ function renderTelltales() {
     container.append(group);
   }
 
-  $("#telltale-count").textContent = `${data.telltales.length} signs`;
+  const pill = $("#telltale-count");
+  if (pill) pill.textContent = `${data.telltales.length} signs`;
 }
 
-function wireFilters() {
-  $("#filter-status").addEventListener("change", (event) => {
-    state.status = event.target.value;
-    renderEntries();
-  });
-  $("#filter-search").addEventListener("input", (event) => {
-    state.query = event.target.value;
-    renderEntries();
-  });
+/* ===== Home (index.html) ===== */
+
+function renderHomeCounts() {
+  const entriesPill = $("#count-entries");
+  if (!entriesPill) return;
+  entriesPill.textContent = `${data.entries.length} entries`;
+  const operatorsPill = $("#count-operators");
+  if (operatorsPill) operatorsPill.textContent = `${data.operators.length} operators`;
+  const telltalesPill = $("#count-telltales");
+  if (telltalesPill) telltalesPill.textContent = `${data.telltales.length} signs`;
 }
+
+/* ===== Shared ===== */
 
 function wireTheme() {
-  $("#theme-toggle-btn").addEventListener("click", () => {
-    applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
-  });
+  const button = $("#theme-toggle-btn");
+  if (button) {
+    button.addEventListener("click", () => {
+      applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
+    });
+  }
   // Sync meta, aria-label, and storage with whatever the bootstrap chose.
   applyTheme(document.documentElement.dataset.theme || "light");
 }
 
 async function init() {
   wireTheme();
+  state.view = readStored(VIEW_KEY) === "compact" ? "compact" : "detailed";
   try {
     const [entriesDoc, operatorsDoc, telltalesDoc] = await Promise.all([
       loadJson("./data/entries.json"),
@@ -281,16 +383,24 @@ async function init() {
     data.operators = operatorsDoc.operators;
     data.telltales = telltalesDoc.telltales;
 
-    $("#entry-count").textContent = `${data.entries.length} entries`;
-    renderGenreChips();
-    renderEntries();
-    renderOperators();
-    renderTelltales();
-    wireFilters();
+    renderHomeCounts();
+
+    if ($("#entry-list")) {
+      const pill = $("#entry-count");
+      if (pill) pill.textContent = `${data.entries.length} entries`;
+      renderGenreChips();
+      renderEntries();
+      wireFilters();
+      syncViewToggle();
+    }
+    if ($("#operator-list")) renderOperators();
+    if ($("#telltale-groups")) renderTelltales();
   } catch (error) {
     console.error("AI Game Sniffer: data failed to load", error);
-    $("#entry-count").textContent = "Data failed to load";
-    $("#filter-count").textContent = "The JSON files could not be read — check the console.";
+    const pill = $("#entry-count");
+    if (pill) pill.textContent = "Data failed to load";
+    const count = $("#filter-count");
+    if (count) count.textContent = "The JSON files could not be read — check the console.";
   }
 }
 

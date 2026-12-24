@@ -4,10 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f4f7fb" id="theme-color-meta" />
-    <title>AI Game Sniffer — AI-generated print &amp; play, with receipts</title>
+    <title>AI Game Sniffer — confirmed and suspected AI-generated print-and-play</title>
     <meta
       name="description"
-      content="A public record of confirmed and suspected AI-generated print-and-play games: the tracker, the operators behind them, and the telltale signs — with evidence quoted from public listings."
+      content="A record of confirmed and suspected AI-generated print-and-play games, the operators behind them, and telltale signs — evidence quoted from public listings."
     />
     <script>
       (() => {
@@ -28,7 +28,7 @@
       })();
     </script>
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <link rel="stylesheet" href="./styles.css?v=20261224" />
+    <link rel="stylesheet" href="./styles.css?v=20261224b" />
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -48,7 +48,7 @@
           </span>
           <span class="brand-copy">
             <strong>AI Game Sniffer</strong>
-            <span>AI-generated print &amp; play, with the receipts</span>
+            <span>A record of confirmed and suspected cases</span>
           </span>
         </div>
 
@@ -95,13 +95,22 @@
     </header>
 
     <main class="app-shell" id="main-content">
+      <nav class="section-nav" aria-label="Site sections">
+        <a href="./index.html" aria-current="page">Home</a>
+        <a href="./tracker.html">Tracker</a>
+        <a href="./operators.html">Operators</a>
+        <a href="./telltale-signs.html">Telltale signs</a>
+        <a href="./method.html">How we decide</a>
+      </nav>
+
       <section class="intro">
         <div class="intro-copy">
-          <h1>We read the listings so you don&rsquo;t have to.</h1>
+          <h1>AI-generated print-and-play projects</h1>
           <p>
-            A public record of print-and-play projects that are confirmed or suspected AI-generated:
-            the games, the brands behind them, and the telltale signs that gave them away.
-            Every entry quotes its evidence from public listings &mdash; you can go read the receipts yourself.
+            This site tracks print-and-play games that are confirmed or suspected of being
+            AI-generated: the projects, the operators behind them, and the telltale signs.
+            Every entry quotes evidence from public listings. Most entries mirror removals
+            from the PnPFinder catalog.
           </p>
         </div>
         <svg class="intro-figure" viewBox="0 0 248 200" role="img" aria-label="Diagram: a store listing with one line of copy marked as evidence, under a magnifier">
@@ -121,128 +130,43 @@
         </svg>
       </section>
 
-      <nav class="section-nav" aria-label="Sections of this page">
-        <a href="#tracker">The tracker</a>
-        <a href="#operators">Operators</a>
-        <a href="#telltales">Telltale signs</a>
-        <a href="#method">How we decide</a>
-      </nav>
-
-      <section class="panel" id="tracker">
+      <section class="panel" id="sections">
         <div class="panel-head">
-          <h2>The tracker</h2>
-          <span class="status-pill" id="entry-count" role="status">Loading&hellip;</span>
+          <h2>What&rsquo;s here</h2>
         </div>
-        <p class="section-lede">
-          Confirmed and suspected AI-generated projects. Filter by status, genre, or brand;
-          every entry carries its evidence.
-        </p>
-        <div class="filters">
-          <label>
-            Status
-            <select id="filter-status">
-              <option value="all" selected>All statuses</option>
-              <option value="confirmed">Confirmed</option>
-              <option value="suspected">Suspected</option>
-              <option value="cleared">Cleared</option>
-            </select>
-          </label>
-          <label>
-            Search
-            <input id="filter-search" type="search" placeholder="Game, brand, or note&hellip;" autocomplete="off" />
-          </label>
-        </div>
-        <div class="genre-chips" id="genre-chips" role="group" aria-label="Filter by genre"></div>
-        <p class="filter-count" id="filter-count" role="status" aria-live="polite"></p>
-        <ol class="entry-list" id="entry-list"></ol>
-        <noscript>
-          <p class="noscript-note">
-            The tracker needs JavaScript to render. The underlying data is plain JSON in the
-            repository &mdash; nothing is hidden behind it.
-          </p>
-        </noscript>
-      </section>
-
-      <section class="panel" id="operators">
-        <div class="panel-head">
-          <h2>Operators</h2>
-          <span class="status-pill" id="operator-count" role="status">Loading&hellip;</span>
-        </div>
-        <p class="section-lede">
-          The brands and studios behind the entries &mdash; their patterns, their cadence, and the
-          places where two brands turn out to be one operator.
-        </p>
-        <ul class="operator-list" id="operator-list"></ul>
-      </section>
-
-      <section class="panel" id="telltales">
-        <div class="panel-head">
-          <h2>Telltale signs</h2>
-          <span class="status-pill" id="telltale-count" role="status">Loading&hellip;</span>
-        </div>
-        <p class="section-lede">
-          A living list of the signs, by group and genre. Puzzle, deduction and mystery come first
-          &mdash; that is where this catalog is concentrated. New signs get added as the catalog grows.
-        </p>
-        <div id="telltale-groups"></div>
-      </section>
-
-      <section class="panel method" id="method">
-        <div class="panel-head">
-          <h2>How we decide</h2>
-        </div>
-        <p class="section-lede">
-          This site records decisions that were already made elsewhere &mdash; mostly removals from
-          the PnPFinder catalog, made by its maintainer against a written rubric. It does not start
-          fires. It quotes receipts.
-        </p>
-
-        <h3>Statuses</h3>
-        <p>
-          <strong>Confirmed</strong> &mdash; the developer disclosed AI involvement, or the listing
-          was removed or access-denied from the PnPFinder catalog. Every confirmed entry quotes the
-          disclosure or the recorded marker.
-        </p>
-        <p>
-          <strong>Suspected</strong> &mdash; signals observed, decision pending. A suspected entry
-          is never silent: it shows quoted evidence and an under-review label until the maintainer
-          decides. Suspected never means guilty.
-        </p>
-        <p>
-          <strong>Cleared</strong> &mdash; retracted. Cleared entries stay visible with a note.
-          A silent delete looks like a cover-up.
-        </p>
-
-        <h3>Evidence rules</h3>
-        <ul>
-          <li>Quotes come from public store pages and public submission text &mdash; the same text anyone can go read.</li>
-          <li>No contact information, no private identifiers. Mailbox patterns are described, never exposed.</li>
-          <li>Every marker is labeled: Tier 1 means explicit disclosure; Groups A&ndash;D cover infrastructure, business model, language and format, and identity.</li>
+        <ul class="home-index">
+          <li>
+            <a href="./tracker.html">The tracker</a>
+            <span class="status-pill" id="count-entries">Loading&hellip;</span>
+            <p>Confirmed and suspected projects with quoted evidence. Filter by status, genre, or brand; compact view available.</p>
+          </li>
+          <li>
+            <a href="./operators.html">Operators</a>
+            <span class="status-pill" id="count-operators">Loading&hellip;</span>
+            <p>Brands and studios behind the entries, with recorded patterns and same-creator links.</p>
+          </li>
+          <li>
+            <a href="./telltale-signs.html">Telltale signs</a>
+            <span class="status-pill" id="count-telltales">Loading&hellip;</span>
+            <p>Documented signs of AI-generated print-and-play, by group and genre. Printable mysteries come first.</p>
+          </li>
+          <li>
+            <a href="./method.html">How we decide</a>
+            <p>Status definitions, evidence rules, and how to send a correction.</p>
+          </li>
         </ul>
+      </section>
 
-        <h3>One caveat worth stating</h3>
-        <p>
-          A disclosure with a named human reviewing is recorded as human-led. That is a note, not a
-          verdict &mdash; the maintainer decides what it means, and some human-led entries were
-          removed anyway. This site records; it does not prosecute.
-        </p>
-
-        <h3>What does not count</h3>
-        <ul>
-          <li>Two languages is not machine translation. The rule needs eight or more.</li>
-          <li>Counts that reconcile are not drift &mdash; 12 per edition across 3 editions is 36 puzzles, arithmetic, not a fingerprint.</li>
-          <li>Payment-platform CDNs prove nothing. Shared builder infrastructure alone carries little weight.</li>
-          <li>A &ldquo;no generative AI was used&rdquo; claim is weak and unverifiable. So is every denial that arrives as marketing.</li>
-        </ul>
-
-        <h3>Corrections</h3>
-        <p>
-          Think an entry is wrong?
-          <a href="mailto:help@pnpfinder.com?subject=AI%20Game%20Sniffer%20correction">Write to the maintainer</a>.
-          Retractions stay visible. The tracker mirrors the PnPFinder removal catalog and is curated
-          by hand against the same rubric used for PnPFinder moderation &mdash; entries are added
-          when a decision is made, not when a rumor arrives.
-        </p>
+      <section class="panel" id="statuses">
+        <div class="panel-head">
+          <h2>Statuses</h2>
+        </div>
+        <div class="legend">
+          <p><strong>Confirmed</strong> &mdash; the developer disclosed AI involvement, or the listing was removed from the PnPFinder catalog.</p>
+          <p><strong>Suspected</strong> &mdash; signals observed, decision pending. Shown with quoted evidence and an under-review label.</p>
+          <p><strong>Cleared</strong> &mdash; retracted. Stays visible with a note.</p>
+          <p><a href="./method.html">Full criteria and corrections policy.</a></p>
+        </div>
       </section>
     </main>
 
@@ -252,8 +176,8 @@
         <a href="https://gonzhome.us">Gonzhome</a> print-and-play family.
       </p>
       <p>
-        Spotted something that belongs here &mdash; or something that doesn&rsquo;t?
-        <a href="mailto:help@pnpfinder.com?subject=AI%20Game%20Sniffer">Send a note</a>.
+        Corrections or a project to review:
+        <a href="mailto:help@pnpfinder.com?subject=AI%20Game%20Sniffer">email the maintainer</a>.
       </p>
     </footer>
 

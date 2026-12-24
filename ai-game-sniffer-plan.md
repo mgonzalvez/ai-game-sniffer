@@ -2,6 +2,8 @@
 
 Status: DECISIONS LOCKED — all defaults approved by Martin 2026-12-24 ("go ahead with the plan and defaults"). Phases 0–3 built and verified locally; go-live (repo, DNS, family nav) pending — see AGENTS.md checklist.
 
+Feedback applied 2026-12-24 (same day): split into five pages (home / tracker / operators / telltale-signs / method), added Detailed/Compact list views on the tracker, and rewrote all site copy to be direct and informative — smarmy lines ("we read the listings so you don't have to", "with the receipts", "it does not prosecute") removed. Standing rule for this site: prefer direct, informative copy over flowery copy.
+
 ## What this is
 
 A public, community-facing site that tracks print-and-play projects that are confirmed or suspected AI-generated: the games, the brands/operators behind them, and a living list of telltale signs organized by genre (puzzle / deduction / mystery first). Published under the gonzhome.us family. Hand-coded look per DESIGN-STANDARD.md. Zero AI-SaaS hallmarks in layout, code, or copy.

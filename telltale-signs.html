@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f7fb" id="theme-color-meta" />
+    <title>Telltale signs — AI Game Sniffer</title>
+    <meta
+      name="description"
+      content="Documented signs of AI-generated print-and-play, by group and genre. Printable puzzle, deduction, and mystery products come first."
+    />
+    <script>
+      (() => {
+        let savedTheme = null;
+        try {
+          savedTheme = localStorage.getItem("sniffer-theme");
+        } catch (error) {
+          // System appearance remains available when storage is blocked.
+        }
+        const theme =
+          savedTheme === "light" || savedTheme === "dark"
+            ? savedTheme
+            : window.matchMedia("(prefers-color-scheme: dark)").matches
+              ? "dark"
+              : "light";
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.style.colorScheme = theme;
+      })();
+    </script>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./styles.css?v=20261224b" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="app-header">
+      <div class="header-inner">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path
+                d="M12 19.5c-1.3-1.5-5.4-4.7-5.4-8.3 0-2.9 2-5 4.3-5 .5 0 .8.15 1.1.4.3-.25.6-.4 1.1-.4 2.3 0 4.3 2.1 4.3 5 0 3.6-4.1 6.8-5.4 8.3z"
+                stroke="#2456b8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+              />
+              <path d="M19.6 9.2c1.1.5 1.6 1.5 1.3 2.5" stroke="#2456b8" stroke-width="1.7" stroke-linecap="round" />
+              <path d="M20.2 13.6c1 .35 1.45 1.2 1.2 2.2" stroke="#2456b8" stroke-width="1.7" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="brand-copy">
+            <strong>AI Game Sniffer</strong>
+            <span>A record of confirmed and suspected cases</span>
+          </span>
+        </div>
+
+        <div class="header-actions">
+          <details id="related-sites-menu" class="related-sites-menu">
+            <summary class="related-sites-trigger">
+              <svg class="related-sites-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="2" />
+                <rect x="14" y="3" width="7" height="7" rx="2" />
+                <rect x="3" y="14" width="7" height="7" rx="2" />
+                <rect x="14" y="14" width="7" height="7" rx="2" />
+              </svg>
+              <span class="related-sites-label-full">Related Sites</span>
+              <span class="related-sites-label-short">Sites</span>
+              <svg class="related-sites-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M4 6l4 4 4-4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </summary>
+            <nav class="related-sites-panel" aria-label="Related print and play sites">
+              <a href="https://gonzhome.us" target="_blank" rel="noopener noreferrer">Gonzhome</a>
+              <a href="https://pnpfinder.com" target="_blank" rel="noopener noreferrer">PnPFinder</a>
+              <a href="https://pnpdaily.gonzhome.us" target="_blank" rel="noopener noreferrer">PnP Daily</a>
+              <a href="https://launchpad.gonzhome.us" target="_blank" rel="noopener noreferrer">PnP Launchpad</a>
+              <a href="https://pnptools.gonzhome.us" target="_blank" rel="noopener noreferrer">PnPTools</a>
+              <a href="https://prototyper.gonzhome.us" target="_blank" rel="noopener noreferrer">Card Prototyper</a>
+              <a href="https://formatter.gonzhome.us" target="_blank" rel="noopener noreferrer">Card Formatter</a>
+              <a href="https://boardsplitter.gonzhome.us" target="_blank" rel="noopener noreferrer">BoardSplitter</a>
+              <a href="https://geeklist.gonzhome.us" target="_blank" rel="noopener noreferrer">Geeklist Generator</a>
+              <a href="https://mgonzalvez.github.io/agent-decker/" target="_blank" rel="noopener noreferrer">Agent Decker</a>
+            </nav>
+          </details>
+
+          <button id="theme-toggle-btn" class="theme-toggle" type="button" aria-label="Switch appearance" title="Switch appearance">
+            <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M20.5 15.2A8.5 8.5 0 0 1 8.8 3.5 8.5 8.5 0 1 0 20.5 15.2z" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="12" cy="12" r="3.5" />
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3l1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3l1.42-1.42" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="app-shell" id="main-content">
+      <nav class="section-nav" aria-label="Site sections">
+        <a href="./index.html">Home</a>
+        <a href="./tracker.html">Tracker</a>
+        <a href="./operators.html">Operators</a>
+        <a href="./telltale-signs.html" aria-current="page">Telltale signs</a>
+        <a href="./method.html">How we decide</a>
+      </nav>
+
+      <section class="panel" id="telltales">
+        <div class="panel-head">
+          <h1>Telltale signs</h1>
+          <span class="status-pill" id="telltale-count" role="status">Loading&hellip;</span>
+        </div>
+        <p class="section-lede">
+          Documented signs of AI-generated print-and-play, by group and genre. Printable puzzle,
+          deduction, and mystery products come first because most catalog entries are that kind.
+          Signs are added as the catalog grows.
+        </p>
+        <div id="telltale-groups"></div>
+      </section>
+    </main>
+
+    <footer class="footer-note">
+      <p>
+        AI Game Sniffer is maintained by Martin Gonzalvez as part of the
+        <a href="https://gonzhome.us">Gonzhome</a> print-and-play family.
+      </p>
+      <p>
+        Corrections or a project to review:
+        <a href="mailto:help@pnpfinder.com?subject=AI%20Game%20Sniffer">email the maintainer</a>.
+      </p>
+    </footer>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

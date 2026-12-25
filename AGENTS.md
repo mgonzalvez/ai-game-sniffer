@@ -4,7 +4,7 @@ Public tracker for AI-generated print-and-play projects: game entries, the opera
 
 ## Status
 
-- **Pre-go-live**: no GitHub remote, no DNS yet. Local only until the repo exists and `sniff.gonzhome.us` points at it.
+- **Pre-go-live**: repo + remote exist (`mgonzalvez/ai-game-sniffer`) and GitHub Pages is enabled (github.io 301s to the CNAME), but `sniff.gonzhome.us` DNS is not pointed at it yet — the site is not reachable. Local clone: `~/websites/ai-game-sniffer`.
 - Plan: `ai-game-sniffer-plan.md` (decisions locked 2026-12-24, all defaults approved).
 
 ## Architecture
@@ -38,7 +38,7 @@ Hand-editing: the JSON is the source of truth; one entity per line; ids are keba
 - `node --check app.js` — syntax.
 - Anti-pattern greps per DESIGN-STANDARD §11: `gradient`, `violet`, `translateY(-`, `backdrop-filter` outside header/dropdown, `transition: all`, fractional `font-weight`, `...` in display strings (use `…`).
 - Local preview: `python3 -m http.server 8087` from the repo root (fetch() needs http://, not file://) → open `http://127.0.0.1:8087/index.html`.
-- No CI yet (no remote).
+- No CI workflow yet.
 
 ## Go-live checklist (Martin's steps)
 

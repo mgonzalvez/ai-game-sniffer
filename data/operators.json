@@ -39,7 +39,7 @@
     {"id": "ultimate-gift-buyer", "brand": "Ultimate Gift Buyer", "entries": ["christmas-at-the-table"], "patterns": "agentmail.to + base44 combo; free → \"personalized kit\" paid funnel."},
     {"id": "first-make-club", "brand": "First Make Club", "entries": ["pass-the-credit"], "patterns": "agentmail.to + base44 combo; QR-code sung-example gimmick on a printable.", "related": ["tricktable-audio"]},
     {"id": "thats-me-puzzles", "brand": "That's Me Puzzles", "entries": ["family-puzzle-night"], "patterns": "base44 hosting; conversion copy on a puzzle product."},
-    {"id": "plot-parlor", "brand": "Plot & Parlor", "entries": ["nye-bingo"], "patterns": "Free demo → $7 nine-game pack; utm campaign.", "related": ["pocket-editions"]},
+    {"id": "plot-parlor", "brand": "Plot & Parlor", "entries": ["nye-bingo", "grand-hotel-golden-key", "grand-hotel-bellhops-invitation", "baby-shower-social", "the-midnight-rose"], "patterns": "Free demo → $7 nine-game pack; utm campaign. Dec 2026: four-title resubmission burst (6:28–6:36 AM) under utm_campaign=midnight_social_nye_2026; all removed.", "related": ["pocket-editions"]},
     {"id": "pocket-editions", "brand": "Pocket Editions", "entries": ["party-pocket", "party-pocket-printable-games"], "patterns": "chatgpt.site preview hosting; Martin: same creator as Plot & Parlor.", "related": ["plot-parlor"]},
     {"id": "tricktable-audio", "brand": "TrickTableAudio", "entries": ["buoy-watch-west-quay"], "patterns": "Martin: same creator as First Make Club.", "related": ["first-make-club"]},
     {"id": "unnecessarily-capable", "brand": "Unnecessarily Capable / Odd Hours Studio", "entries": ["operation-loose-ends"], "patterns": "chatgpt.site subdomain; brand-domain gmail."},
@@ -86,6 +86,14 @@
     {"id": "after-the-credits-studio", "brand": "After the Credits Studio", "entries": ["missing-fogbell-of-sablewick"], "patterns": "Payhip mystery PDF; not yet human-playtested."},
     {"id": "alex-research-development", "brand": "Alex Research & Development", "entries": ["alex-research-printable-puzzles"], "patterns": "AI-created under human oversight with no named human; Payhip."},
     {"id": "plum-letter", "brand": "Plum Letter", "entries": ["plum-letter"], "patterns": "Etsy shop; component-scoped artwork disclosure."},
-    {"id": "mark011011", "brand": "Mark011011", "entries": ["mark011011-last-tram"], "patterns": "itch.io; brand handle as designer; AI assisted writing/code/illustrations."}
+    {"id": "mark011011", "brand": "Mark011011", "entries": ["mark011011-last-tram"], "patterns": "itch.io; brand handle as designer; AI assisted writing/code/illustrations."},
+    {"id": "hot-streak-club", "brand": "Hot Streak Club", "entries": ["christmas-gift-hunt"], "patterns": "Brand-as-designer; ?from=eve-reader-pnpfinder tracking; page-count + US Letter/A4 conversion copy; no disclosure."},
+    {"id": "little-dungeons", "brand": "Little Dungeons", "entries": ["365-little-dungeons", "down-the-old-well"], "patterns": "Designer field \"(AI agents)\"; \"checked with software\" / \"tested by simulation\" verification claims; free sampler → paid; brand proton.me mailbox."},
+    {"id": "hearth", "brand": "Hearth (mind-2)", "entries": ["birthday-post-dragons-wish"], "patterns": "AI persona designer; agentmail.to mailbox; free hunt → paid hunts; Nostr CDN hosting."},
+    {"id": "fauxduce", "brand": "Fauxduce", "entries": ["the-wedding-cake"], "patterns": "AI agent submits its own work (\"which is also submitting it\"); pages.dev hosting; free browser case → Gumroad."},
+    {"id": "una-ronda-mas", "brand": "Una ronda más", "entries": ["el-faro-de-las-12"], "patterns": "Brand-as-designer; Ko-fi; offline browser version copy; Spanish-only."},
+    {"id": "clue-lantern-studio", "brand": "Clue Lantern Studio", "entries": ["the-lantern-lock"], "patterns": "pages.dev hosting; unique-solution verification claim; free → Payhip; real-name personal mailbox (human trace, no name on row)."},
+    {"id": "last-train-mystery", "brand": "Last Train Mystery", "entries": ["the-eleven-minute-alibi"], "patterns": "Etsy digital; 43-page document-count marketing; \"no codes, no app, no host\" conversion copy; brand-as-designer."},
+    {"id": "chimecar-games", "brand": "Chimecar Games", "entries": ["twelvebound-express"], "patterns": "Brand-as-designer; personal email + itch handle match (human trace); Martin removed anyway."}
   ]
 }

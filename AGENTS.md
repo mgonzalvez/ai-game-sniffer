@@ -4,7 +4,7 @@ Public tracker for AI-generated print-and-play projects: game entries, the opera
 
 ## Status
 
-- **Pre-go-live**: repo + remote exist (`mgonzalvez/ai-game-sniffer`) and GitHub Pages is enabled (github.io 301s to the CNAME), but `sniff.gonzhome.us` DNS is not pointed at it yet — the site is not reachable. Local clone: `~/websites/ai-game-sniffer`.
+- **Pre-go-live**: repo + remote exist (`mgonzalvez/ai-game-sniffer`); GitHub Pages enabled. CNAME stripped 2026-12-24 — the site serves directly at `mgonzalvez.github.io/ai-game-sniffer/` meanwhile; `sniff.gonzhome.us` DNS still pending. Re-add the `CNAME` file + the DNS record (go-live step 3) to restore the family domain.
 - Plan: `ai-game-sniffer-plan.md` (decisions locked 2026-12-24, all defaults approved).
 
 ## Architecture
@@ -43,7 +43,7 @@ Hand-editing: the JSON is the source of truth; one entity per line; ids are keba
 ## Go-live checklist (Martin's steps)
 
 1. Create GitHub repo `mgonzalvez/ai-game-sniffer`; add remote; push on go-ahead.
-2. Enable GitHub Pages from `main` (repo root). `CNAME` already contains `sniff.gonzhome.us` — Pages will warn "invalid CNAME" until DNS exists; expected.
+2. Enable GitHub Pages from `main` (repo root). (2026-12-24: CNAME stripped — site serves at the github.io path; see Status.)
 3. DNS: point `sniff.gonzhome.us` at GitHub Pages (CNAME record or the A/AAAA set GitHub Pages documents).
 4. Add AI Game Sniffer to the family Related Sites dropdowns on sibling sites (this site's dropdown already lists the family).
 5. Cloudflare beacon: only if the site ever moves behind Cloudflare (family rule: beacons on Cloudflare-fronted domains only). Not needed on GitHub Pages.

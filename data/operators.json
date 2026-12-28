@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "note": "Operator profiles seeded 2026-12-24 from the pnpfinder removal catalog. 'patterns' quotes the catalog's recorded observations; 'related' marks Martin's recorded same-creator links. No identifiers: clustering facts are described, never enumerated (no mailbox addresses, no parent/workspace IDs).",
+  "note": "Operator profiles seeded 2026-12-24 from the pnpfinder removal catalog. 'patterns' quotes the catalog's recorded observations; 'related' marks Martin's recorded same-creator links. No identifiers: clustering facts are described, never enumerated (no mailbox addresses, no parent/workspace IDs). 2026-12-28: added 9 operators from the pnpfinder rows 240–251 batch (Grumpy Mike Games covers 2 entries).",
   "operators": [
     {"id": "northlamp-games", "brand": "Northlamp Games", "entries": ["northlamp-mystery-pair"], "patterns": "Product hosted on a chatgpt.site subdomain; whole-product disclosure with no human name attached."},
     {"id": "aftercart-studio", "brand": "Aftercart Studio", "entries": ["last-light-at-bracken-point"]},
@@ -94,6 +94,15 @@
     {"id": "una-ronda-mas", "brand": "Una ronda más", "entries": ["el-faro-de-las-12"], "patterns": "Brand-as-designer; Ko-fi; offline browser version copy; Spanish-only."},
     {"id": "clue-lantern-studio", "brand": "Clue Lantern Studio", "entries": ["the-lantern-lock"], "patterns": "pages.dev hosting; unique-solution verification claim; free → Payhip; real-name personal mailbox (human trace, no name on row)."},
     {"id": "last-train-mystery", "brand": "Last Train Mystery", "entries": ["the-eleven-minute-alibi"], "patterns": "Etsy digital; 43-page document-count marketing; \"no codes, no app, no host\" conversion copy; brand-as-designer."},
-    {"id": "chimecar-games", "brand": "Chimecar Games", "entries": ["twelvebound-express"], "patterns": "Brand-as-designer; personal email + itch handle match (human trace); Martin removed anyway."}
+    {"id": "chimecar-games", "brand": "Chimecar Games", "entries": ["twelvebound-express"], "patterns": "Brand-as-designer; personal email + itch handle match (human trace); Martin removed anyway."},
+    {"id": "meridian-puzzle-works", "brand": "Meridian Puzzle Works", "entries": ["the-meridian-capsule"], "patterns": "Brand-as-designer = publisher = store (Shopify); free sample -> paid; AI-assisted designer field; no human name."},
+    {"id": "castle-veil-press", "brand": "Castle & Veil Press", "entries": ["the-reel-that-never-aired"], "patterns": "Brand-as-designer; Payhip; component-scoped disclosure (writing + layout); no human name."},
+    {"id": "kays-finds", "brand": "Kay's Finds", "entries": ["the-museum-of-missing-details"], "patterns": "Whole-product AI disclosure, unscoped; Payhip utm + personal blog; human trace but no named-human review."},
+    {"id": "casefile-arcade", "brand": "Casefile Arcade", "entries": ["case-97-midnight-cartridge"], "patterns": "Brand-as-designer; Payhip; EN+ES; hedging on age suitability; no human name."},
+    {"id": "workflow-bench", "brand": "Workflow Bench", "entries": ["four-clues-to-light-the-lantern"], "patterns": "Brand-as-designer; itch.io; unique-solution verification claim + not-yet-playtested hedging; free preview -> paid."},
+    {"id": "grandkid-letters", "brand": "Grandkid Letters", "entries": ["the-missing-birthday-star"], "patterns": "AI assistant self-identifies as submitter; base44 file hosting; brand support mailbox on own domain; free -> paid; no human name."},
+    {"id": "ivy-cluewell", "brand": "Ivy Cluewell", "entries": ["who-fooled-you-watch-hotel-corvin"], "patterns": "No disclosure; printable mystery PDF + page count + free-sample funnel; persona designer name vs. personal mailbox mismatch; Gumroad."},
+    {"id": "mystery-stories", "brand": "Mystery Stories", "entries": ["the-contradiction-files"], "patterns": "No disclosure; utm tracking + offline browser game + page-count copy + estimates hedging; brand-as-designer = publisher = store; Gumroad."},
+    {"id": "grumpy-mike-games", "brand": "Grumpy Mike Games / Grumpy Mike's Outpost", "entries": ["the-last-slice", "clue-dash-crack-four-cases"], "patterns": "Two entries sharing a business-name yahoo mailbox (unrelated to the game brand) + itch brand; AI disclosure + automated-QA marketing; persona brand-as-designer; no human name."}
   ]
 }

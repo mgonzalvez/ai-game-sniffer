@@ -850,6 +850,22 @@
         "the-travel-desk"
       ],
       "patterns": "Whole-product disclosure naming a specific AI tool + model; designer = publisher = store under one brand; brand-named support mailbox on a custom domain with no human name; free-sample funnel to a paid pack; 'offline desktop games' download feature. Custom domain registered 2025 (predates the submission), so age is not a marker here."
+    },
+    {
+      "id": "picsdesign",
+      "brand": "Picsdesign",
+      "entries": [
+        "snowbound-observatory"
+      ],
+      "patterns": "Disclosure carried in the designer field ('Picsdesign (AI-assisted original design)'); designer = publisher = store under one brand; simulation-verification + page-count-per-paper-size markers; spam-sounding random-string gmail; bulk AI-assisted printable catalog (coloring, paint-by-number, planners); no human name."
+    },
+    {
+      "id": "yunaristudio",
+      "brand": "YUNARISTUDIO",
+      "entries": [
+        "two-lanterns"
+      ],
+      "patterns": "AI-DIRECT attribution in the designer field ('YUNARISTUDIO (AI-DIRECT)') and description; designer = publisher = store under one brand; pnpfinder utm tracking; brand-named gmail with 'ai' + year suffix; content-farm blog hosting the product image; no human name."
     }
   ]
 }

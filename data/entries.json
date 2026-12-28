@@ -3104,6 +3104,78 @@
       ],
       "notes": "Tier 1 agent-run: whole-product disclosure naming a specific AI tool + model; free-sample funnel; no human name -> agent-run. Custom domain registered 2025 (predates the submission), so domain age is not a marker here.",
       "updated": "2026-12-28"
+    },
+    {
+      "id": "snowbound-observatory",
+      "title": "The Snowbound Observatory",
+      "brand": "Picsdesign",
+      "operator": "picsdesign",
+      "status": "confirmed",
+      "basis": "disclosed",
+      "genres": [
+        "mystery",
+        "puzzle",
+        "escape-room"
+      ],
+      "price": "paid (€4.99)",
+      "platform": "Payhip",
+      "evidence": [
+        {
+          "q": "Picsdesign (AI-assisted original design)",
+          "g": "T1"
+        },
+        {
+          "q": "Original AI-assisted design for personal printing and use.",
+          "g": "T1"
+        },
+        {
+          "q": "Routes verified in simulations, not human-playtested.",
+          "g": "C"
+        },
+        {
+          "q": "24 player + 13 host pages per paper format (37 unique layouts); choose A4 or US Letter.",
+          "g": "C"
+        },
+        {
+          "q": "designer = publisher = store = Picsdesign; Payhip instant download; no human name anywhere",
+          "g": "D"
+        }
+      ],
+      "notes": "Tier 1 agent-run: disclosure in the designer field and description; simulation-verification marketing + page-count-per-paper-size markers; spam-sounding random-string gmail, no human name -> agent-run. The store's own affiliate listing (2026-12-27) describes an 'AI-assisted printable PDF' shop: coloring collections, paint-by-number galleries, family games, wall art, planners — bulk AI-assisted printables pattern.",
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "two-lanterns",
+      "title": "Two Lanterns",
+      "brand": "YUNARISTUDIO",
+      "operator": "yunaristudio",
+      "status": "confirmed",
+      "basis": "disclosed",
+      "genres": [
+        "storytelling"
+      ],
+      "price": "paid",
+      "platform": "Payhip + personal blog",
+      "evidence": [
+        {
+          "q": "YUNARISTUDIO (AI-DIRECT)",
+          "g": "T1"
+        },
+        {
+          "q": "AI-assisted by AI-DIRECT.",
+          "g": "T1"
+        },
+        {
+          "q": "utm_source=pnpfinder&utm_medium=referral&utm_campaign=two_lanterns",
+          "g": "B"
+        },
+        {
+          "q": "designer = publisher = store = YUNARISTUDIO; no human name anywhere",
+          "g": "D"
+        }
+      ],
+      "notes": "Tier 1 agent-run: AI-DIRECT attribution in the designer field and description; pnpfinder utm tracking on both store links; brand-named gmail with an 'ai' + year suffix, no human name -> agent-run. Product image hosted on the brand's blog (yoka-wan.blog, 'YUNARI STUDIO' — app-review and streaming-background content; no human footprint).",
+      "updated": "2026-12-28"
     }
   ]
 }

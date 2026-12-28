@@ -453,7 +453,7 @@ function renderCumulative() {
   const stat = $("#cum-stat");
   if (stat) stat.textContent = String(last.cumulative);
   const statLabel = $("#cum-stat-label");
-  if (statLabel) statLabel.textContent = `AI-generated games identified & removed since ${first.label}`;
+  if (statLabel) statLabel.textContent = `AI-generated games identified & removed from PnPFinder since ${first.label}`;
 
   const ratesHost = $("#cum-rates");
   if (ratesHost) {

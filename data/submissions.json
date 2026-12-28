@@ -16,7 +16,7 @@
     "milestones": [
       {"date": "2026-08-01", "label": "Aug 2026", "cumulative": 0},
       {"date": "2026-12-18", "label": "Dec 18", "cumulative": 58},
-      {"date": "2026-12-28", "label": "Dec 28", "cumulative": 109}
+      {"date": "2026-12-28", "label": "Dec 28", "cumulative": 108}
     ]
   }
 }

@@ -1060,6 +1060,130 @@ section[id],
   border-bottom: 0;
 }
 
+/* ===== Submissions: cumulative growth ===== */
+.cum-hero {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin: 18px 0 6px;
+}
+
+.cum-hero-num {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 2.8rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: var(--accent-solid);
+}
+
+.cum-hero-label {
+  max-width: 56ch;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.cum-chart {
+  margin: 18px 0 6px;
+}
+
+.cum-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.cum-grid {
+  stroke: var(--panel-border);
+  stroke-width: 1;
+}
+
+.cum-axis-label {
+  fill: var(--muted);
+  font-family: var(--mono);
+  font-size: 11px;
+}
+
+.cum-area {
+  fill: var(--accent-soft);
+}
+
+.cum-line {
+  fill: none;
+  stroke: var(--accent-solid);
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.cum-dot {
+  fill: var(--accent-solid);
+  stroke: var(--surface-solid);
+  stroke-width: 1.5;
+}
+
+.cum-rates {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  margin: 14px 0 0;
+}
+
+.cum-rate {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 0.85rem;
+}
+
+.cum-rate-window {
+  color: var(--text-secondary);
+}
+
+.cum-rate-value {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.cum-rate-count {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.cum-milestones {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 14px 0 0;
+  border-top: 1px solid var(--panel-border);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 26px;
+}
+
+.cum-milestone {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 0.85rem;
+}
+
+.cum-ms-label {
+  color: var(--text-secondary);
+}
+
+.cum-ms-count {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  color: var(--ink);
+}
+
 /* ===== Method ===== */
 .method h2 {
   margin: 18px 0 6px;

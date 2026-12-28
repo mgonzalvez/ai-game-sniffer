@@ -6,7 +6,7 @@
 const THEME_KEY = "sniffer-theme";
 const VIEW_KEY = "sniffer-view";
 
-const data = { entries: [], operators: [], telltales: [], batches: [], baseline: null };
+const data = { entries: [], operators: [], telltales: [], batches: [], baseline: null, cumulative: null };
 const state = { status: "all", query: "", genre: null, view: "detailed" };
 
 const SCOPES = [
@@ -429,6 +429,114 @@ function renderSubmissions() {
   wrap.append(table);
 }
 
+/* ===== Submissions: cumulative growth (submissions.html) ===== */
+
+const SVGNS = "http://www.w3.org/2000/svg";
+
+function svgEl(tag, attrs) {
+  const el = document.createElementNS(SVGNS, tag);
+  if (attrs) for (const k in attrs) el.setAttribute(k, attrs[k]);
+  return el;
+}
+
+function renderCumulative() {
+  const cum = data.cumulative;
+  const chartHost = $("#cum-chart");
+  if (!cum || !cum.milestones || !cum.milestones.length || !chartHost) return;
+  const ms = cum.milestones;
+  const first = ms[0];
+  const last = ms[ms.length - 1];
+
+  const pill = $("#cum-pill");
+  if (pill) pill.textContent = "Aug\u2013Dec 2026";
+
+  const stat = $("#cum-stat");
+  if (stat) stat.textContent = String(last.cumulative);
+  const statLabel = $("#cum-stat-label");
+  if (statLabel) statLabel.textContent = `AI-generated games identified & removed since ${first.label}`;
+
+  const ratesHost = $("#cum-rates");
+  if (ratesHost) {
+    ratesHost.textContent = "";
+    for (let i = 1; i < ms.length; i++) {
+      const a = ms[i - 1];
+      const b = ms[i];
+      const days = (new Date(b.date) - new Date(a.date)) / 86400000;
+      const perDay = days > 0 ? (b.cumulative - a.cumulative) / days : 0;
+      const row = node("div", "cum-rate");
+      row.append(node("span", "cum-rate-window", `${a.label} \u2192 ${b.label}`));
+      row.append(node("span", "cum-rate-value", `${perDay.toFixed(1)} / day`));
+      row.append(node("span", "cum-rate-count", `+${b.cumulative - a.cumulative}`));
+      ratesHost.append(row);
+    }
+  }
+
+  const msHost = $("#cum-milestones");
+  if (msHost) {
+    msHost.textContent = "";
+    for (const m of ms) {
+      const li = node("li", "cum-milestone");
+      li.append(node("span", "cum-ms-label", m.label));
+      li.append(node("span", "cum-ms-count", String(m.cumulative)));
+      msHost.append(li);
+    }
+  }
+
+  // Time-proportional area/line: the slope IS the daily rate, so the
+  // slow-then-explosive curve shows the rate rising without extra annotation.
+  const W = 640, H = 240, padL = 44, padR = 16, padT = 16, padB = 36;
+  const plotW = W - padL - padR, plotH = H - padT - padB;
+  const baseY = padT + plotH;
+  const t0 = new Date(first.date).getTime();
+  const tN = new Date(last.date).getTime();
+  const spanDays = Math.max(1, (tN - t0) / 86400000);
+  const dayOf = (d) => (new Date(d).getTime() - t0) / 86400000;
+  const xOf = (d) => padL + (dayOf(d) / spanDays) * plotW;
+  const yMax = Math.max(10, Math.ceil((last.cumulative * 1.1) / 20) * 20);
+  const yOf = (v) => baseY - (v / yMax) * plotH;
+
+  const svg = svgEl("svg", {
+    viewBox: `0 0 ${W} ${H}`,
+    class: "cum-svg",
+    role: "img",
+    "aria-label": `Cumulative AI-generated games identified and removed, from ${first.label} (${first.cumulative}) to ${last.label} (${last.cumulative})`,
+  });
+
+  const steps = 3;
+  for (let i = 0; i <= steps; i++) {
+    const v = (yMax / steps) * i;
+    const y = yOf(v);
+    svg.append(svgEl("line", { x1: padL, y1: y, x2: W - padR, y2: y, class: "cum-grid" }));
+    const lbl = svgEl("text", { x: padL - 8, y: y + 4, class: "cum-axis-label", "text-anchor": "end" });
+    lbl.textContent = String(Math.round(v));
+    svg.append(lbl);
+  }
+
+  const monthStarts = [
+    ["2026-08-01", "Aug"], ["2026-09-01", "Sep"], ["2026-10-01", "Oct"],
+    ["2026-11-01", "Nov"], ["2026-12-01", "Dec"],
+  ];
+  for (const [d, name] of monthStarts) {
+    const x = xOf(d);
+    if (x < padL - 1 || x > W - padR + 1) continue;
+    const lbl = svgEl("text", { x: x, y: H - padB + 20, class: "cum-axis-label", "text-anchor": "middle" });
+    lbl.textContent = name;
+    svg.append(lbl);
+  }
+
+  const pts = ms.map((m) => [xOf(m.date), yOf(m.cumulative)]);
+  const lineD = pts.map((pt, i) => `${i === 0 ? "M" : "L"}${pt[0].toFixed(1)},${pt[1].toFixed(1)}`).join(" ");
+  const areaD = `${lineD} L${pts[pts.length - 1][0].toFixed(1)},${baseY} L${pts[0][0].toFixed(1)},${baseY} Z`;
+  svg.append(svgEl("path", { d: areaD, class: "cum-area" }));
+  svg.append(svgEl("path", { d: lineD, class: "cum-line" }));
+  for (const m of ms) {
+    svg.append(svgEl("circle", { cx: xOf(m.date).toFixed(1), cy: yOf(m.cumulative).toFixed(1), r: 4, class: "cum-dot" }));
+  }
+
+  chartHost.textContent = "";
+  chartHost.append(svg);
+}
+
 /* ===== Home (index.html) ===== */
 
 function renderHomeCounts() {
@@ -471,6 +579,7 @@ async function init() {
     data.telltales = telltalesDoc.telltales;
     data.batches = submissionsDoc.batches || [];
     data.baseline = submissionsDoc.baseline || null;
+    data.cumulative = submissionsDoc.cumulative || null;
 
     renderHomeCounts();
 
@@ -485,6 +594,7 @@ async function init() {
     if ($("#operator-list")) renderOperators();
     if ($("#telltale-groups")) renderTelltales();
     if ($("#sub-chart")) renderSubmissions();
+    if ($("#cum-chart")) renderCumulative();
   } catch (error) {
     console.error("AI Game Sniffer: data failed to load", error);
     const pill = $("#entry-count");

@@ -10,5 +10,13 @@
     {"id": "batch-2026-12-23", "date": "2026-12-23", "label": "Dec 23", "catalog": "C", "reviewed": 7, "human": 3, "ai": 4, "tier1": 4, "tier2": 0, "ai_pct": 57.1},
     {"id": "batch-2026-12-26", "date": "2026-12-26", "label": "Dec 26", "catalog": "E", "reviewed": 16, "human": 3, "ai": 13, "ai_pct": 81.3},
     {"id": "batch-2026-12-28", "date": "2026-12-28", "label": "Dec 28", "catalog": "F", "reviewed": 12, "human": 2, "ai": 10, "tier1": 8, "tier2": 2, "ai_pct": 83.3}
-  ]
+  ],
+  "cumulative": {
+    "note": "Running total of AI-generated game submissions identified and removed from PnPFinder. Original submission timestamps were not preserved when rows moved to the AI Games Removed tab, so these are Martin's removal counts at each checkpoint.",
+    "milestones": [
+      {"date": "2026-08-01", "label": "Aug 2026", "cumulative": 0},
+      {"date": "2026-12-18", "label": "Dec 18", "cumulative": 58},
+      {"date": "2026-12-28", "label": "Dec 28", "cumulative": 109}
+    ]
+  }
 }

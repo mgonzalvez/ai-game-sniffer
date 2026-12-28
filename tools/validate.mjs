@@ -116,7 +116,7 @@ for (const t of telltales) {
 }
 
 // Submissions (human vs AI review batches).
-const { batches, baseline } = submissionsDoc;
+const { batches, baseline, cumulative } = submissionsDoc;
 if (!Array.isArray(batches) || batches.length === 0) fail("submissions: batches must be a non-empty array");
 const batchIds = new Set();
 for (const b of batches || []) {
@@ -136,6 +136,26 @@ for (const b of batches || []) {
   }
 }
 if (baseline != null && typeof baseline.ai_pct !== "number") fail("submissions baseline: ai_pct must be a number");
+
+// Cumulative milestones: chronological, non-decreasing.
+if (cumulative != null) {
+  if (!Array.isArray(cumulative.milestones) || cumulative.milestones.length === 0)
+    fail("submissions cumulative: milestones must be a non-empty array");
+  let prevDate = "";
+  let prevCount = -1;
+  for (const m of cumulative.milestones || []) {
+    const where = `cumulative milestone ${m.date || "(no date)"}`;
+    for (const f of ["date", "label", "cumulative"]) {
+      if (m[f] == null) fail(`${where}: missing field ${f}`);
+    }
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(m.date || "")) fail(`${where}: date must be YYYY-MM-DD`);
+    if (typeof m.cumulative !== "number" || m.cumulative < 0) fail(`${where}: cumulative must be a non-negative number`);
+    if (m.date && m.date < prevDate) fail(`${where}: milestones must be chronological`);
+    if (typeof m.cumulative === "number" && m.cumulative < prevCount) fail(`${where}: cumulative must be non-decreasing`);
+    if (m.date) prevDate = m.date;
+    if (typeof m.cumulative === "number") prevCount = m.cumulative;
+  }
+}
 
 if (errors.length) {
   console.error(`FAIL — ${errors.length} problem(s):`);

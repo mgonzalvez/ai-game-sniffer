@@ -9,9 +9,7 @@
   "batches": [
     {"id": "batch-2026-12-23", "date": "2026-12-23", "label": "Dec 23", "catalog": "C", "reviewed": 7, "human": 3, "ai": 4, "tier1": 4, "tier2": 0, "ai_pct": 57.1},
     {"id": "batch-2026-12-26", "date": "2026-12-26", "label": "Dec 26", "catalog": "E", "reviewed": 16, "human": 3, "ai": 13, "ai_pct": 81.3},
-    {"id": "batch-2026-12-28", "date": "2026-12-28", "label": "Dec 28", "catalog": "F", "reviewed": 12, "human": 2, "ai": 10, "tier1": 8, "tier2": 2, "ai_pct": 83.3},
-    {"id": "batch-2026-12-28-g", "date": "2026-12-28", "label": "Dec 28 (2)", "catalog": "G", "reviewed": 4, "human": 2, "ai": 2, "tier1": 2, "tier2": 0, "ai_pct": 50.0},
-    {"id": "batch-2026-12-28-h", "date": "2026-12-28", "label": "Dec 28 (3)", "catalog": "H", "reviewed": 2, "human": 0, "ai": 2, "tier1": 2, "tier2": 0, "ai_pct": 100.0}
+    {"id": "batch-2026-12-28", "date": "2026-12-28", "label": "Dec 28", "catalog": "F/G/H", "reviewed": 18, "human": 4, "ai": 14, "tier1": 12, "tier2": 2, "ai_pct": 77.8}
   ],
   "cumulative": {
     "note": "Running total of AI-generated game submissions identified and removed from PnPFinder. Original submission timestamps were not preserved when rows moved to the AI Games Removed tab, so these are Martin's removal counts at each checkpoint.",

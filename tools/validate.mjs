@@ -24,7 +24,8 @@ const ENTRIES_SCHEMA = 1;
 const entriesDoc = loadJson("data/entries.json");
 const operatorsDoc = loadJson("data/operators.json");
 const telltalesDoc = loadJson("data/telltales.json");
-if (!entriesDoc || !operatorsDoc || !telltalesDoc) {
+const submissionsDoc = loadJson("data/submissions.json");
+if (!entriesDoc || !operatorsDoc || !telltalesDoc || !submissionsDoc) {
   console.error("FAIL\n" + errors.join("\n"));
   process.exit(1);
 }
@@ -39,7 +40,7 @@ if (!Array.isArray(entries) || !Array.isArray(operators) || !Array.isArray(tellt
 }
 
 // PII guard on raw file text (catches what schema checks would miss).
-for (const rel of ["data/entries.json", "data/operators.json", "data/telltales.json"]) {
+for (const rel of ["data/entries.json", "data/operators.json", "data/telltales.json", "data/submissions.json"]) {
   const raw = readFileSync(join(root, rel), "utf8");
   const m = raw.match(EMAIL);
   if (m) fail(`${rel}: email-like string found: ${m[0]} (PII rule — describe mailboxes, never address them)`);
@@ -114,6 +115,28 @@ for (const t of telltales) {
   }
 }
 
+// Submissions (human vs AI review batches).
+const { batches, baseline } = submissionsDoc;
+if (!Array.isArray(batches) || batches.length === 0) fail("submissions: batches must be a non-empty array");
+const batchIds = new Set();
+for (const b of batches || []) {
+  const where = `batch ${b.id || "(no id)"}`;
+  for (const f of ["id", "date", "label", "reviewed", "human", "ai", "ai_pct"]) {
+    if (b[f] == null) fail(`${where}: missing field ${f}`);
+  }
+  if (batchIds.has(b.id)) fail(`${where}: duplicate id`);
+  batchIds.add(b.id);
+  if (b.reviewed != null && b.human != null && b.ai != null && b.reviewed !== b.human + b.ai)
+    fail(`${where}: reviewed (${b.reviewed}) != human (${b.human}) + ai (${b.ai})`);
+  if (b.ai_pct != null && (b.ai_pct < 0 || b.ai_pct > 100)) fail(`${where}: ai_pct out of range`);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(b.date || "")) fail(`${where}: date must be YYYY-MM-DD`);
+  if (b.reviewed && b.ai != null && b.ai_pct != null) {
+    const expected = (b.ai / b.reviewed) * 100;
+    if (Math.abs(expected - b.ai_pct) > 0.6) fail(`${where}: ai_pct ${b.ai_pct} != ai/reviewed ${expected.toFixed(1)}`);
+  }
+}
+if (baseline != null && typeof baseline.ai_pct !== "number") fail("submissions baseline: ai_pct must be a number");
+
 if (errors.length) {
   console.error(`FAIL — ${errors.length} problem(s):`);
   for (const e of errors) console.error("  - " + e);
@@ -124,5 +147,5 @@ const suspected = entries.filter((e) => e.status === "suspected").length;
 const cleared = entries.filter((e) => e.status === "cleared").length;
 console.log(
   `OK — ${entries.length} entries (${entries.length - suspected - cleared} confirmed, ${suspected} suspected, ${cleared} cleared), ` +
-    `${operators.length} operators, ${telltales.length} telltale signs. Referential integrity clean, no PII found.`
+    `${operators.length} operators, ${telltales.length} telltale signs, ${batches.length} submission batches. Referential integrity clean, no PII found.`
 );

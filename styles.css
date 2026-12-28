@@ -911,6 +911,155 @@ section[id],
   opacity: 0.55;
 }
 
+/* ===== Submissions (human vs AI trend) ===== */
+.sub-stat {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin: 20px 0 2px;
+}
+
+.sub-stat-pct {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: var(--accent-solid);
+}
+
+.sub-stat-label {
+  max-width: 54ch;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.sub-baseline {
+  margin: 8px 0 0;
+  max-width: 78ch;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.sub-chart {
+  display: flex;
+  align-items: stretch;
+  gap: 16px;
+  height: 230px;
+  margin: 22px 0 4px;
+}
+
+.sub-col {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+}
+
+.sub-col-pct {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.sub-bar {
+  flex: 1 1 auto;
+  width: min(70px, 100%);
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--panel-border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--surface-solid);
+}
+
+.sub-seg-ai {
+  background: var(--accent-solid);
+}
+
+.sub-seg-human {
+  background: var(--surface-muted);
+}
+
+.sub-col-date {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.sub-legend {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin: 12px 0 0;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.sub-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.sub-swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  border: 1px solid var(--panel-border);
+}
+
+.sub-swatch-ai {
+  background: var(--accent-solid);
+}
+
+.sub-swatch-human {
+  background: var(--surface-muted);
+}
+
+.sub-table-wrap {
+  margin-top: 22px;
+  overflow-x: auto;
+}
+
+.sub-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.sub-table th,
+.sub-table td {
+  padding: 8px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--panel-border);
+}
+
+.sub-table th {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.sub-table td.num,
+.sub-table th.num {
+  text-align: right;
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.sub-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
 /* ===== Method ===== */
 .method h2 {
   margin: 18px 0 6px;

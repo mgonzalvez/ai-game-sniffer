@@ -9,13 +9,14 @@ Public tracker for AI-generated print-and-play projects: game entries, the opera
 
 ## Architecture
 
-- Pages: `index.html` (home: intro + section index + status legend), `tracker.html` (filterable entry list with Detailed/Compact view toggle, persisted under `sniffer-view`), `operators.html`, `telltale-signs.html`, `method.html` (static). Shared family header (brand, Related Sites dropdown, theme toggle), page-nav pills with `aria-current`, and footer on every page.
+- Pages: `index.html` (home: intro + section index + status legend), `tracker.html` (filterable entry list with Detailed/Compact view toggle, persisted under `sniffer-view`), `operators.html`, `telltale-signs.html`, `submissions.html` (human-vs-AI submission trend by review batch), `method.html` (static). Shared family header (brand, Related Sites dropdown, theme toggle), page-nav pills with `aria-current`, and footer on every page.
 - `app.js` — ES module, one file for all pages. Fetches `data/*.json`, builds DOM with `createElement`/`textContent` only (never `innerHTML` with data strings); renderers guarded by element presence. Tracker filters: status select, genre chips (single-toggle), text search. Theme toggle persists under `sniffer-theme`; pre-render bootstrap in `<head>` prevents flash. Cross-page anchors: entries link to `operators.html#o-…`; operators and telltale examples link to `tracker.html#e-…`.
 - `styles.css` — DESIGN-STANDARD token block verbatim + site components. Link is versioned (`?v=YYYYMMDD`) — bump whenever tokens/markup change together.
 - `favicon.svg` — stroke-based sniffer-nose mark (per-site identity, not tokenized — family convention).
 - `data/entries.json` — tracker entries. Schema: `id`, `title`, `brand`, `operator`, `status` (confirmed|suspected|cleared), `basis` (disclosed|removed), `genres[]`, `price` (optional), `platform`, `evidence[{q, g}]`, `notes` (optional), `updated` (YYYY-MM-DD). Evidence groups: `T1` = disclosure, `A`–`D` = marker groups (infrastructure / business model / language+format / identity), `note` = Martin's verbatim removal note, `obs` = observation (e.g. RDAP age).
 - `data/operators.json` — `id`, `brand`, `entries[]`, `patterns` (optional), `related[]` (same-creator links).
 - `data/telltales.json` — `id`, `name`, `scope` (universal|puzzle-deduction-mystery), `group` (A–D), `body`, `examples[]` (entry ids), `added`.
+- `data/submissions.json` — human-vs-AI split of PnPFinder submissions by review batch. `baseline` (optional cumulative context point), `batches[]`: `id`, `date`, `label`, `catalog`, `reviewed`, `human`, `ai`, optional `tier1`/`tier2`, `ai_pct`. The validator enforces `reviewed = human + ai` and ai_pct consistency.
 - `tools/validate.mjs` — `node tools/validate.mjs`: schema, enums, unique ids, referential integrity, and a PII guard that FAILS the build on any email-like string in `data/`.
 
 ## Content rules (non-negotiable)

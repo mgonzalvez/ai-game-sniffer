@@ -6,7 +6,7 @@
 const THEME_KEY = "sniffer-theme";
 const VIEW_KEY = "sniffer-view";
 
-const data = { entries: [], operators: [], telltales: [] };
+const data = { entries: [], operators: [], telltales: [], batches: [], baseline: null };
 const state = { status: "all", query: "", genre: null, view: "detailed" };
 
 const SCOPES = [
@@ -345,6 +345,90 @@ function renderTelltales() {
   if (pill) pill.textContent = `${data.telltales.length} signs`;
 }
 
+/* ===== Submissions (submissions.html) ===== */
+
+function fmtPct(n) {
+  return `${Math.round(n)}%`;
+}
+
+function renderSubmissions() {
+  const batches = data.batches;
+  const chart = $("#sub-chart");
+  if (!chart || !batches.length) return;
+
+  const latest = batches[batches.length - 1];
+
+  const pill = $("#submission-count");
+  if (pill) pill.textContent = `${batches.length} batches`;
+
+  const statPct = $("#sub-stat-pct");
+  if (statPct) statPct.textContent = fmtPct(latest.ai_pct);
+  const statLabel = $("#sub-stat-label");
+  if (statLabel)
+    statLabel.textContent = `AI-generated share of the latest review batch (${latest.label}, ${latest.reviewed} reviewed)`;
+
+  const baselineNote = $("#sub-baseline-note");
+  if (baselineNote && data.baseline)
+    baselineNote.textContent = `For context, AI submissions were about ${data.baseline.ai_pct}% of all PnPFinder submissions as of ${data.baseline.date} — a running total across the catalog up to that point, not one batch.`;
+
+  // One stacked column per batch; the AI share rises from the base.
+  chart.textContent = "";
+  for (const b of batches) {
+    const col = node("div", "sub-col");
+    col.append(node("div", "sub-col-pct", fmtPct(b.ai_pct)));
+    const bar = node("div", "sub-bar");
+    const human = node("div", "sub-seg sub-seg-human");
+    human.style.height = `${100 - b.ai_pct}%`;
+    const ai = node("div", "sub-seg sub-seg-ai");
+    ai.style.height = `${b.ai_pct}%`;
+    bar.append(human, ai);
+    col.append(bar);
+    col.append(node("div", "sub-col-date", b.label));
+    chart.append(col);
+  }
+  chart.setAttribute("role", "img");
+  chart.setAttribute(
+    "aria-label",
+    "AI-generated share of reviewed submissions by batch: " +
+      batches.map((b) => `${b.label} ${fmtPct(b.ai_pct)}`).join(", ")
+  );
+
+  const wrap = $("#sub-table-wrap");
+  if (!wrap) return;
+  wrap.textContent = "";
+  const table = node("table", "sub-table");
+  const thead = node("thead");
+  const headRow = node("tr");
+  const heads = [
+    ["Batch", null],
+    ["Reviewed", "num"],
+    ["Human", "num"],
+["AI", "num"],
+    ["AI share", "num"],
+    ["Tier split", null],
+  ];
+  for (const [text, cls] of heads) {
+    const th = node("th", cls, text);
+    th.setAttribute("scope", "col");
+    headRow.append(th);
+  }
+  thead.append(headRow);
+  table.append(thead);
+  const tbody = node("tbody");
+  for (const b of batches) {
+    const tr = node("tr");
+    tr.append(node("td", null, `${b.label} · catalog ${b.catalog}`));
+    tr.append(node("td", "num", String(b.reviewed)));
+    tr.append(node("td", "num", String(b.human)));
+    tr.append(node("td", "num", String(b.ai)));
+    tr.append(node("td", "num", fmtPct(b.ai_pct)));
+    tr.append(node("td", null, b.tier1 != null ? `${b.tier1} Tier 1 · ${b.tier2} Tier 2` : "—"));
+    tbody.append(tr);
+  }
+  table.append(tbody);
+  wrap.append(table);
+}
+
 /* ===== Home (index.html) ===== */
 
 function renderHomeCounts() {
@@ -355,6 +439,8 @@ function renderHomeCounts() {
   if (operatorsPill) operatorsPill.textContent = `${data.operators.length} operators`;
   const telltalesPill = $("#count-telltales");
   if (telltalesPill) telltalesPill.textContent = `${data.telltales.length} signs`;
+  const submissionsPill = $("#count-submissions");
+  if (submissionsPill) submissionsPill.textContent = `${data.batches.length} batches`;
 }
 
 /* ===== Shared ===== */
@@ -374,14 +460,17 @@ async function init() {
   wireTheme();
   state.view = readStored(VIEW_KEY) === "compact" ? "compact" : "detailed";
   try {
-    const [entriesDoc, operatorsDoc, telltalesDoc] = await Promise.all([
+    const [entriesDoc, operatorsDoc, telltalesDoc, submissionsDoc] = await Promise.all([
       loadJson("./data/entries.json"),
       loadJson("./data/operators.json"),
       loadJson("./data/telltales.json"),
+      loadJson("./data/submissions.json"),
     ]);
     data.entries = entriesDoc.entries;
     data.operators = operatorsDoc.operators;
     data.telltales = telltalesDoc.telltales;
+    data.batches = submissionsDoc.batches || [];
+    data.baseline = submissionsDoc.baseline || null;
 
     renderHomeCounts();
 
@@ -395,6 +484,7 @@ async function init() {
     }
     if ($("#operator-list")) renderOperators();
     if ($("#telltale-groups")) renderTelltales();
+    if ($("#sub-chart")) renderSubmissions();
   } catch (error) {
     console.error("AI Game Sniffer: data failed to load", error);
     const pill = $("#entry-count");

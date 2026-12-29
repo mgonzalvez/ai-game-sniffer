@@ -882,6 +882,14 @@
         "secret-guest-flamy"
       ],
       "patterns": "brand-as-designer (designer = publisher = store); pnpfinder referral tracking (?from=); vercel.app-hosted web-game collection ('Eight games for couples and friends', EN/RU); terse component notes. The title, genre, and style overlap with the removed 'the-secret-guest' (vladimir-borozenets), but the identity is unresolved; do not conflate them."
+    },
+    {
+      "id": "nickytrantools",
+      "brand": "NickyTranTools",
+      "entries": [
+        "tallywake"
+      ],
+      "patterns": "brand-as-designer (designer = store 'NickyTranTools's Games'); The Game Crafter storefront; whole-product AI disclosure with no human review; rules/description name mismatch (Beacon Run vs Tallywake)."
     }
   ]
 }

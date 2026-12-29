@@ -3234,6 +3234,34 @@
       ],
       "notes": "A near-identical title, genre, EN+RU pairing, and tracking style to the removed 'the-secret-guest' (Vladimir Borozenets / gluber), but no shared identifier (different brand, mailbox, host), so the operator's identity is unresolved. Martin removed it over the overlap and the agent-style profile. This is a distinct operator from Borozenets; do not conflate them. Removed 2026-12-29.",
       "updated": "2026-12-29"
+    },
+    {
+      "id": "tallywake",
+      "title": "Tallywake",
+      "brand": "NickyTranTools",
+      "operator": "nickytrantools",
+      "status": "confirmed",
+      "basis": "disclosed",
+      "genres": [
+        "adventure"
+      ],
+      "platform": "The Game Crafter",
+      "evidence": [
+        {
+          "q": "Generative AI assisted with the original graphics, rules and text.",
+          "g": "T1"
+        },
+        {
+          "q": "designer and store are both the brand handle 'NickyTranTools'; no personal name",
+          "g": "D"
+        },
+        {
+          "q": "description and store rules call the game 'Beacon Run'; the product is Tallywake and Beacon Run does not exist on the platform",
+          "g": "obs"
+        }
+      ],
+      "notes": "Whole-product AI disclosure with no human-review qualifier; brand-as-designer. The rules/description name mismatch (Beacon Run vs Tallywake) is a generation artifact. Free score-dial sample funnels to the $3 PDF. Contact is a personal gmail (not agent mail). Removed 2026-12-29 after Martin confirmed.",
+      "updated": "2026-12-29"
     }
   ]
 }

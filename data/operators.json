@@ -866,6 +866,22 @@
         "two-lanterns"
       ],
       "patterns": "AI-DIRECT attribution in the designer field ('YUNARISTUDIO (AI-DIRECT)') and description; designer = publisher = store under one brand; pnpfinder utm tracking; brand-named gmail with 'ai' + year suffix; content-farm blog hosting the product image; no human name."
+    },
+    {
+      "id": "mika-tann",
+      "brand": "Mika Tann",
+      "entries": [
+        "zimmer-17"
+      ],
+      "patterns": "chatgpt.site builder-hosted product image (random-string parent subdomain); contact mailbox unrelated to the designer name; no external footprint (search-unverified)."
+    },
+    {
+      "id": "flamy",
+      "brand": "Flamy",
+      "entries": [
+        "secret-guest-flamy"
+      ],
+      "patterns": "brand-as-designer (designer = publisher = store); pnpfinder referral tracking (?from=); vercel.app-hosted web-game collection ('Eight games for couples and friends', EN/RU); terse component notes. Title/genre/style overlap with the removed 'the-secret-guest' (vladimir-borozenets) — identity unresolved; do not conflate."
     }
   ]
 }

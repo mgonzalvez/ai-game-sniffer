@@ -3176,6 +3176,64 @@
       ],
       "notes": "Tier 1 agent-run: AI-DIRECT attribution in the designer field and description; pnpfinder utm tracking on both store links; brand-named gmail with an 'ai' + year suffix, no human name -> agent-run. Product image hosted on the brand's blog (yoka-wan.blog, 'YUNARI STUDIO' — app-review and streaming-background content; no human footprint).",
       "updated": "2026-12-28"
+    },
+    {
+      "id": "zimmer-17",
+      "title": "Zimmer 17 – Die letzte Nacht im Seehotel Falken",
+      "brand": "Mika Tann",
+      "operator": "mika-tann",
+      "status": "confirmed",
+      "basis": "removed",
+      "genres": [
+        "crime / mystery / detective"
+      ],
+      "price": "paid",
+      "platform": "Gumroad + chatgpt.site",
+      "evidence": [
+        {
+          "q": "cover image hosted on a *.chatgpt.site builder subdomain (random-string parent)",
+          "g": "A"
+        },
+        {
+          "q": "contact email unrelated to the designer/publisher name",
+          "g": "D"
+        },
+        {
+          "q": "no search footprint for designer name or title",
+          "g": "obs"
+        }
+      ],
+      "notes": "German-language Swiss hotel mystery (58 A4 pages + offline browser version). Removed 2026-12-29 without AI disclosure: builder hosting + identity mismatch. Martin's directive: 'Remove simmer and secret' ('simmer' read as a z/s slip for 'Zimmer'; no game named Simmer exists anywhere).",
+      "updated": "2026-12-29"
+    },
+    {
+      "id": "secret-guest-flamy",
+      "title": "Secret Guest",
+      "brand": "Flamy",
+      "operator": "flamy",
+      "status": "confirmed",
+      "basis": "removed",
+      "genres": [
+        "party / carnival"
+      ],
+      "price": "free",
+      "platform": "own site (Vercel) + PDF",
+      "evidence": [
+        {
+          "q": "download link carries ?from=pnpfinder referral tracking",
+          "g": "B"
+        },
+        {
+          "q": "designer = publisher = store under brand 'Flamy'; no human name on the row",
+          "g": "D"
+        },
+        {
+          "q": "terse/literal component notes ('PRINT COMPONENTS: 4')",
+          "g": "obs"
+        }
+      ],
+      "notes": "Near-identical title, genre, EN+RU pairing, and tracking style as the removed 'the-secret-guest' (Vladimir Borozenets / gluber) — but NO shared identifier (different brand, mailbox, host); operator identity unresolved. Martin removed on the overlap + agent-style profile. Distinct operator from Borozenets — do not conflate. Removed 2026-12-29.",
+      "updated": "2026-12-29"
     }
   ]
 }

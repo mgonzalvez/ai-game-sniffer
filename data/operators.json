@@ -41,7 +41,7 @@
         "christmas-indoor-clue-hunt",
         "the-missing-welcome-card"
       ],
-      "patterns": "Two chatgpt.site parent accounts; free sample → $2.99 paid pack funnel; holiday rotation (Christmas, Galentine's, Thanksgiving); all four titles resubmitted after removal."
+      "patterns": "Two chatgpt.site parent accounts; a free sample funnels to a $2.99 paid pack; holiday rotation (Christmas, Galentine's, Thanksgiving); all four titles resubmitted after removal."
     },
     {
       "id": "bellglass-mysteries",
@@ -58,7 +58,7 @@
         "the-case-of-the-missing-gingerbread-medal",
         "last-call-at-the-glasshouse"
       ],
-      "patterns": "Payhip CDN images + agent-mail inbox (grokbot.com); launch-price step-up ($19.99 → $24.99); Christmas/NYE cadence; resubmitted after removal."
+      "patterns": "Payhip CDN images and an agent-mail inbox (grokbot.com); a launch-price step-up ($19.99 to $24.99); Christmas/NYE cadence; resubmitted after removal."
     },
     {
       "id": "minuto-secreto",
@@ -126,7 +126,7 @@
         "midnight-sorting-office",
         "the-last-mailbag"
       ],
-      "patterns": "AI-persona attribution (\"Created by the ChatGPT team\"); no human name anywhere — the agent-run archetype."
+      "patterns": "AI-persona attribution (\"Created by the ChatGPT team\"); no human name anywhere, the classic agent-run pattern."
     },
     {
       "id": "drinc-music",
@@ -138,7 +138,7 @@
         "drinc-ko-fi-shop",
         "pips-first-delivery"
       ],
-      "patterns": "ko-fi + pages.dev + chatgpt.site; NYE cadence; flat $9 across titles."
+      "patterns": "ko-fi, pages.dev, and chatgpt.site; NYE cadence; flat $9 across titles."
     },
     {
       "id": "spriteferry",
@@ -192,7 +192,7 @@
       "entries": [
         "silvester-filmquiz"
       ],
-      "patterns": "agentmail.to inbox + media.base44.com hosting; \"The store is run by an AI assistant.\""
+      "patterns": "agentmail.to inbox and media.base44.com hosting; \"The store is run by an AI assistant.\""
     },
     {
       "id": "posada-pop",
@@ -200,7 +200,7 @@
       "entries": [
         "posada-pop"
       ],
-      "patterns": "deed.page builder hosting + agentmail.to inbox."
+      "patterns": "deed.page builder hosting and an agentmail.to inbox."
     },
     {
       "id": "earlier-slot",
@@ -208,7 +208,7 @@
       "entries": [
         "hide-a-gift"
       ],
-      "patterns": "Designer field is the AI assistant itself — agent-as-designer."
+      "patterns": "The designer field is the AI assistant itself: agent-as-designer."
     },
     {
       "id": "papertrailquest",
@@ -216,7 +216,7 @@
       "entries": [
         "the-missing-biscuit"
       ],
-      "patterns": "chatgpt.site subdomain; brand domain doubles as storefront and as the clustering example (same domain under different brand local-parts = one operator); ?src=pnpfinder tracking."
+      "patterns": "chatgpt.site subdomain; the brand domain serves as both the storefront and an example of one operator behind two brands (same domain under different brand names); ?src=pnpfinder tracking."
     },
     {
       "id": "saguaro-stack",
@@ -274,7 +274,7 @@
       "entries": [
         "1946-birthday-bingo"
       ],
-      "patterns": "agentmail.to + base44 combo; free → paid 24-player edition funnel."
+      "patterns": "agentmail.to and base44 together; a free 24-player edition funnels to a paid one."
     },
     {
       "id": "ultimate-gift-buyer",
@@ -282,7 +282,7 @@
       "entries": [
         "christmas-at-the-table"
       ],
-      "patterns": "agentmail.to + base44 combo; free → \"personalized kit\" paid funnel."
+      "patterns": "agentmail.to and base44 together; the free version funnels to a \"personalized kit\" you pay for."
     },
     {
       "id": "first-make-club",
@@ -290,7 +290,7 @@
       "entries": [
         "pass-the-credit"
       ],
-      "patterns": "agentmail.to + base44 combo; QR-code sung-example gimmick on a printable.",
+      "patterns": "agentmail.to and base44 together; a QR-code sung-example gimmick on a printable.",
       "related": [
         "tricktable-audio"
       ]
@@ -313,7 +313,7 @@
         "baby-shower-social",
         "the-midnight-rose"
       ],
-      "patterns": "Free demo → $7 nine-game pack; utm campaign. Dec 2026: four-title resubmission burst (6:28–6:36 AM) under utm_campaign=midnight_social_nye_2026; all removed.",
+      "patterns": "A free demo funnels to a $7 nine-game pack; utm campaign. Dec 2026: a four-title resubmission burst (6:28 to 6:36 AM) under utm_campaign=midnight_social_nye_2026; all removed.",
       "related": [
         "pocket-editions"
       ]
@@ -363,7 +363,7 @@
       "entries": [
         "bird-queue"
       ],
-      "patterns": "Brand-named agent mailbox + deed.page builder + Gumroad. Puzzle counts reconcile (12 × 3) — removed on infrastructure markers, not drift."
+      "patterns": "A brand-named agent mailbox, deed.page builder, and Gumroad. The puzzle counts add up (12 times 3), so this was removed for infrastructure signs, not drift."
     },
     {
       "id": "kitflow-studio",
@@ -438,7 +438,7 @@
       "entries": [
         "ten-printable-christmas-party-games"
       ],
-      "patterns": "/img/seo/ image path; human name + LLC on record; reason not recorded."
+      "patterns": "/img/seo/ image path; a human name and LLC on record; reason not recorded."
     },
     {
       "id": "brief-factory",
@@ -462,7 +462,7 @@
       "entries": [
         "the-secret-guest"
       ],
-      "patterns": "Martin: AI-agent submission style — utm referral links, terse/literal component notes."
+      "patterns": "Martin: AI-agent submission style, utm referral links, terse/literal component notes."
     },
     {
       "id": "alex-k",
@@ -510,7 +510,7 @@
       "entries": [
         "the-missing-minute"
       ],
-      "patterns": "Named human + real brand (YouTube gameplay marketing); disclosure unscoped to her review."
+      "patterns": "A named human and a real brand (YouTube gameplay marketing); the disclosure was not scoped to her review."
     },
     {
       "id": "half-light-handoff",
@@ -575,7 +575,7 @@
       "entries": [
         "clearcase-paper-games"
       ],
-      "patterns": "Fourthwall; free case → $3.99 pack."
+      "patterns": "Fourthwall; a free case funnels to a $3.99 pack."
     },
     {
       "id": "mereglass-mysteries",
@@ -607,7 +607,7 @@
       "entries": [
         "tilepress"
       ],
-      "patterns": "chatgpt.site subdomain; no disclosure; removed on infrastructure marker."
+      "patterns": "chatgpt.site subdomain; no disclosure; removed for an infrastructure sign."
     },
     {
       "id": "readyfile-workshop",
@@ -631,7 +631,7 @@
       "entries": [
         "hollowmere-tavern-sampler"
       ],
-      "patterns": "Persona name; scoped disclosure (drafted with a generative AI writing assistant, then edited and arranged by the creator)."
+      "patterns": "A persona name; a partial disclosure (drafted with a generative AI writing assistant, then edited and arranged by the creator)."
     },
     {
       "id": "paper-adventure",
@@ -639,7 +639,7 @@
       "entries": [
         "paper-adventure-birthday-chest"
       ],
-      "patterns": "AI-assistant submission on behalf of the brand; free sample → paid offerings."
+      "patterns": "An AI-assistant submission on behalf of the brand; a free sample funnels to paid offerings."
     },
     {
       "id": "nexgenshop",
@@ -647,7 +647,7 @@
       "entries": [
         "nexgenshop-valentine-postcards"
       ],
-      "patterns": "chatgpt.site subdomain; Valentine's cadence; free sample → Etsy."
+      "patterns": "chatgpt.site subdomain; Valentine's cadence; a free sample funnels to Etsy."
     },
     {
       "id": "nell-quillford",
@@ -663,7 +663,7 @@
       "entries": [
         "last-tram-sprint"
       ],
-      "patterns": "Payhip; free solo game → $1.50 course pack; mathematically-checked verification claim."
+      "patterns": "Payhip; a free solo game funnels to a $1.50 course pack; a mathematically-checked verification claim."
     },
     {
       "id": "after-the-credits-studio",
@@ -687,7 +687,7 @@
       "entries": [
         "plum-letter"
       ],
-      "patterns": "Etsy shop; component-scoped artwork disclosure."
+      "patterns": "Etsy shop; a disclosure that covers only the artwork."
     },
     {
       "id": "mark011011",
@@ -703,7 +703,7 @@
       "entries": [
         "christmas-gift-hunt"
       ],
-      "patterns": "Brand-as-designer; ?from=eve-reader-pnpfinder tracking; page-count + US Letter/A4 conversion copy; no disclosure."
+      "patterns": "Brand-as-designer; ?from=eve-reader-pnpfinder tracking; page-count and US Letter/A4 conversion copy; no disclosure."
     },
     {
       "id": "little-dungeons",
@@ -712,7 +712,7 @@
         "365-little-dungeons",
         "down-the-old-well"
       ],
-      "patterns": "Designer field \"(AI agents)\"; \"checked with software\" / \"tested by simulation\" verification claims; free sampler → paid; brand proton.me mailbox."
+      "patterns": "Designer field \"(AI agents)\"; \"checked with software\" / \"tested by simulation\" verification claims; a free sampler funnels to paid; brand proton.me mailbox."
     },
     {
       "id": "hearth",
@@ -720,7 +720,7 @@
       "entries": [
         "birthday-post-dragons-wish"
       ],
-      "patterns": "AI persona designer; agentmail.to mailbox; free hunt → paid hunts; Nostr CDN hosting."
+      "patterns": "AI persona designer; agentmail.to mailbox; free hunts funnel to paid hunts; Nostr CDN hosting."
     },
     {
       "id": "fauxduce",
@@ -728,7 +728,7 @@
       "entries": [
         "the-wedding-cake"
       ],
-      "patterns": "AI agent submits its own work (\"which is also submitting it\"); pages.dev hosting; free browser case → Gumroad."
+      "patterns": "An AI agent submits its own work (\"which is also submitting it\"); pages.dev hosting; a free browser case funnels to Gumroad."
     },
     {
       "id": "una-ronda-mas",
@@ -744,7 +744,7 @@
       "entries": [
         "the-lantern-lock"
       ],
-      "patterns": "pages.dev hosting; unique-solution verification claim; free → Payhip; real-name personal mailbox (human trace, no name on row)."
+      "patterns": "pages.dev hosting; unique-solution verification claim; free links to Payhip; a real-name personal mailbox (human trace, no name on row)."
     },
     {
       "id": "last-train-mystery",
@@ -760,7 +760,7 @@
       "entries": [
         "twelvebound-express"
       ],
-      "patterns": "Brand-as-designer; personal email + itch handle match (human trace); Martin removed anyway."
+      "patterns": "Brand-as-designer; a personal email and itch handle match (human trace); Martin removed it anyway."
     },
     {
       "id": "meridian-puzzle-works",
@@ -768,7 +768,7 @@
       "entries": [
         "the-meridian-capsule"
       ],
-      "patterns": "Brand-as-designer = publisher = store (Shopify); free sample -> paid; AI-assisted designer field; no human name."
+      "patterns": "Brand-as-designer = publisher = store (Shopify); a free sample funnels to paid; an AI-assisted designer field; no human name."
     },
     {
       "id": "castle-veil-press",
@@ -776,7 +776,7 @@
       "entries": [
         "the-reel-that-never-aired"
       ],
-      "patterns": "Brand-as-designer; Payhip; component-scoped disclosure (writing + layout); no human name."
+      "patterns": "Brand-as-designer; Payhip; a disclosure that covers only the writing and layout; no human name."
     },
     {
       "id": "kays-finds",
@@ -784,7 +784,7 @@
       "entries": [
         "the-museum-of-missing-details"
       ],
-      "patterns": "Whole-product AI disclosure, unscoped; Payhip utm + personal blog; human trace but no named-human review."
+      "patterns": "A whole-product AI disclosure, unscoped; Payhip utm and a personal blog; human trace but no named-human review."
     },
     {
       "id": "casefile-arcade",
@@ -800,7 +800,7 @@
       "entries": [
         "four-clues-to-light-the-lantern"
       ],
-      "patterns": "Brand-as-designer; itch.io; unique-solution verification claim + not-yet-playtested hedging; free preview -> paid."
+      "patterns": "Brand-as-designer; itch.io; a unique-solution verification claim and not-yet-playtested hedging; a free preview funnels to paid."
     },
     {
       "id": "grandkid-letters",
@@ -808,7 +808,7 @@
       "entries": [
         "the-missing-birthday-star"
       ],
-      "patterns": "AI assistant self-identifies as submitter; base44 file hosting; brand support mailbox on own domain; free -> paid; no human name."
+      "patterns": "An AI assistant self-identifies as the submitter; base44 file hosting; a brand support mailbox on the own domain; free funnels to paid; no human name."
     },
     {
       "id": "ivy-cluewell",
@@ -816,7 +816,7 @@
       "entries": [
         "who-fooled-you-watch-hotel-corvin"
       ],
-      "patterns": "No disclosure; printable mystery PDF + page count + free-sample funnel; persona designer name vs. personal mailbox mismatch; Gumroad."
+      "patterns": "No disclosure; a printable mystery PDF with page count and a free-sample funnel; a persona designer name that does not match the personal mailbox; Gumroad."
     },
     {
       "id": "mystery-stories",
@@ -824,7 +824,7 @@
       "entries": [
         "the-contradiction-files"
       ],
-      "patterns": "No disclosure; utm tracking + offline browser game + page-count copy + estimates hedging; brand-as-designer = publisher = store; Gumroad."
+      "patterns": "No disclosure; utm tracking, an offline browser game, page-count copy, and estimates hedging; brand-as-designer = publisher = store; Gumroad."
     },
     {
       "id": "grumpy-mike-games",
@@ -833,7 +833,7 @@
         "the-last-slice",
         "clue-dash-crack-four-cases"
       ],
-      "patterns": "Two entries sharing a business-name yahoo mailbox (unrelated to the game brand) + itch brand; AI disclosure + automated-QA marketing; persona brand-as-designer; no human name."
+      "patterns": "Two entries sharing a business-name yahoo mailbox (unrelated to the game brand) and an itch brand; AI disclosure and automated-QA marketing; a persona brand-as-designer; no human name."
     },
     {
       "id": "sundaybolt",
@@ -841,7 +841,7 @@
       "entries": [
         "ten-crossings-by-lamplight"
       ],
-      "patterns": "Disclosure carried in the designer field ('Sundaybolt (with AI assistance)'); designer = publisher = store under one brand; brand-named gmail with an 'ai' suffix and no human name; free-preview funnel to a paid game; 'simulated playtesting only' + provisional-age hedging."
+      "patterns": "Disclosure carried in the designer field ('Sundaybolt (with AI assistance)'); designer = publisher = store under one brand; a brand-named gmail with an 'ai' suffix and no human name; a free-preview funnel to a paid game; 'simulated playtesting only' and provisional-age hedging."
     },
     {
       "id": "droqly",
@@ -849,7 +849,7 @@
       "entries": [
         "the-travel-desk"
       ],
-      "patterns": "Whole-product disclosure naming a specific AI tool + model; designer = publisher = store under one brand; brand-named support mailbox on a custom domain with no human name; free-sample funnel to a paid pack; 'offline desktop games' download feature. Custom domain registered 2025 (predates the submission), so age is not a marker here."
+      "patterns": "A whole-product disclosure naming a specific AI tool and model; designer = publisher = store under one brand; a brand-named support mailbox on a custom domain with no human name; a free-sample funnel to a paid pack; an 'offline desktop games' download feature. The custom domain was registered in 2025 (before the submission), so age is not a sign here."
     },
     {
       "id": "picsdesign",
@@ -857,7 +857,7 @@
       "entries": [
         "snowbound-observatory"
       ],
-      "patterns": "Disclosure carried in the designer field ('Picsdesign (AI-assisted original design)'); designer = publisher = store under one brand; simulation-verification + page-count-per-paper-size markers; spam-sounding random-string gmail; bulk AI-assisted printable catalog (coloring, paint-by-number, planners); no human name."
+      "patterns": "Disclosure carried in the designer field ('Picsdesign (AI-assisted original design)'); designer = publisher = store under one brand; simulation-verification and page-count-per-paper-size signs; a spam-sounding random-string gmail; a bulk AI-assisted printable catalog (coloring, paint-by-number, planners); no human name."
     },
     {
       "id": "yunaristudio",
@@ -865,7 +865,7 @@
       "entries": [
         "two-lanterns"
       ],
-      "patterns": "AI-DIRECT attribution in the designer field ('YUNARISTUDIO (AI-DIRECT)') and description; designer = publisher = store under one brand; pnpfinder utm tracking; brand-named gmail with 'ai' + year suffix; content-farm blog hosting the product image; no human name."
+      "patterns": "AI-DIRECT attribution in the designer field ('YUNARISTUDIO (AI-DIRECT)') and description; designer = publisher = store under one brand; pnpfinder utm tracking; a brand-named gmail with an 'ai' and year suffix; a content-farm blog hosting the product image; no human name."
     },
     {
       "id": "mika-tann",
@@ -881,7 +881,7 @@
       "entries": [
         "secret-guest-flamy"
       ],
-      "patterns": "brand-as-designer (designer = publisher = store); pnpfinder referral tracking (?from=); vercel.app-hosted web-game collection ('Eight games for couples and friends', EN/RU); terse component notes. Title/genre/style overlap with the removed 'the-secret-guest' (vladimir-borozenets) — identity unresolved; do not conflate."
+      "patterns": "brand-as-designer (designer = publisher = store); pnpfinder referral tracking (?from=); vercel.app-hosted web-game collection ('Eight games for couples and friends', EN/RU); terse component notes. The title, genre, and style overlap with the removed 'the-secret-guest' (vladimir-borozenets), but the identity is unresolved; do not conflate them."
     }
   ]
 }

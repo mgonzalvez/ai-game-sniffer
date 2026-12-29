@@ -24,7 +24,7 @@
           "g": "A"
         }
       ],
-      "notes": "No human name anywhere on the submission → agent-run.",
+      "notes": "No human name anywhere on the submission, so this reads as agent-run.",
       "updated": "2026-12-24"
     },
     {
@@ -44,7 +44,7 @@
           "g": "T1"
         }
       ],
-      "notes": "Named human attached (AI-assisted) → human-led.",
+      "notes": "A named human is attached (AI-assisted), so this is human-led.",
       "updated": "2026-12-24"
     },
     {
@@ -65,7 +65,7 @@
           "g": "T1"
         }
       ],
-      "notes": "Named human → human-led. Free kit.",
+      "notes": "A named human, so this is human-led. Free kit.",
       "updated": "2026-12-24"
     },
     {
@@ -89,7 +89,7 @@
           "g": "C"
         }
       ],
-      "notes": "Disclosure scoped to listing copy only — weakest Tier 1 form. Resubmitted after removal.",
+      "notes": "The disclosure covers only the listing copy, the weakest kind of Tier 1. Resubmitted after removal.",
       "updated": "2026-12-24"
     },
     {
@@ -460,7 +460,7 @@
           "g": "T1"
         }
       ],
-      "notes": "Named human → human-led.",
+      "notes": "A named human, so this is human-led.",
       "updated": "2026-12-24"
     },
     {
@@ -480,7 +480,7 @@
           "g": "T1"
         }
       ],
-      "notes": "Brand-as-creator: \"(AI-created)\" in the brand name itself.",
+      "notes": "The brand name itself says \"(AI-created)\".",
       "updated": "2026-12-24"
     },
     {
@@ -498,7 +498,7 @@
           "g": "T1"
         }
       ],
-      "notes": "AI-persona attribution, no human name → agent-run archetype.",
+      "notes": "An AI persona is credited and no human name appears, the classic agent-run pattern.",
       "updated": "2026-12-24"
     },
     {
@@ -516,7 +516,7 @@
           "g": "T1"
         }
       ],
-      "notes": "AI-persona attribution, no human name → agent-run archetype.",
+      "notes": "An AI persona is credited and no human name appears, the classic agent-run pattern.",
       "updated": "2026-12-24"
     },
     {
@@ -674,7 +674,7 @@
           "g": "T1"
         }
       ],
-      "notes": "Named human attached → human-led.",
+      "notes": "A named human is attached, so this is human-led.",
       "updated": "2026-12-24"
     },
     {
@@ -692,7 +692,7 @@
           "g": "T1"
         }
       ],
-      "notes": "Human-led archetype: named human, scoped disclosure, under review.",
+      "notes": "Human-led: a named human, a partial disclosure, still under review.",
       "updated": "2026-12-24"
     },
     {
@@ -734,7 +734,7 @@
           "g": "A"
         }
       ],
-      "notes": "\"Run by an AI assistant\" phrasing — keyword matchers miss it.",
+      "notes": "The phrasing \"Run by an AI assistant\" is one that keyword matchers miss.",
       "updated": "2026-12-24"
     },
     {
@@ -773,7 +773,7 @@
           "g": "D"
         }
       ],
-      "notes": "Agent-as-designer: brand is designer, publisher, and store.",
+      "notes": "The agent acts as the designer. Brand, publisher, and store are all the same.",
       "updated": "2026-12-24"
     },
     {
@@ -797,7 +797,7 @@
           "g": "A"
         }
       ],
-      "notes": "Component-scoped disclosure (weakest Tier 1 form). Brand domain doubles as the clustering example.",
+      "notes": "The disclosure covers only the components, the weakest kind of Tier 1. The brand domain also serves as an example of one operator behind two brands.",
       "updated": "2026-12-24"
     },
     {
@@ -972,7 +972,7 @@
           "g": "B"
         }
       ],
-      "notes": "No AI mention in the submission; removed on business-model markers.",
+      "notes": "No AI mention in the submission; removed for business-model signs.",
       "updated": "2026-12-24"
     },
     {
@@ -998,7 +998,7 @@
           "g": "B"
         }
       ],
-      "notes": "No AI mention in the submission; removed on business-model markers.",
+      "notes": "No AI mention in the submission; removed for business-model signs.",
       "updated": "2026-12-24"
     },
     {
@@ -1022,7 +1022,7 @@
           "g": "B"
         }
       ],
-      "notes": "No AI mention in the submission; removed on infrastructure + funnel markers.",
+      "notes": "No AI mention in the submission; removed for infrastructure and funnel signs.",
       "updated": "2026-12-24"
     },
     {
@@ -1047,7 +1047,7 @@
           "g": "B"
         }
       ],
-      "notes": "No AI mention in the submission; removed on infrastructure + funnel markers.",
+      "notes": "No AI mention in the submission; removed for infrastructure and funnel signs.",
       "updated": "2026-12-24"
     },
     {
@@ -1094,7 +1094,7 @@
           "g": "C"
         }
       ],
-      "notes": "No AI mention in the submission; removed on infrastructure + conversion-copy markers.",
+      "notes": "No AI mention in the submission; removed for infrastructure and conversion-copy signs.",
       "updated": "2026-12-24"
     },
     {
@@ -1184,7 +1184,7 @@
           "g": "B"
         }
       ],
-      "notes": "No AI mention in the submission; removed on infrastructure markers.",
+      "notes": "No AI mention in the submission; removed for infrastructure signs.",
       "updated": "2026-12-24"
     },
     {
@@ -1208,7 +1208,7 @@
           "g": "D"
         }
       ],
-      "notes": "No AI mention in the submission; removed on infrastructure markers.",
+      "notes": "No AI mention in the submission; removed for infrastructure signs.",
       "updated": "2026-12-24"
     },
     {
@@ -1228,7 +1228,7 @@
           "g": "A"
         }
       ],
-      "notes": "\"36 puzzles at three levels\" / \"12 per edition\" reconcile (12 × 3) — removed on infrastructure markers, not drift.",
+      "notes": "The \"36 puzzles at three levels\" and \"12 per edition\" add up (12 times 3), so this was removed for infrastructure signs, not drift.",
       "updated": "2026-12-24"
     },
     {
@@ -1252,7 +1252,7 @@
           "g": "C"
         }
       ],
-      "notes": "Named human + own site; removed on verification-marketing markers.",
+      "notes": "A named human and an own site; removed for verification-marketing signs.",
       "updated": "2026-12-24"
     },
     {
@@ -1272,7 +1272,7 @@
           "g": "C"
         }
       ],
-      "notes": "No AI mention in the submission; removed on disclaimer-style markers.",
+      "notes": "No AI mention in the submission; removed for disclaimer-style signs.",
       "updated": "2026-12-24"
     },
     {
@@ -1290,7 +1290,7 @@
           "g": "C"
         }
       ],
-      "notes": "No AI mention in the submission; removed on hedging-boilerplate markers.",
+      "notes": "No AI mention in the submission; removed for hedging-boilerplate signs.",
       "updated": "2026-12-24"
     },
     {
@@ -1308,7 +1308,7 @@
           "g": "B"
         }
       ],
-      "notes": "No AI mention in the submission; removal reason not recorded beyond the tracking marker.",
+      "notes": "No AI mention in the submission; the removal reason was not recorded beyond the tracking sign.",
       "updated": "2026-12-24"
     },
     {
@@ -1330,7 +1330,7 @@
           "g": "B"
         }
       ],
-      "notes": "No AI mention in the submission; removed on hedging + tracking markers.",
+      "notes": "No AI mention in the submission; removed for hedging and tracking signs.",
       "updated": "2026-12-24"
     },
     {
@@ -1353,7 +1353,7 @@
           "g": "B"
         }
       ],
-      "notes": "No AI mention in the submission; removed on funnel markers.",
+      "notes": "No AI mention in the submission; removed for funnel signs.",
       "updated": "2026-12-24"
     },
     {
@@ -1373,7 +1373,7 @@
           "g": "D"
         }
       ],
-      "notes": "No AI mention in the submission; removed on identity markers.",
+      "notes": "No AI mention in the submission; removed for identity signs.",
       "updated": "2026-12-24"
     },
     {
@@ -1395,7 +1395,7 @@
           "g": "D"
         }
       ],
-      "notes": "No AI mention in the submission; removed on identity markers.",
+      "notes": "No AI mention in the submission; removed for identity signs.",
       "updated": "2026-12-24"
     },
     {
@@ -1434,7 +1434,7 @@
           "g": "C"
         }
       ],
-      "notes": "Human name + LLC on record; no AI mention; removal reason not recorded.",
+      "notes": "A human name and an LLC on record; no AI mention; removal reason not recorded.",
       "updated": "2026-12-24"
     },
     {
@@ -1456,7 +1456,7 @@
           "g": "C"
         }
       ],
-      "notes": "No AI mention in the submission; removed on identity + no-playtest markers.",
+      "notes": "No AI mention in the submission; removed for identity and no-playtest signs.",
       "updated": "2026-12-24"
     },
     {
@@ -1554,7 +1554,7 @@
           "g": "T1"
         }
       ],
-      "notes": "No human name on the row → agent-run. Operator is a Reddit PDF-tool author; self-described \"first game\".",
+      "notes": "No human name on the row, so this reads as agent-run. The operator is a Reddit PDF-tool author, and this is a self-described \"first game\".",
       "updated": "2026-12-24"
     },
     {
@@ -1584,7 +1584,7 @@
           "g": "obs"
         }
       ],
-      "notes": "Agent-run: disclosure + designer field + brand-new domain.",
+      "notes": "Agent-run: a disclosure, the designer field, and a brand-new domain.",
       "updated": "2026-12-24"
     },
     {
@@ -1604,7 +1604,7 @@
           "g": "T1"
         }
       ],
-      "notes": "Component-scoped, no human name anywhere → agent-run. Bulk mystery-PDF series; identical \"custom game inquiry\" boilerplate on every store page; follow/comment solicitation.",
+      "notes": "The disclosure covers only the components, and no human name appears anywhere, so this reads as agent-run. It is a bulk mystery-PDF series with identical \"custom game inquiry\" boilerplate on every store page, plus follow/comment solicitation.",
       "updated": "2026-12-24"
     },
     {
@@ -1622,7 +1622,7 @@
           "g": "T1"
         }
       ],
-      "notes": "Named human + real brand (YouTube gameplay marketing; Tinbeat Derby; Giltpaw Express series), but disclosure unscoped to her review; Martin removed anyway.",
+      "notes": "A named human and a real brand (YouTube gameplay marketing; Tinbeat Derby; Giltpaw Express series), but the disclosure was not scoped to her review. Martin removed it anyway.",
       "updated": "2026-12-24"
     },
     {
@@ -1688,7 +1688,7 @@
           "g": "T1"
         }
       ],
-      "notes": "PnP tools resource listing (not a game); agent-run submission, no human name.",
+      "notes": "A PnP tools resource listing (not a game); an agent-run submission with no human name.",
       "updated": "2026-12-26"
     },
     {
@@ -1919,7 +1919,7 @@
           "g": "A"
         }
       ],
-      "notes": "No disclosure; removed on infrastructure marker. Tools resource listing.",
+      "notes": "No disclosure; removed for an infrastructure sign. Tools resource listing.",
       "updated": "2026-12-26"
     },
     {
@@ -1943,7 +1943,7 @@
           "g": "B"
         }
       ],
-      "notes": "No disclosure; removed on infrastructure + crypto-payment markers. Tools resource listing.",
+      "notes": "No disclosure; removed for infrastructure and crypto-payment signs. Tools resource listing.",
       "updated": "2026-12-26"
     },
     {
@@ -1969,7 +1969,7 @@
         }
       ],
       "price": "paid (£4.99)",
-      "notes": "No disclosure; removed on holiday-cadence + instant-download markers.",
+      "notes": "No disclosure; removed for holiday-cadence and instant-download signs.",
       "updated": "2026-12-26"
     },
     {
@@ -1989,7 +1989,7 @@
           "g": "T1"
         }
       ],
-      "notes": "Named persona; human-led shape, but the name is unverifiable — removed from the pnptools list anyway.",
+      "notes": "A named persona, human-led in shape, but the name is unverifiable. Removed from the pnptools list anyway.",
       "updated": "2026-12-26"
     },
     {
@@ -2200,7 +2200,7 @@
         }
       ],
       "price": "paid ($5.99)",
-      "notes": "Whole-product disclosure; persona name only.",
+      "notes": "A whole-product disclosure, with only a persona name.",
       "updated": "2026-12-26"
     },
     {
@@ -2303,7 +2303,7 @@
           "g": "T1"
         }
       ],
-      "notes": "Component-scoped disclosure (weakest Tier 1 form); Etsy digital downloads.",
+      "notes": "The disclosure covers only the components, the weakest kind of Tier 1; Etsy digital downloads.",
       "updated": "2026-12-26"
     },
     {
@@ -2359,7 +2359,7 @@
         }
       ],
       "price": "paid ($6)",
-      "notes": "No AI disclosure; removed on brand-as-designer + tracking + page-count/conversion-copy markers.",
+      "notes": "No AI disclosure; removed for brand-as-designer, tracking, and page-count/conversion-copy signs.",
       "updated": "2026-12-26"
     },
     {
@@ -2393,7 +2393,7 @@
         }
       ],
       "price": "paid ($5)",
-      "notes": "Free sample → paid book funnel; brand proton.me mailbox.",
+      "notes": "A free sample funnels to a paid book; brand proton.me mailbox.",
       "updated": "2026-12-26"
     },
     {
@@ -2427,7 +2427,7 @@
         }
       ],
       "price": "paid ($4)",
-      "notes": "Same operator as 365 Little Dungeons; free sampler → paid campaigns.",
+      "notes": "Same operator as 365 Little Dungeons; a free sampler funnels to paid campaigns.",
       "updated": "2026-12-26"
     },
     {
@@ -2461,7 +2461,7 @@
         }
       ],
       "price": "free-to-paid",
-      "notes": "Agent-run: AI persona designer, agent-mail inbox, free hunt → paid hunts. Odd blossom.primal.net (Nostr) hosting.",
+      "notes": "Agent-run: an AI persona designer, an agent-mail inbox, and free hunts funneling to paid hunts. Odd blossom.primal.net (Nostr) hosting.",
       "updated": "2026-12-26"
     },
     {
@@ -2491,7 +2491,7 @@
         }
       ],
       "price": "paid (£4)",
-      "notes": "The AI agent identifies itself as the submitter; free browser case → Gumroad.",
+      "notes": "The AI agent identifies itself as the submitter; a free browser case funnels to Gumroad.",
       "updated": "2026-12-26"
     },
     {
@@ -2520,7 +2520,7 @@
         }
       ],
       "price": "paid (min $5)",
-      "notes": "Spanish-only lighthouse mystery; plausible personal gmail mailbox (feumarcelo) — human-led shape but no name on the row; Martin removed anyway.",
+      "notes": "A Spanish-only lighthouse mystery with a plausible personal gmail mailbox (feumarcelo), human-led in shape but with no name on the row. Martin removed it anyway.",
       "updated": "2026-12-26"
     },
     {
@@ -2554,7 +2554,7 @@
         }
       ],
       "price": "free-to-paid",
-      "notes": "Real-name personal mailbox (czyzewski.maciej) — human trace, but no name on the row; Christmas-gift theme; free → Payhip link.",
+      "notes": "A real-name personal mailbox (czyzewski.maciej), a human trace, but no name on the row; Christmas-gift theme; free links to Payhip.",
       "updated": "2026-12-26"
     },
     {
@@ -2588,7 +2588,7 @@
         }
       ],
       "price": "paid (€12.99 + VAT)",
-      "notes": "Etsy digital; page-count + conversion-copy stack; bruno.game4545-style mailbox.",
+      "notes": "Etsy digital; a page-count and conversion-copy stack; bruno.game4545-style mailbox.",
       "updated": "2026-12-26"
     },
     {
@@ -2617,7 +2617,7 @@
         }
       ],
       "price": "paid ($24)",
-      "notes": "Resubmission burst Dec 25 6:28–6:36 AM; removed operator (NYE Bingo); Payhip pe56d CDN images.",
+      "notes": "A resubmission burst on Dec 25, 6:28 to 6:36 AM; removed operator (NYE Bingo); Payhip pe56d CDN images.",
       "updated": "2026-12-26"
     },
     {
@@ -2727,7 +2727,7 @@
         }
       ],
       "price": "free demo",
-      "notes": "Mixed: clare.l.jordan mailbox + clarejordan.itch.io handle match — real personal identity behind the brand; Martin removed anyway.",
+      "notes": "Mixed: a clare.l.jordan mailbox plus a clarejordan.itch.io handle match, a real personal identity behind the brand. Martin removed it anyway.",
       "updated": "2026-12-26"
     },
     {
@@ -2757,7 +2757,7 @@
           "g": "D"
         }
       ],
-      "notes": "Brand-as-designer = publisher = store; free sample -> paid Shopify listing; no human name -> agent-run.",
+      "notes": "Brand-as-designer = publisher = store; a free sample funnels to a paid Shopify listing; no human name, so this reads as agent-run.",
       "updated": "2026-12-28"
     },
     {
@@ -2787,7 +2787,7 @@
           "g": "D"
         }
       ],
-      "notes": "Component-scoped disclosure (writing + layout); brand-as-designer; no human name -> agent-run.",
+      "notes": "The disclosure covers only the writing and layout; brand-as-designer; no human name, so this reads as agent-run.",
       "updated": "2026-12-28"
     },
     {
@@ -2817,7 +2817,7 @@
           "g": "C"
         }
       ],
-      "notes": "Whole-product AI disclosure, unscoped. Human trace (first-name designer, personal mailbox + blog) but no named-human review - parallels Karen Aghajanyan (Catalog C); Martin removed anyway.",
+      "notes": "A whole-product AI disclosure, unscoped. Human trace (first-name designer, personal mailbox and blog) but no named-human review, paralleling Karen Aghajanyan (Catalog C). Martin removed it anyway.",
       "updated": "2026-12-28"
     },
     {
@@ -2847,7 +2847,7 @@
           "g": "D"
         }
       ],
-      "notes": "Brand-as-designer, no human name -> agent-run. EN+ES (2 languages, not a machine-translation marker). Free bonus puzzle -> paid.",
+      "notes": "Brand-as-designer, no human name, so this reads as agent-run. EN+ES (two languages, not a machine-translation marker). A free bonus puzzle funnels to paid.",
       "updated": "2026-12-28"
     },
     {
@@ -2877,7 +2877,7 @@
           "g": "D"
         }
       ],
-      "notes": "Brand-as-designer, no human name -> agent-run. Automated-verification marketing + untested hedging. Free preview -> paid.",
+      "notes": "Brand-as-designer, no human name, so this reads as agent-run. Automated-verification marketing plus untested hedging. A free preview funnels to paid.",
       "updated": "2026-12-28"
     },
     {
@@ -2911,7 +2911,7 @@
           "g": "D"
         }
       ],
-      "notes": "AI assistant self-identifies as submitter; base44 file hosting; brand support mailbox on own domain; free -> paid; no human name -> agent-run.",
+      "notes": "An AI assistant self-identifies as the submitter; base44 file hosting; a brand support mailbox on the own domain; free funnels to paid; no human name, so this reads as agent-run.",
       "updated": "2026-12-28"
     },
     {
@@ -2941,7 +2941,7 @@
           "g": "D"
         }
       ],
-      "notes": "No AI disclosure. Printable mystery-PDF + page-count + free-sample-funnel stack; persona designer name vs. personal gmail mismatch. Borderline - the mailbox could be a real name.",
+      "notes": "No AI disclosure. A printable mystery-PDF with page-count and free-sample-funnel signs; a persona designer name that does not match the personal gmail. Borderline, since the mailbox could be a real name.",
       "updated": "2026-12-28"
     },
     {
@@ -2979,7 +2979,7 @@
           "g": "D"
         }
       ],
-      "notes": "No AI disclosure. Density, not one marker: utm tracking + offline browser game + page-count copy + estimates hedging + brand-as-designer = publisher = store. No human name.",
+      "notes": "No AI disclosure. It is the density, not one sign: utm tracking, an offline browser game, page-count copy, estimates hedging, and brand-as-designer = publisher = store. No human name.",
       "updated": "2026-12-28"
     },
     {
@@ -3005,7 +3005,7 @@
           "g": "D"
         }
       ],
-      "notes": "Persona brand-as-designer; disclosure unscoped; unrelated business-name yahoo mailbox (property-consulting) shared with CLUE DASH. Same operator.",
+      "notes": "A persona brand-as-designer; the disclosure is unscoped; an unrelated business-name yahoo mailbox (property-consulting) is shared with CLUE DASH. Same operator.",
       "updated": "2026-12-28"
     },
     {
@@ -3035,7 +3035,7 @@
           "g": "D"
         }
       ],
-      "notes": "Same operator as The Last Slice (shared business-name yahoo mailbox + itch brand). AI disclosure + automated-QA marketing + untested hedging; no human name -> agent-run.",
+      "notes": "Same operator as The Last Slice (shared business-name yahoo mailbox and itch brand). AI disclosure, automated-QA marketing, and untested hedging; no human name, so this reads as agent-run.",
       "updated": "2026-12-28"
     },
     {
@@ -3068,7 +3068,7 @@
           "g": "D"
         }
       ],
-      "notes": "Tier 1 agent-run: disclosure in the designer field and description; 'simulated playtesting only' + provisional-age hedging; no human name -> agent-run.",
+      "notes": "Tier 1 agent-run: a disclosure in the designer field and description, 'simulated playtesting only' plus provisional-age hedging; no human name, so this reads as agent-run.",
       "updated": "2026-12-28"
     },
     {
@@ -3102,7 +3102,7 @@
           "g": "D"
         }
       ],
-      "notes": "Tier 1 agent-run: whole-product disclosure naming a specific AI tool + model; free-sample funnel; no human name -> agent-run. Custom domain registered 2025 (predates the submission), so domain age is not a marker here.",
+      "notes": "Tier 1 agent-run: a whole-product disclosure naming a specific AI tool and model, a free-sample funnel; no human name, so this reads as agent-run. The custom domain was registered in 2025 (before the submission), so domain age is not a sign here.",
       "updated": "2026-12-28"
     },
     {
@@ -3141,7 +3141,7 @@
           "g": "D"
         }
       ],
-      "notes": "Tier 1 agent-run: disclosure in the designer field and description; simulation-verification marketing + page-count-per-paper-size markers; spam-sounding random-string gmail, no human name -> agent-run. The store's own affiliate listing (2026-12-27) describes an 'AI-assisted printable PDF' shop: coloring collections, paint-by-number galleries, family games, wall art, planners — bulk AI-assisted printables pattern.",
+      "notes": "Tier 1 agent-run: a disclosure in the designer field and description, simulation-verification marketing, and page-count-per-paper-size signs; a spam-sounding random-string gmail; no human name, so this reads as agent-run. The store's own affiliate listing (2026-12-27) describes an 'AI-assisted printable PDF' shop: coloring collections, paint-by-number galleries, family games, wall art, planners. A bulk AI-assisted printables pattern.",
       "updated": "2026-12-28"
     },
     {
@@ -3174,7 +3174,7 @@
           "g": "D"
         }
       ],
-      "notes": "Tier 1 agent-run: AI-DIRECT attribution in the designer field and description; pnpfinder utm tracking on both store links; brand-named gmail with an 'ai' + year suffix, no human name -> agent-run. Product image hosted on the brand's blog (yoka-wan.blog, 'YUNARI STUDIO' — app-review and streaming-background content; no human footprint).",
+      "notes": "Tier 1 agent-run: AI-DIRECT attribution in the designer field and description, pnpfinder utm tracking on both store links, and a brand-named gmail with an 'ai' and year suffix; no human name, so this reads as agent-run. The product image is hosted on the brand's blog (yoka-wan.blog, 'YUNARI STUDIO', app-review and streaming-background content; no human footprint).",
       "updated": "2026-12-28"
     },
     {
@@ -3203,7 +3203,7 @@
           "g": "obs"
         }
       ],
-      "notes": "German-language Swiss hotel mystery (58 A4 pages + offline browser version). Removed 2026-12-29 without AI disclosure: builder hosting + identity mismatch. Martin's directive: 'Remove simmer and secret' ('simmer' read as a z/s slip for 'Zimmer'; no game named Simmer exists anywhere).",
+      "notes": "A German-language Swiss hotel mystery (58 A4 pages plus an offline browser version). Removed 2026-12-29 without AI disclosure: builder hosting and an identity mismatch. Martin's directive: 'Remove simmer and secret' ('simmer' read as a z/s slip for 'Zimmer'; no game named Simmer exists anywhere).",
       "updated": "2026-12-29"
     },
     {
@@ -3232,7 +3232,7 @@
           "g": "obs"
         }
       ],
-      "notes": "Near-identical title, genre, EN+RU pairing, and tracking style as the removed 'the-secret-guest' (Vladimir Borozenets / gluber) — but NO shared identifier (different brand, mailbox, host); operator identity unresolved. Martin removed on the overlap + agent-style profile. Distinct operator from Borozenets — do not conflate. Removed 2026-12-29.",
+      "notes": "A near-identical title, genre, EN+RU pairing, and tracking style to the removed 'the-secret-guest' (Vladimir Borozenets / gluber), but no shared identifier (different brand, mailbox, host), so the operator's identity is unresolved. Martin removed it over the overlap and the agent-style profile. This is a distinct operator from Borozenets; do not conflate them. Removed 2026-12-29.",
       "updated": "2026-12-29"
     }
   ]

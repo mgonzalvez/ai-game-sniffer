@@ -4,10 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f4f7fb" id="theme-color-meta" />
-    <title>Submissions — AI Game Sniffer</title>
+    <title>Submissions: AI Game Sniffer</title>
     <meta
       name="description"
-      content="Human vs. AI split of PnPFinder game submissions by review batch, and the rising share of AI-generated submissions over time."
+      content="How PnPFinder game submissions have split between human-made and AI-made, batch by batch, and how that share has shifted over time."
     />
     <script>
       (() => {
@@ -110,15 +110,15 @@
           <span class="status-pill" id="submission-count" role="status">Loading&hellip;</span>
         </div>
         <p class="section-lede">
-          PnPFinder reviews game submissions in batches. Each one is sorted as human-made or
-          AI-generated &mdash; disclosed by the developer (Tier&nbsp;1) or flagged on its markers
-          (Tier&nbsp;2). AI-generated games are removed or held back from the production catalog.
-          This page tracks how that split has moved over time.
+          PnPFinder reviews game submissions in batches. Each submission is judged human-made or
+          AI-generated, either because the developer said so (Tier&nbsp;1) or because of the signs
+          in the listing (Tier&nbsp;2). AI-generated games are pulled from the production catalog
+          or held back. This page tracks how that balance has shifted over time.
         </p>
 
         <div class="sub-stat">
           <span class="sub-stat-pct" id="sub-stat-pct">&mdash;</span>
-          <span class="sub-stat-label" id="sub-stat-label">AI-generated share of the latest review batch</span>
+          <span class="sub-stat-label" id="sub-stat-label">AI-generated games in the latest review batch</span>
         </div>
         <p class="sub-baseline" id="sub-baseline-note"></p>
 
@@ -140,18 +140,18 @@
 
       <section class="panel" id="cumulative">
         <div class="panel-head">
-          <h2>Identified &amp; removed to date</h2>
+          <h2>Found and removed so far</h2>
           <span class="status-pill" id="cum-pill">Loading&hellip;</span>
         </div>
         <p class="section-lede">
           The running total of AI-generated games caught before they can reach the production
-          catalog. This page counts PnPFinder alone &mdash; the tracker catalog also includes
-          projects removed from PnPTools. There were none before August 2026. The total has
-          climbed since &mdash; and the daily rate of new identifications is rising.
+          catalog. This page counts PnPFinder only; the tracker also includes games removed from
+          PnPTools. There were none before August 2026. The total has climbed since, and more new
+          games are being found each day.
         </p>
         <div class="cum-hero">
           <span class="cum-hero-num" id="cum-stat">&mdash;</span>
-          <span class="cum-hero-label" id="cum-stat-label">AI-generated games identified &amp; removed from PnPFinder</span>
+          <span class="cum-hero-label" id="cum-stat-label">AI-generated games found and removed from PnPFinder</span>
         </div>
         <div class="cum-chart" id="cum-chart"></div>
         <div class="cum-rates" id="cum-rates"></div>

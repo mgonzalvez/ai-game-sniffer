@@ -365,7 +365,7 @@ function renderSubmissions() {
   if (statPct) statPct.textContent = fmtPct(latest.ai_pct);
   const statLabel = $("#sub-stat-label");
   if (statLabel)
-    statLabel.textContent = `AI-generated share of the latest review batch (${latest.label}, ${latest.reviewed} reviewed)`;
+    statLabel.textContent = `AI-generated games in the latest review batch (${latest.label}, ${latest.reviewed} reviewed)`;
 
   const baselineNote = $("#sub-baseline-note");
   if (baselineNote && data.baseline)
@@ -453,7 +453,7 @@ function renderCumulative() {
   const stat = $("#cum-stat");
   if (stat) stat.textContent = String(last.cumulative);
   const statLabel = $("#cum-stat-label");
-  if (statLabel) statLabel.textContent = `AI-generated games identified & removed from PnPFinder since ${first.label}`;
+  if (statLabel) statLabel.textContent = `AI-generated games found and removed from PnPFinder since ${first.label}`;
 
   const ratesHost = $("#cum-rates");
   if (ratesHost) {
@@ -600,7 +600,7 @@ async function init() {
     const pill = $("#entry-count");
     if (pill) pill.textContent = "Data failed to load";
     const count = $("#filter-count");
-    if (count) count.textContent = "The JSON files could not be read — check the console.";
+    if (count) count.textContent = "The JSON files could not be read. Check the console.";
   }
 }
 

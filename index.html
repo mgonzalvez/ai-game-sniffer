@@ -29,6 +29,21 @@
     </script>
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <link rel="stylesheet" href="./styles.css?v=20261228" />
+    <style>
+      .intro-cta {
+        margin: 18px 0 0;
+        font-size: 1rem;
+      }
+      .intro-cta a {
+        color: var(--accent);
+        font-weight: 600;
+        text-decoration: none;
+        border-bottom: 1px solid var(--accent);
+      }
+      .intro-cta a:hover {
+        opacity: 0.85;
+      }
+    </style>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -97,6 +112,7 @@
     <main class="app-shell" id="main-content">
       <nav class="section-nav" aria-label="Site sections">
         <a href="./index.html" aria-current="page">Home</a>
+        <a href="./rubric-wizard.html">Rubric wizard</a>
         <a href="./tracker.html">Tracker</a>
         <a href="./operators.html">Operators</a>
         <a href="./telltale-signs.html">Telltale signs</a>
@@ -112,6 +128,9 @@
             AI-generated. It covers the games, the brands and people behind them, and the
             signs that mark them. Every entry quotes its evidence from a public listing, and
             most of these games were removed from the PnPFinder catalog.
+          </p>
+          <p class="intro-cta">
+            <a href="./rubric-wizard.html">Not sure if a project is AI-generated? Try the Rubric wizard &rarr;</a>
           </p>
         </div>
         <svg class="intro-figure" viewBox="0 0 248 200" role="img" aria-label="Diagram: a store listing with one line of copy marked as evidence, under a magnifier">
@@ -136,6 +155,11 @@
           <h2>What&rsquo;s here</h2>
         </div>
         <ul class="home-index">
+          <li>
+            <a href="./rubric-wizard.html">Rubric wizard</a>
+            <span class="status-pill">Interactive</span>
+            <p>Answer seven yes/no questions about any project and watch the evidence meter shift from green to red. A guided walk through the rubric this site is curated by &mdash; a guide to your judgment, not a verdict.</p>
+          </li>
           <li>
             <a href="./tracker.html">The tracker</a>
             <span class="status-pill" id="count-entries">Loading&hellip;</span>

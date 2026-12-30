@@ -356,16 +356,17 @@ function renderSubmissions() {
   const chart = $("#sub-chart");
   if (!chart || !batches.length) return;
 
-  const latest = batches[batches.length - 1];
+  const totalReviewed = batches.reduce((s, b) => s + b.reviewed, 0);
+  const totalAi = batches.reduce((s, b) => s + b.ai, 0);
 
   const pill = $("#submission-count");
   if (pill) pill.textContent = `${batches.length} batches`;
 
   const statPct = $("#sub-stat-pct");
-  if (statPct) statPct.textContent = fmtPct(latest.ai_pct);
+  if (statPct && totalReviewed > 0) statPct.textContent = fmtPct((totalAi / totalReviewed) * 100);
   const statLabel = $("#sub-stat-label");
-  if (statLabel)
-    statLabel.textContent = `AI-generated games in the latest review batch (${latest.label}, ${latest.reviewed} reviewed)`;
+  if (statLabel && totalReviewed > 0)
+    statLabel.textContent = `AI-generated share of all reviewed submissions (${totalReviewed} reviewed across ${batches.length} batches)`;
 
   const baselineNote = $("#sub-baseline-note");
   if (baselineNote && data.baseline)

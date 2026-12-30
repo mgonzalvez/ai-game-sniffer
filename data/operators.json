@@ -914,6 +914,14 @@
         "english-countryside-word-search-mysteries"
       ],
       "patterns": "AI-generated text + cover art disclosed in 'We' voice with no name; brand-as-designer; free-case funnel to a paid paperback; pipeline-shaping request in the description ('keep our email private and link to our PDF'); Drive-hosted files."
+    },
+    {
+      "id": "nacre-puzzle-studio",
+      "brand": "Nacre Puzzle Studio",
+      "entries": [
+        "backup-relay-station-nacre-demo"
+      ],
+      "patterns": "Whole-product disclosure (puzzles, words, artwork, layout) with no named human; automated-verification claim + pending-playtesting hedge; free-demo funnel to a paid full game; brand-as-designer = publisher; name-shaped gmail unrelated to the brand; no web footprint."
     }
   ]
 }

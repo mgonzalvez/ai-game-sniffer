@@ -3363,6 +3363,39 @@
       ],
       "notes": "Tier 1 agent-run: AI-generated text + cover art disclosed in a plural 'We' voice with no name; the description embeds a request to keep the contact email private and link the operator's PDF — pipeline shaping; Drive-hosted files.",
       "updated": "2026-12-29"
+    },
+    {
+      "id": "backup-relay-station-nacre-demo",
+      "title": "The Backup Relay — free Station Nacre demo",
+      "brand": "Nacre Puzzle Studio",
+      "operator": "nacre-puzzle-studio",
+      "status": "confirmed",
+      "basis": "disclosed",
+      "genres": [
+        "puzzle"
+      ],
+      "price": "free (full game $7.99)",
+      "platform": "The Game Crafter",
+      "evidence": [
+        {
+          "q": "generative AI created the puzzles, words, artwork and layout",
+          "g": "T1"
+        },
+        {
+          "q": "The solution was checked programmatically, but independent human playtesting is pending.",
+          "g": "C"
+        },
+        {
+          "q": "Free demo funneling to the $7.99 full game",
+          "g": "B"
+        },
+        {
+          "q": "Quick Print (no crafting required); page-count-per-paper-size copy; brand-as-designer = publisher; no human name",
+          "g": "D"
+        }
+      ],
+      "notes": "Tier 1 agent-run: whole-product disclosure with no reviewer qualifier; automated-verification claim plus pending-playtesting hedge in one sentence; free-to-paid funnel; name-shaped gmail matching nothing on the row; zero web footprint for studio or product.",
+      "updated": "2026-12-29"
     }
   ]
 }

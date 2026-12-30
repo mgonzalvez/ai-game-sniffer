@@ -69,8 +69,8 @@ const QUESTIONS = [
       id: "q1b",
       prompt: "Is a named human directing or reviewing the work?",
       options: [
-        { value: "human", label: "Yes — a named human (human-led)" },
-        { value: "agent", label: "No — brand, agent mailbox, or builder hosting (agent-run)" },
+        { value: "human", label: "Yes, a named human is directing it" },
+        { value: "agent", label: "No, it is agent-run" },
       ],
     },
   },
@@ -162,11 +162,11 @@ const QUESTIONS = [
     label: "Human craft",
     weight: 2,
     prompt: "Human craft or voice?",
-    help: "Oddly specific personal mechanics, a casual or imperfect voice, a handmade-art component PnP, or a personal contact email.",
+    help: "Oddly specific personal mechanics, a casual or imperfect voice, a print-and-play with handmade art, or a personal contact email.",
     detail: [
       "Oddly specific personal mechanics (a named dog, a personal route)",
       "Casual or imperfect human voice",
-      "Handmade-art component PnP (claimed or visible)",
+      "Print-and-play with handmade art (claimed or visible)",
       "Personal contact email matching the store",
     ],
   },
@@ -234,30 +234,30 @@ function computeResult() {
 
   let recommendation;
   if (answeredCount === 0) {
-    recommendation = "Answer the questions to see an evidence summary.";
+    recommendation = "Answer the questions to get a summary of the evidence.";
   } else if (agentRunProfile) {
     recommendation =
-      "Many signs fired with no human trail — this matches an agent-run AI profile. Worth a hard look before accepting.";
+      "There are a lot of signs here, and no human trail behind them. That is what an agent-run project looks like, so read it carefully before you accept it.";
   } else if (disclosure && followUp === "agent") {
     recommendation =
-      "AI use is disclosed with no named human directing it — an agent-run profile. The disclosure is explicit, but no human review sits behind it.";
+      "The project says it uses AI, and no named human is directing it. That is an agent-run profile. The disclosure is right there, but there is no human review behind it.";
   } else if (disclosure && followUp === "human") {
     recommendation =
-      "AI use is disclosed but a named human is directing it — a human-led disclosure. That is a note, not a verdict; weigh the rest of the evidence.";
+      "The project says it uses AI, but a named human is directing it. That is a human-led disclosure, and it is worth noting. Still, look at the rest of the evidence too.";
   } else if (disclosure) {
     recommendation =
-      "AI use is disclosed. Answer the follow-up above (is a named human directing it?) for a sharper read.";
+      "The project says it uses AI. Answer the follow-up above about whether a named human is directing it, and you will get a clearer picture.";
   } else if (maxSignWeight >= 2 && clearing.length > 0) {
     recommendation =
-      "A strong sign fired, but human tells are present — likely a human-made project with some AI tooling. Worth a closer look at that sign.";
+      "There is a strong sign here, but there are human tells too. This is probably a human-made project that used some AI tooling. Still, take a second look at that sign.";
   } else if (maxSignWeight >= 2) {
-    recommendation = "A strong sign fired — worth a closer look before deciding.";
+    recommendation = "There is a strong sign here. Take a closer look before you decide.";
   } else if (level === "high") {
-    recommendation = "Several signs fired — this leans AI-generated. Worth a hard look.";
+    recommendation = "Several signs add up here, so this leans toward AI-generated. Give it a close look.";
   } else if (level === "mixed") {
-    recommendation = "The evidence is mixed — some signs, some human signals. Worth a closer look.";
+    recommendation = "The evidence is mixed. There are some signs and some human signals, so it helps to look closer.";
   } else {
-    recommendation = "Little AI evidence, and human signals are present. This looks human-made.";
+    recommendation = "There is little AI evidence here, and there are human signals. This looks human-made.";
   }
 
   return {
@@ -361,7 +361,7 @@ function renderQuestions() {
         node(
           "p",
           "drill-note",
-          "Optional — tick anything you can confirm. These notes appear in the summary; the meter runs on the yes/no above."
+          "This is optional. Tick anything you can confirm and it will show up in the summary. The meter still runs on the yes/no answers above."
         )
       );
       q.detail.forEach((label, i) => {
@@ -453,7 +453,7 @@ function renderResult(result) {
   const bd = node("div", "evidence-breakdown");
   bd.append(node("h3", null, "What your answers show"));
   const ul = node("ul");
-  addEvidenceLine(ul, "Signs fired", result.fired.map((q) => `${q.label} (${q.group})`));
+  addEvidenceLine(ul, "Signs present", result.fired.map((q) => `${q.label} (${q.group})`));
   addEvidenceLine(ul, "Human signals", result.clearing.map((q) => q.label));
   addEvidenceLine(ul, "Markers you noted", result.checkedMarkers);
   if (ul.children.length) bd.append(ul);
@@ -465,19 +465,19 @@ function renderResult(result) {
     node(
       "p",
       null,
-      "This is a guide to help your judgment, not a verdict. A red result is not proof — signs can be cleared by human tells. A green result is not a guarantee."
+      "Use the result to guide your own thinking. A red result does not prove a project is AI-generated, and a green result does not prove it is human-made."
     )
   );
   caveats.append(
     node(
       "p",
       null,
-      "The wizard cannot judge artwork, writing voice, or whether a dev history is genuine — use your eyes and ears."
+      "It cannot judge the artwork or the writing, and it cannot tell whether a developer's history is real. Those need your own eyes."
     )
   );
   const decisionLine = node("p");
   decisionLine.append(
-    document.createTextNode("The decision to remove, flag, or accept is yours. See the full rubric on the ")
+    document.createTextNode("What you do next is up to you. The full rubric is on the ")
   );
   const link = node("a", null, "“How we decide” page");
   link.href = "./method.html";

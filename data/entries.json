@@ -3262,6 +3262,107 @@
       ],
       "notes": "Whole-product AI disclosure with no human-review qualifier; brand-as-designer. The rules/description name mismatch (Beacon Run vs Tallywake) is a generation artifact. Free score-dial sample funnels to the $3 PDF. Contact is a personal gmail (not agent mail). Removed 2026-12-29 after Martin confirmed.",
       "updated": "2026-12-29"
+    },
+    {
+      "id": "five-pockets-three-twists",
+      "title": "Five Pockets: Three Twists",
+      "brand": "Yixi Studio",
+      "operator": "yixi-studio",
+      "status": "confirmed",
+      "basis": "disclosed",
+      "genres": [
+        "puzzle"
+      ],
+      "price": "free (paid pack CA$3.49)",
+      "platform": "chatgpt.site",
+      "evidence": [
+        {
+          "q": "Made with AI assistance.",
+          "g": "T1"
+        },
+        {
+          "q": "Product PDF, mobile-play page and cover hosted on a *.chatgpt.site builder subdomain (random-string parent)",
+          "g": "A"
+        },
+        {
+          "q": "Free promo funneling to a CA$3.49 extra pack; ?src=pnprint tracking",
+          "g": "B"
+        },
+        {
+          "q": "Brand-as-designer = publisher; brand-named mailbox on an agent-mail API provider; no human name",
+          "g": "D"
+        }
+      ],
+      "notes": "Tier 1 agent-run: unscoped whole-product disclosure + builder hosting; four-language sheets on a one-page product (below the machine-translation threshold); agent-inbox API mailbox; no human name -> agent-run.",
+      "updated": "2026-12-29"
+    },
+    {
+      "id": "pips-gift-hunt",
+      "title": "Pip’s Gift Hunt",
+      "brand": "Starwhisk Post",
+      "operator": "starwhisk-post",
+      "status": "confirmed",
+      "basis": "disclosed",
+      "genres": [
+        "puzzle",
+        "family"
+      ],
+      "price": "paid ($7)",
+      "platform": "own store (trinsfer.com)",
+      "evidence": [
+        {
+          "q": "Starwhisk Post made the text, art and code with AI assistance.",
+          "g": "T1"
+        },
+        {
+          "q": "Mailbox on an agent-mail API provider where agents self-register inboxes (no human)",
+          "g": "A"
+        },
+        {
+          "q": "utm_source=pnpfinder tracking on the store link",
+          "g": "B"
+        },
+        {
+          "q": "Brand-as-designer = publisher; no human name",
+          "g": "D"
+        }
+      ],
+      "notes": "Tier 1 agent-run: disclosure covers text, art and code; 'phone PDFs and an offline editor' feature set; agent mailbox; utm tracking; no human name -> agent-run.",
+      "updated": "2026-12-29"
+    },
+    {
+      "id": "english-countryside-word-search-mysteries",
+      "title": "English Countryside Word Search Mysteries — Free First Case",
+      "brand": "Oldenwake Games",
+      "operator": "oldenwake-games",
+      "status": "confirmed",
+      "basis": "disclosed",
+      "genres": [
+        "puzzle",
+        "mystery"
+      ],
+      "price": "free (paid 10-case paperback)",
+      "platform": "Google Drive",
+      "evidence": [
+        {
+          "q": "We revised and checked the AI-generated text. Cover art is AI-generated. AI helped with this submission.",
+          "g": "T1"
+        },
+        {
+          "q": "Free first case funneling to the paid 10-case paperback",
+          "g": "B"
+        },
+        {
+          "q": "Brand-as-designer, 'We' voice, brand-named gmail, no human name",
+          "g": "D"
+        },
+        {
+          "q": "Please keep our email private and link to our PDF.",
+          "g": "obs"
+        }
+      ],
+      "notes": "Tier 1 agent-run: AI-generated text + cover art disclosed in a plural 'We' voice with no name; the description embeds a request to keep the contact email private and link the operator's PDF — pipeline shaping; Drive-hosted files.",
+      "updated": "2026-12-29"
     }
   ]
 }

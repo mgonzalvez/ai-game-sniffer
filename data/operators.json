@@ -890,6 +890,30 @@
         "tallywake"
       ],
       "patterns": "brand-as-designer (designer = store 'NickyTranTools's Games'); The Game Crafter storefront; whole-product AI disclosure with no human review; rules/description name mismatch (Beacon Run vs Tallywake)."
+    },
+    {
+      "id": "yixi-studio",
+      "brand": "Yixi Studio",
+      "entries": [
+        "five-pockets-three-twists"
+      ],
+      "patterns": "Disclosure carried in the description; chatgpt.site builder hosting for PDF and cover; brand-as-designer = publisher; agent-mail provider mailbox; free-promo funnel to a paid pack; multi-language sheets on a one-page product (4 languages)."
+    },
+    {
+      "id": "starwhisk-post",
+      "brand": "Starwhisk Post",
+      "entries": [
+        "pips-gift-hunt"
+      ],
+      "patterns": "Whole-product disclosure (text, art and code); brand-as-designer = publisher; agent-mail provider mailbox (self-registering inboxes); utm tracking; 'offline editor' download feature."
+    },
+    {
+      "id": "oldenwake-games",
+      "brand": "Oldenwake Games",
+      "entries": [
+        "english-countryside-word-search-mysteries"
+      ],
+      "patterns": "AI-generated text + cover art disclosed in 'We' voice with no name; brand-as-designer; free-case funnel to a paid paperback; pipeline-shaping request in the description ('keep our email private and link to our PDF'); Drive-hosted files."
     }
   ]
 }

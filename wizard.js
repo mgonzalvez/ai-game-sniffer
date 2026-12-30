@@ -1,4 +1,4 @@
-// AI Game Sniffer — Rubric wizard (rubric-wizard.html).
+// AI Game Sniffer: AI Game Detection Wizard (rubric-wizard.html).
 // Self-contained interactive page: walks a human through ~7 grouped yes/no
 // questions from the AI-detection rubric, with a live green->red evidence meter.
 // Stateless (no storage, no backend, no catalog data). A guide, not a verdict:

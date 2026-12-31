@@ -35,7 +35,15 @@
 /* Signal meter: a bright green->amber->red gradient, revealed left-to-right as
    evidence accumulates. The dim scrim covers whatever has not been earned yet. */
 .meter-wrap {
+  position: sticky;
+  top: 76px; /* sits just below the sticky app header (~63px tall) */
+  z-index: 40; /* below the header's 50 */
   margin: 4px 0 24px;
+  padding: 12px 14px;
+  border: 1px solid var(--panel-border);
+  border-radius: var(--radius-lg);
+  background: var(--surface-solid);
+  box-shadow: var(--shadow-card);
 }
 .meter-topline {
   display: flex;
@@ -322,6 +330,9 @@
 }
 
 @media (max-width: 640px) {
+  .meter-wrap {
+    top: 64px; /* compact header is ~51px tall */
+  }
   .question-card {
     padding: 14px;
   }

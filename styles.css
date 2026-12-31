@@ -189,7 +189,8 @@ a:focus-visible {
   height: 26px;
 }
 
-html[data-theme="dark"] .brand-mark svg path {
+html[data-theme="dark"] .brand-mark svg path,
+html[data-theme="dark"] .brand-mark svg circle {
   stroke: var(--accent);
 }
 

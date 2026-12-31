@@ -53,126 +53,126 @@ function wireTheme() {
 const QUESTIONS = [
   {
     id: "q1",
-    group: "Tier 1",
+    group: "What it says",
     kind: "sign",
-    label: "Disclosure",
+    label: "What it says",
     weight: 3,
-    prompt: "Does the project openly state AI involvement?",
-    help: "Look for “AI-assisted,” “made with AI,” “developed with ChatGPT,” or an AI-persona credit in the description, designer field, or page.",
+    prompt: "Does the listing say it was made with AI?",
+    help: "Some designers say so openly. Look for phrases like “made with AI”, “AI-assisted”, or “built with ChatGPT” in the description, the designer credits, or on the page itself.",
     detail: [
-      "Listing says “AI-assisted” or “made with AI”",
-      "Designer or publisher credits an AI tool / AI persona",
-      "“Developed with ChatGPT / Claude” or similar wording",
-      "An AI persona is credited as the creator",
+      "The description says “AI-assisted” or “made with AI”",
+      "The credits name an AI tool instead of a person — e.g., “Design: ChatGPT”",
+      "The page says “developed with ChatGPT” or “powered by Claude”",
+      "An AI persona is credited as the game’s creator",
     ],
     followUp: {
       id: "q1b",
-      prompt: "Is a named human directing or reviewing the work?",
+      prompt: "Is a named person directing or checking the work?",
       options: [
-        { value: "human", label: "Yes, a named human is directing it" },
-        { value: "agent", label: "No, it is agent-run" },
+        { value: "human", label: "Yes — a named person is directing it" },
+        { value: "agent", label: "No — it looks automated, no human in the loop" },
       ],
     },
   },
   {
     id: "q2",
-    group: "Group A",
+    group: "Where it lives",
     kind: "sign",
-    label: "Infrastructure",
+    label: "Where it lives",
     weight: 2,
-    prompt: "AI-style hosting or contact details?",
-    help: "chatgpt.site / pages.dev / workers.dev / base44 hosting, an agent-mail address, an instant-download storefront, or a domain-name gmail.",
+    prompt: "Do the website and email look automated?",
+    help: "AI-run projects often publish themselves on robot-friendly web addresses and use mailboxes no human would own. No technical eye needed — it feels like a shop with nobody behind the counter.",
     detail: [
-      "Hosted on chatgpt.site, pages.dev, workers.dev, or base44",
-      "Agent-mail address (agentmail.to, grokbot, publicfacade, etc.)",
-      "Instant-download storefront (Payhip, Gumroad, itch.io, Ko-fi, Whop)",
-      "Domain-name gmail (something.com@gmail.com)",
-      "Cover art served from a CDN like i.pinimg.com",
+      "The site lives on an AI builder’s default address — e.g., a chatgpt.site or pages.dev web address",
+      "The contact email comes from a bot-mail service (agentmail.to, grokbot, publicfacade)",
+      "An instant-download shop with no about page and no history",
+      "A business email like somethinggames123@gmail.com instead of a real domain",
+      "The cover art links to a pinboard image (the address contains pinimg.com) instead of the creator’s own file",
     ],
   },
   {
     id: "q3",
-    group: "Group B",
+    group: "How it sells",
     kind: "sign",
-    label: "Business model",
+    label: "How it sells",
     weight: 1.5,
-    prompt: "Does it look like a content-mill funnel?",
-    help: "Free-to-paid upsell, an SEO-slug landing page, holiday-themed mass releases, utm tracking, or a printable whose real product is the download.",
+    prompt: "Does it look mass-produced?",
+    help: "Some operations pump out dozens of games a month on the same template, aimed at downloads rather than players. One game is normal; a factory output is a clue.",
     detail: [
-      "Free preview then a paid pack / “$0 minimum” upsell",
-      "SEO-slug landing page (e.g. /cold-case-game)",
-      "Holiday-themed mass releases (one per calendar slot)",
-      "utm_source tracking on the link",
-      "A printable whose real feature is the download",
+      "A free preview that immediately pushes a paid pack (“$0 minimum” or similar)",
+      "A web address built from a search phrase, e.g., /printable-mystery-games",
+      "Holiday-themed games released on a schedule — one for every holiday slot of the year",
+      "Links with marketing tracking tags (utm_source=…) tacked on",
+      "The project exists for the download count, not the game",
     ],
   },
   {
     id: "q4",
-    group: "Group C",
+    group: "How it’s written",
     kind: "sign",
-    label: "Copy & format",
+    label: "How it’s written",
     weight: 1,
-    prompt: "Automated-marketing language or format?",
-    help: "Conversion copy, “logic-checked, not playtested” hedging, automated-verification claims, a PDF-only puzzle sold as the product, “no cutting” as the selling point, 8+ languages, or numbers that don't add up.",
+    prompt: "Does the writing feel machine-made?",
+    help: "AI text has tics: marketing-speak in a hobby context, claims no human maker would write, and formats stretched to look impressive. Read a page aloud in your head — if it sounds like an ad for itself, that’s a clue.",
     detail: [
-      "Conversion copy: “no sign-up,” “works offline,” “no printer needed”",
-      "Hedging: “logic-checked, not playtested,” “verified by a solver script”",
-      "Automated-verification claims used as marketing",
-      "Printable PDF-only puzzle / mystery sold as the product",
-      "“No cutting or assembly” as the selling point",
-      "Page-count / “low-ink edition” copy",
-      "Eight or more languages on a short PDF",
-      "Numbers that don't add up between sections",
+      "Marketing lines like “no sign-up”, “works offline”, “no printer needed”",
+      "Tech apologia: “logic-checked, not playtested” or “verified by a solver script”",
+      "Boasting about automated checks instead of real playtesting",
+      "A PDF-only puzzle sold as a finished product",
+      "“No cutting or assembly” used as the main selling point",
+      "Page-count and “low-ink edition” copy, like a print spec sheet",
+      "Eight or more languages crammed into a short PDF",
+      "Numbers that contradict each other between sections",
     ],
   },
   {
     id: "q5",
-    group: "Group D",
+    group: "Who’s behind it",
     kind: "sign",
-    label: "Identity",
+    label: "Who’s behind it",
     weight: 1.5,
-    prompt: "A brand, not a person?",
-    help: "The “designer” is a brand phrase, the storefront is brand-new with no history, or the contact mailbox is throwaway or a persona.",
+    prompt: "Is there a brand where a person should be?",
+    help: "Real designers have names and a history you can find. When the “designer” is a studio-sounding phrase, the shop opened last week, and the email is a persona, that’s a clue.",
     detail: [
-      "Designer field is a brand phrase, not a person",
-      "Brand-new storefront with no BGG / itch history",
-      "Throwaway mailbox (random string)",
-      "Persona mailbox (first name on a custom domain, no last name)",
+      "The designer credit is a brand phrase (“PixelForge Studios”), not a person",
+      "A shop with no history — no BoardGameGeek, no itch.io page, nothing before last week",
+      "A throwaway email that looks like a random string of letters",
+      "A persona email — a first name on its own domain, no last name, no person to be found",
     ],
   },
   {
     id: "q6",
-    group: "Clearing",
+    group: "Real history",
     kind: "clearing",
-    label: "Human trail",
+    label: "Real history",
     weight: 2,
-    prompt: "Is there a named human with a real trail?",
-    help: "A designer name tied to a devlog, game jam, Kickstarter, social media, or a BGG / itch history.",
+    prompt: "Is there a real person with a history behind it?",
+    help: "Look for the same name across places real makers leave traces: devlogs, game jams, crowdfunding, social media, BoardGameGeek or itch.io.",
     detail: [
-      "Named designer with a devlog or jam participation",
-      "Kickstarter / crowdfunding with real updates",
-      "Active social media or community history",
-      "BGG or itch.io profile with history",
+      "A named designer with a devlog or game-jam history",
+      "A Kickstarter campaign with real updates over time",
+      "An active social media or community presence",
+      "A BoardGameGeek or itch.io profile with months of history",
     ],
   },
   {
     id: "q7",
-    group: "Clearing",
+    group: "Human touch",
     kind: "clearing",
-    label: "Human craft",
+    label: "Human touch",
     weight: 2,
-    prompt: "Human craft or voice?",
-    help: "Oddly specific personal mechanics, a casual or imperfect voice, a print-and-play with handmade art, or a personal contact email.",
+    prompt: "Does it show a human touch?",
+    help: "Humans leave fingerprints: oddly specific personal choices, a casual or imperfect voice, handmade art, and a real contact email that matches the shop.",
     detail: [
-      "Oddly specific personal mechanics (a named dog, a personal route)",
-      "Casual or imperfect human voice",
-      "Print-and-play with handmade art (claimed or visible)",
-      "Personal contact email matching the store",
+      "Oddly specific personal touches — a game named after a real dog, a map of a real route",
+      "A casual, imperfect, personal writing voice",
+      "Handmade or hand-drawn art, claimed or visible in the PDF",
+      "A personal contact email that matches the shop’s name",
     ],
   },
 ];
 
-const SIGN_GROUPS = ["Group A", "Group B", "Group C", "Group D"];
+const SIGN_GROUPS = ["Where it lives", "How it sells", "How it’s written", "Who’s behind it"];
 
 /* ===== State ===== */
 
@@ -237,13 +237,13 @@ function computeResult() {
     recommendation = "Answer the questions to get a summary of the evidence.";
   } else if (agentRunProfile) {
     recommendation =
-      "There are a lot of signs here, and no human trail behind them. That is what an agent-run project looks like, so read it carefully before you accept it.";
+      "There are a lot of signs here, and no person with a history behind them. That is what an automated, AI-run project looks like, so read it carefully before you accept it.";
   } else if (disclosure && followUp === "agent") {
     recommendation =
-      "The project says it uses AI, and no named human is directing it. That is an agent-run profile. The disclosure is right there, but there is no human review behind it.";
+      "The project says it uses AI, and no named person is directing it. That is an automated project: the disclosure is right there, but there is no human review behind it.";
   } else if (disclosure && followUp === "human") {
     recommendation =
-      "The project says it uses AI, but a named human is directing it. That is a human-led disclosure, and it is worth noting. Still, look at the rest of the evidence too.";
+      "The project says it uses AI, but a named person is directing it. A human is openly at the wheel — worth noting. Still, look at the rest of the evidence too.";
   } else if (disclosure) {
     recommendation =
       "The project says it uses AI. Answer the follow-up above about whether a named human is directing it, and you will get a clearer picture.";
@@ -361,7 +361,7 @@ function renderQuestions() {
         node(
           "p",
           "drill-note",
-          "This is optional. Tick anything you can confirm and it will show up in the summary. The meter still runs on the yes/no answers above."
+          "This is optional. Check anything you can confirm and it will show up in the summary. The meter still runs on the yes/no answers above."
         )
       );
       q.detail.forEach((label, i) => {
@@ -453,7 +453,7 @@ function renderResult(result) {
   const bd = node("div", "evidence-breakdown");
   bd.append(node("h3", null, "What your answers show"));
   const ul = node("ul");
-  addEvidenceLine(ul, "Signs present", result.fired.map((q) => `${q.label} (${q.group})`));
+  addEvidenceLine(ul, "Signs present", result.fired.map((q) => q.label));
   addEvidenceLine(ul, "Human signals", result.clearing.map((q) => q.label));
   addEvidenceLine(ul, "Markers you noted", result.checkedMarkers);
   if (ul.children.length) bd.append(ul);

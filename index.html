@@ -28,22 +28,7 @@
       })();
     </script>
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <link rel="stylesheet" href="./styles.css?v=20261230" />
-    <style>
-      .intro-cta {
-        margin: 18px 0 0;
-        font-size: 1rem;
-      }
-      .intro-cta a {
-        color: var(--accent);
-        font-weight: 600;
-        text-decoration: none;
-        border-bottom: 1px solid var(--accent);
-      }
-      .intro-cta a:hover {
-        opacity: 0.85;
-      }
-    </style>
+    <link rel="stylesheet" href="./styles.css?v=20261231" />
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -124,67 +109,63 @@
         <div class="intro-copy">
           <h1>AI-generated print-and-play projects</h1>
           <p>
-            This site tracks print-and-play games that are confirmed or suspected of being
-            AI-generated. It covers the games, the brands and people behind them, and the
-            signs that mark them. Every entry quotes its evidence from a public listing, and
-            most of these games were removed from the PnPFinder catalog.
-          </p>
-          <p class="intro-cta">
-            <a href="./rubric-wizard.html">Not sure if a project is AI-generated? Try the detection wizard &rarr;</a>
+            The running record: what got tracked and removed, who is behind it, and how
+            to spot it yourself. Evidence quoted from public listings, never invented.
           </p>
         </div>
-        <svg class="intro-figure" viewBox="0 0 248 200" role="img" aria-label="Diagram: a store listing with one line of copy marked as evidence, under a magnifier">
-          <!-- Presentation attributes are light-theme fallbacks; styles.css overrides them for dark. Without them a stale stylesheet leaves shapes at default-black. -->
-          <g class="fig-crop" fill="none" stroke="#737d8e" stroke-width="1.1">
-            <path d="M34 14v-8M24 24h-8M194 14v-8M204 24h8M34 186v8M24 176h-8M194 186v8M204 176h8" />
-          </g>
-          <rect class="fig-listing" x="44" y="24" width="150" height="152" rx="3" fill="#ffffff" stroke="#cdd4e0" stroke-width="1.4" />
-          <g class="fig-lines" fill="none" stroke="#cdd4e0" stroke-width="2" stroke-linecap="round">
-            <path d="M58 46h96M58 60h120M58 74h104" />
-            <path d="M58 126h120M58 140h104M58 154h88" />
-          </g>
-          <rect class="fig-evidence" x="54" y="88" width="118" height="22" rx="4" fill="none" stroke="#2456b8" stroke-width="1.4" stroke-dasharray="5 4" />
-          <path class="fig-evidence-line" d="M62 99h100" fill="none" stroke="#2456b8" stroke-width="2" stroke-linecap="round" />
-          <circle class="fig-glass" cx="196" cy="112" r="27" fill="#edf1fa" fill-opacity="0.55" stroke="#2456b8" stroke-width="1.8" />
-          <path class="fig-glass-handle" d="M215 131l17 17" fill="none" stroke="#2456b8" stroke-width="2.6" stroke-linecap="round" />
-        </svg>
       </section>
 
-      <section class="panel" id="sections">
-        <div class="panel-head">
-          <h2>What&rsquo;s here</h2>
-        </div>
-        <ul class="home-index">
-          <li>
-            <a href="./rubric-wizard.html">AI Game Detection Wizard</a>
-            <span class="status-pill">Interactive</span>
-            <p>Answer seven yes/no questions about any project, and a meter moves from green to red as the evidence builds. It walks through the same rubric this site is curated by, to help you think a project through instead of deciding for you.</p>
-          </li>
-          <li>
-            <a href="./tracker.html">The tracker</a>
-            <span class="status-pill" id="count-entries">Loading&hellip;</span>
-            <p>Confirmed and suspected games, each with its evidence quoted. Filter by status, genre, or brand, or switch to a compact view.</p>
-          </li>
-          <li>
-            <a href="./operators.html">Operators</a>
-            <span class="status-pill" id="count-operators">Loading&hellip;</span>
-            <p>The brands and studios behind the games, with the patterns we keep seeing and links to other work by the same creator.</p>
-          </li>
-          <li>
-            <a href="./telltale-signs.html">Telltale signs</a>
-            <span class="status-pill" id="count-telltales">Loading&hellip;</span>
-            <p>Signs of AI-generated print-and-play, grouped by type. Printable mysteries come first, because that is what most of these games are.</p>
-          </li>
-          <li>
-            <a href="./submissions.html">Submissions</a>
-            <span class="status-pill" id="count-submissions">Loading&hellip;</span>
-            <p>How PnPFinder submissions have split between human-made and AI-made, batch by batch, and how that balance has shifted over time.</p>
-          </li>
-          <li>
-            <a href="./method.html">How we decide</a>
-            <p>What the statuses mean, the rules behind the evidence, and how to send a correction.</p>
-          </li>
-        </ul>
+      <section class="home-tiles" aria-label="Explore the site">
+        <a class="home-tile tile-cta" href="./rubric-wizard.html">
+          <span class="tile-cta-copy">
+            <span class="tile-eyebrow">AI detection wizard</span>
+            <span class="tile-cta-main">
+              Not sure if a project is AI-generated?
+              <strong>Answer seven questions, watch the signal meter move, and get an evidence-based read.</strong>
+            </span>
+            <span class="tile-cta-sub">It guides your judgment &mdash; it never replaces it.</span>
+          </span>
+          <span class="tile-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+
+        <a class="home-tile tile-stat" href="./submissions.html">
+          <span class="tile-eyebrow">Submissions</span>
+          <span class="tile-number" id="home-ai-pct">&mdash;</span>
+          <span class="tile-label">of recent PnP Finder submissions are AI-generated</span>
+          <span class="tile-callout" id="home-ai-context"></span>
+        </a>
+
+        <a class="home-tile tile-stat" href="./tracker.html">
+          <span class="tile-eyebrow">Tracker</span>
+          <span class="tile-number" id="home-entries-count">&mdash;</span>
+          <span class="tile-label">AI projects tracked &amp; removed from PnP Finder</span>
+          <span class="tile-callout" id="home-entries-callout"></span>
+        </a>
+
+        <a class="home-tile tile-stat" href="./operators.html">
+          <span class="tile-eyebrow">Operators</span>
+          <span class="tile-number" id="home-operators-count">&mdash;</span>
+          <span class="tile-label">known operators behind the projects</span>
+          <span class="tile-callout">Recurring patterns and same-creator links.</span>
+        </a>
+
+        <a class="home-tile tile-stat" href="./telltale-signs.html">
+          <span class="tile-eyebrow">Telltale signs</span>
+          <span class="tile-number" id="home-telltales-count">&mdash;</span>
+          <span class="tile-label">signs that mark AI-generated PnP games</span>
+          <span class="tile-callout">Learn how to spot them, grouped by type.</span>
+        </a>
+
+        <a class="home-tile tile-method" href="./method.html">
+          <span class="tile-eyebrow">How we decide</span>
+          <span class="tile-method-row">
+            <span class="tile-number">2</span>
+            <span class="tile-label">
+              tiers of evidence. Tier&nbsp;1: the developer disclosed AI use. Tier&nbsp;2:
+              flagged on markers, no disclosure. One evidence standard, one corrections policy.
+            </span>
+          </span>
+        </a>
       </section>
 
       <section class="panel" id="statuses">

@@ -540,16 +540,33 @@ function renderCumulative() {
 
 /* ===== Home (index.html) ===== */
 
-function renderHomeCounts() {
-  const entriesPill = $("#count-entries");
-  if (!entriesPill) return;
-  entriesPill.textContent = `${data.entries.length} entries`;
-  const operatorsPill = $("#count-operators");
-  if (operatorsPill) operatorsPill.textContent = `${data.operators.length} operators`;
-  const telltalesPill = $("#count-telltales");
-  if (telltalesPill) telltalesPill.textContent = `${data.telltales.length} signs`;
-  const submissionsPill = $("#count-submissions");
-  if (submissionsPill) submissionsPill.textContent = `${data.batches.length} batches`;
+function renderHomeTiles() {
+  const pctEl = $("#home-ai-pct");
+  if (!pctEl) return;
+
+  const reviewed = data.batches.reduce((sum, batch) => sum + batch.human + batch.ai, 0);
+  const ai = data.batches.reduce((sum, batch) => sum + batch.ai, 0);
+  if (reviewed > 0) {
+    pctEl.textContent = `${Math.round((100 * ai) / reviewed)}%`;
+  }
+  const contextEl = $("#home-ai-context");
+  if (contextEl && reviewed > 0) {
+    const baseline = data.baseline ? ` \u00b7 baseline ${data.baseline.ai_pct}%` : "";
+    contextEl.textContent = `${reviewed} reviewed across ${data.batches.length} batches${baseline}`;
+  }
+
+  const entriesEl = $("#home-entries-count");
+  if (entriesEl) entriesEl.textContent = String(data.entries.length);
+  const entriesCallout = $("#home-entries-callout");
+  if (entriesCallout) {
+    const disclosed = data.entries.filter((entry) => entry.basis === "disclosed").length;
+    entriesCallout.textContent = `${disclosed} disclosed \u00b7 ${data.entries.length - disclosed} caught without disclosure`;
+  }
+
+  const operatorsEl = $("#home-operators-count");
+  if (operatorsEl) operatorsEl.textContent = String(data.operators.length);
+  const telltalesEl = $("#home-telltales-count");
+  if (telltalesEl) telltalesEl.textContent = String(data.telltales.length);
 }
 
 /* ===== Shared ===== */
@@ -582,7 +599,7 @@ async function init() {
     data.baseline = submissionsDoc.baseline || null;
     data.cumulative = submissionsDoc.cumulative || null;
 
-    renderHomeCounts();
+    renderHomeTiles();
 
     if ($("#entry-list")) {
       const pill = $("#entry-count");

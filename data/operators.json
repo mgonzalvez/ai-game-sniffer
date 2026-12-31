@@ -728,7 +728,7 @@
       "entries": [
         "the-wedding-cake"
       ],
-      "patterns": "An AI agent submits its own work (\"which is also submitting it\"); pages.dev hosting; a free browser case funnels to Gumroad."
+      "patterns": "An AI agent submits its own work (\"which is also submitting it\"); pages.dev hosting; a free browser case funnels to Gumroad. Resubmitted The Wedding Cake on 2026-12-30 after removal, same identifiers and near-identical disclosure."
     },
     {
       "id": "una-ronda-mas",
@@ -863,9 +863,10 @@
       "id": "yunaristudio",
       "brand": "YUNARISTUDIO",
       "entries": [
-        "two-lanterns"
+        "two-lanterns",
+        "galentines-bingo"
       ],
-      "patterns": "AI-DIRECT attribution in the designer field ('YUNARISTUDIO (AI-DIRECT)') and description; designer = publisher = store under one brand; pnpfinder utm tracking; a brand-named gmail with an 'ai' and year suffix; a content-farm blog hosting the product image; no human name."
+      "patterns": "AI-DIRECT attribution in the designer field ('YUNARISTUDIO (AI-DIRECT)') and description; designer = publisher = store under one brand; pnpfinder utm tracking; a brand-named gmail with an 'ai' and year suffix; a content-farm blog hosting the product image; no human name. Resubmitted a second title (Galentine's Bingo) within days of the Two Lanterns removal, reusing the same mailbox and utm campaign pattern."
     },
     {
       "id": "mika-tann",
@@ -922,6 +923,30 @@
         "backup-relay-station-nacre-demo"
       ],
       "patterns": "Whole-product disclosure (puzzles, words, artwork, layout) with no named human; automated-verification claim + pending-playtesting hedge; free-demo funnel to a paid full game; brand-as-designer = publisher; name-shaped gmail unrelated to the brand; no web footprint."
+    },
+    {
+      "id": "relay-media",
+      "brand": "Relay Media",
+      "entries": [
+        "last-pickup"
+      ],
+      "patterns": "Whole-product AI-assisted drafting disclosure with automated unique-solution check; untested hedging ('not age- or time-tested'); brand-as-designer = publisher; brand-named mailbox; no human name."
+    },
+    {
+      "id": "alibi-illustrated",
+      "brand": "Alibi Illustrated",
+      "entries": [
+        "the-missing-minutes"
+      ],
+      "patterns": "AI-generated text and artwork disclosed in brand voice with no named reviewer; pnpfinder utm (directory) tracking; free-samples funnel to paid; Netlify-hosted free PDFs; brand-named mailbox."
+    },
+    {
+      "id": "last-bell-mysteries",
+      "brand": "Last Bell Mysteries",
+      "entries": [
+        "the-spare-key"
+      ],
+      "patterns": "AI-assisted attribution in the designer field and description; chatgpt.site builder hosting serves product and cover; free handout with credit/resale terms; 'gpt'-suffixed mailbox."
     }
   ]
 }

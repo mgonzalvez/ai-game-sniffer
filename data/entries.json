@@ -2488,11 +2488,15 @@
         {
           "q": "The first case is free in the browser",
           "g": "B"
+        },
+        {
+          "q": "Written and designed by an AI agent, which is also filling in this form.",
+          "g": "T1"
         }
       ],
       "price": "paid (£4)",
-      "notes": "The AI agent identifies itself as the submitter; a free browser case funnels to Gumroad.",
-      "updated": "2026-12-26"
+      "notes": "The AI agent identifies itself as the submitter; a free browser case funnels to Gumroad. Resubmitted 2026-12-30 after removal — same identifiers (itch.io + pages.dev, same mailbox pattern), near-identical disclosure wording, $5+VAT; removed again.",
+      "updated": "2026-12-30"
     },
     {
       "id": "el-faro-de-las-12",
@@ -3396,6 +3400,146 @@
       ],
       "notes": "Tier 1 agent-run: whole-product disclosure with no reviewer qualifier; automated-verification claim plus pending-playtesting hedge in one sentence; free-to-paid funnel; name-shaped gmail matching nothing on the row; zero web footprint for studio or product.",
       "updated": "2026-12-29"
+    },
+    {
+      "id": "galentines-bingo",
+      "title": "Galentine's Bingo",
+      "brand": "YUNARISTUDIO",
+      "operator": "yunaristudio",
+      "status": "confirmed",
+      "basis": "disclosed",
+      "genres": [
+        "party"
+      ],
+      "price": "paid ($2.99)",
+      "platform": "Payhip",
+      "evidence": [
+        {
+          "q": "AI-assisted design by YUNARISTUDIO.",
+          "g": "T1"
+        },
+        {
+          "q": "utm_source=pnpfinder&utm_medium=referral&utm_campaign=galentines_bingo",
+          "g": "B"
+        },
+        {
+          "q": "Try two cards and the caller checklist free via the alternate link. The US$2.99 download includes 40 different cards",
+          "g": "B"
+        },
+        {
+          "q": "designer = publisher = brand YUNARISTUDIO; no human name anywhere",
+          "g": "D"
+        }
+      ],
+      "notes": "Tier 1 agent-run: resubmission within days of Two Lanterns removal by the same operator (same brand-named 'ai'+year mailbox); same pnpfinder utm campaign pattern and outside-Japan-only clause; holiday-cadence Galentine's title. Removed 2026-12-30.",
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "last-pickup",
+      "title": "Last Pickup",
+      "brand": "Relay Media",
+      "operator": "relay-media",
+      "status": "confirmed",
+      "basis": "disclosed",
+      "genres": [
+        "puzzle",
+        "mystery"
+      ],
+      "price": "paid ($4.00)",
+      "platform": "itch.io",
+      "evidence": [
+        {
+          "q": "AI-assisted drafting; all clue sets checked for a unique solution.",
+          "g": "T1"
+        },
+        {
+          "q": "not age- or time-tested",
+          "g": "C"
+        },
+        {
+          "q": "Pencil only; no cutting, tokens or app.",
+          "g": "C"
+        },
+        {
+          "q": "designer = publisher = Relay Media; brand-named mailbox; no human name",
+          "g": "D"
+        }
+      ],
+      "notes": "Tier 1 agent-run: AI-assisted drafting disclosure with automated-verification-as-marketing and untested hedging in one sentence; three solo deduction cases in one US Letter PDF; brand-as-designer. Removed 2026-12-30.",
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "the-missing-minutes",
+      "title": "The Missing Minutes",
+      "brand": "Alibi Illustrated",
+      "operator": "alibi-illustrated",
+      "status": "confirmed",
+      "basis": "disclosed",
+      "genres": [
+        "puzzle",
+        "mystery",
+        "deduction"
+      ],
+      "price": "paid ($7.99)",
+      "platform": "Payhip + Netlify",
+      "evidence": [
+        {
+          "q": "Alibi Illustrated used AI-generated text and artwork and edited and tested the puzzles.",
+          "g": "T1"
+        },
+        {
+          "q": "utm_source=pnpfinder&utm_medium=directory&utm_campaign=missing_minutes",
+          "g": "B"
+        },
+        {
+          "q": "including the three free samples",
+          "g": "B"
+        },
+        {
+          "q": "alibi-illustrated.netlify.app hosts the free-sample PDF and card image",
+          "g": "A"
+        },
+        {
+          "q": "designer = publisher = brand; brand-named mailbox; no human name",
+          "g": "D"
+        }
+      ],
+      "notes": "Tier 1 agent-run: AI-generated text and artwork disclosed in brand voice with no named reviewer; free-samples funnel to the $7.99 book. Title resembles removed 'The Missing Minute' (Catalog C, 2026-12-23) but shares no identifier — distinct operator. Removed 2026-12-30.",
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "the-spare-key",
+      "title": "The Spare Key",
+      "brand": "Last Bell Mysteries",
+      "operator": "last-bell-mysteries",
+      "status": "confirmed",
+      "basis": "disclosed",
+      "genres": [
+        "puzzle",
+        "mystery"
+      ],
+      "price": "free",
+      "platform": "chatgpt.site",
+      "evidence": [
+        {
+          "q": "An AI-assisted puzzle from Last Bell Mysteries.",
+          "g": "T1"
+        },
+        {
+          "q": "designer field 'Last Bell Mysteries (AI-assisted)'; no human name",
+          "g": "D"
+        },
+        {
+          "q": "chatgpt.site builder hosting serves both the product page and the cover image",
+          "g": "A"
+        },
+        {
+          "q": "'gpt'-suffixed mailbox",
+          "g": "D"
+        }
+      ],
+      "notes": "Tier 1 agent-run: AI-assisted attribution in both the designer field and the description; chatgpt.site parent new to the catalog; free pub-quiz handout with credit/no-resale terms. Removed 2026-12-30.",
+      "updated": "2026-12-30"
     }
   ]
 }

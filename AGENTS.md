@@ -4,13 +4,16 @@ Public tracker for AI-generated print-and-play projects: game entries, the opera
 
 ## Status
 
-- **Pre-go-live**: repo + remote exist (`mgonzalvez/ai-game-sniffer`); GitHub Pages enabled. CNAME stripped 2026-12-24 — the site serves directly at `mgonzalvez.github.io/ai-game-sniffer/` meanwhile; `sniff.gonzhome.us` DNS still pending. Re-add the `CNAME` file + the DNS record (go-live step 3) to restore the family domain.
+- **Live**: GitHub Pages at `mgonzalvez.github.io/ai-game-sniffer/` **and** the custom domain `ai-sniffer.gonzhome.us` (CNAME restored 2026-12-31; DNS resolves to GitHub Pages, HTTPS serving). The old `sniff.gonzhome.us` name was dropped — use `ai-sniffer.` everywhere.
+- **AI Game Detection Wizard** (`rubric-wizard.html`) is implemented and linked as the "AI detection" nav pill on every page. `rubric-wizard-plan.md` still says "PROPOSAL" — that status line is stale; the wizard shipped 2026-12-30.
+- `rprintandplay-submissions-plan.md` (r/printandplay megathread tracking) is a real proposal: **on hold until Martin shares the data** — do not build against it.
+- Data scale (as of 2026-12-31): 142 entries (all confirmed), 116 operators, 26 telltale signs, 5 submission batches.
 - Plan: `ai-game-sniffer-plan.md` (decisions locked 2026-12-24, all defaults approved).
 
 ## Architecture
 
-- Pages: `index.html` (home: intro + section index + status legend), `tracker.html` (filterable entry list with Detailed/Compact view toggle, persisted under `sniffer-view`), `operators.html`, `telltale-signs.html`, `submissions.html` (human-vs-AI submission trend by review batch), `method.html` (static). Shared family header (brand, Related Sites dropdown, theme toggle), page-nav pills with `aria-current`, and footer on every page.
-- `app.js` — ES module, one file for all pages. Fetches `data/*.json`, builds DOM with `createElement`/`textContent` only (never `innerHTML` with data strings); renderers guarded by element presence. Tracker filters: status select, genre chips (single-toggle), text search. Theme toggle persists under `sniffer-theme`; pre-render bootstrap in `<head>` prevents flash. Cross-page anchors: entries link to `operators.html#o-…`; operators and telltale examples link to `tracker.html#e-…`.
+- Pages: `index.html` (home: intro + section index + status legend), `tracker.html` (filterable entry list with Detailed/Compact view toggle, persisted under `sniffer-view`), `operators.html`, `telltale-signs.html`, `submissions.html` (human-vs-AI submission trend by review batch), `rubric-wizard.html` (interactive yes/no rubric guide with green→yellow→red signal meter; stateless, no verdict language), `method.html` (static). Shared family header (brand, Related Sites dropdown, theme toggle), page-nav pills with `aria-current`, and footer on every page.
+- `app.js` — ES module, one file for all data-driven pages; `wizard.js` + `wizard.css` are the wizard's own module (wizard.css is versioned like styles.css). Fetches `data/*.json`, builds DOM with `createElement`/`textContent` only (never `innerHTML` with data strings); renderers guarded by element presence. Tracker filters: status select, genre chips (single-toggle), text search. Theme toggle persists under `sniffer-theme`; pre-render bootstrap in `<head>` prevents flash. Cross-page anchors: entries link to `operators.html#o-…`; operators and telltale examples link to `tracker.html#e-…`.
 - `styles.css` — DESIGN-STANDARD token block verbatim + site components. Link is versioned (`?v=YYYYMMDD`) — bump whenever tokens/markup change together.
 - `favicon.svg` — stroke-based sniffer-nose mark (per-site identity, not tokenized — family convention).
 - `data/entries.json` — tracker entries. Schema: `id`, `title`, `brand`, `operator`, `status` (confirmed|suspected|cleared), `basis` (disclosed|removed), `genres[]`, `price` (optional), `platform`, `evidence[{q, g}]`, `notes` (optional), `updated` (YYYY-MM-DD). Evidence groups: `T1` = disclosure, `A`–`D` = marker groups (infrastructure / business model / language+format / identity), `note` = Martin's verbatim removal note, `obs` = observation (e.g. RDAP age).
@@ -35,18 +38,18 @@ Hand-editing: the JSON is the source of truth; one entity per line; ids are keba
 
 ## Testing
 
-- `node tools/validate.mjs` — data integrity + PII guard.
-- `node --check app.js` — syntax.
+- `node tools/validate.mjs` — data integrity + PII guard (last run 2026-12-31: 142 entries, clean).
+- `node --check app.js && node --check wizard.js` — syntax.
 - Anti-pattern greps per DESIGN-STANDARD §11: `gradient`, `violet`, `translateY(-`, `backdrop-filter` outside header/dropdown, `transition: all`, fractional `font-weight`, `...` in display strings (use `…`).
 - Local preview: `python3 -m http.server 8087` from the repo root (fetch() needs http://, not file://) → open `http://127.0.0.1:8087/index.html`.
 - No CI workflow yet.
 
-## Go-live checklist (Martin's steps)
+## Go-live checklist
 
-1. Create GitHub repo `mgonzalvez/ai-game-sniffer`; add remote; push on go-ahead.
-2. Enable GitHub Pages from `main` (repo root). (2026-12-24: CNAME stripped — site serves at the github.io path; see Status.)
-3. DNS: point `sniff.gonzhome.us` at GitHub Pages (CNAME record or the A/AAAA set GitHub Pages documents).
-4. Add AI Game Sniffer to the family Related Sites dropdowns on sibling sites (this site's dropdown already lists the family).
+1. ~~Create GitHub repo; add remote; push.~~ Done.
+2. ~~Enable GitHub Pages from `main` (repo root).~~ Done.
+3. ~~DNS for the family domain.~~ Done — as `ai-sniffer.gonzhome.us` (CNAME file + GitHub Pages DNS, verified 2026-12-31).
+4. **Open:** add AI Game Sniffer to the family Related Sites dropdowns on sibling sites (verified 2026-12-31: no sibling links here yet). This site's dropdown already lists the family.
 5. Cloudflare beacon: only if the site ever moves behind Cloudflare (family rule: beacons on Cloudflare-fronted domains only). Not needed on GitHub Pages.
 
 ## Known issues / phase 2
@@ -54,3 +57,6 @@ Hand-editing: the JSON is the source of truth; one entity per line; ids are keba
 - No per-entry standalone pages or OG tags (anchor links only) — add if sharing demands it.
 - No tip form (v1 read-only; footer mailto is the intake).
 - Telltale signs beyond puzzle/deduction/mystery get added as the catalog grows.
+- Related Sites dropdowns on sibling sites don't link here yet (go-live step 4).
+- r/printandplay megathread tracking is planned but on hold pending data (`rprintandplay-submissions-plan.md`).
+- The portfolio-root `websites/AGENTS.md` still says "CNAME stripped / sniff.gonzhome.us DNS pending" — stale; the domain is now `ai-sniffer.gonzhome.us` and live.

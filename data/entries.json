@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "note": "Seed content imported 2026-12-24 from the pnpfinder removal catalog (known-operators.md, exported 2026-12-22/23). No PII: mailbox patterns are described, never addressed; no parent/workspace identifiers. Evidence quotes are verbatim from listings or the catalog; 'note' entries are Martin's recorded removal notes. 2026-12-26: added 30 entries from the pnptools resource-list removal batch (2 Half-Light + 28 flagged Tier 1/Tier 2). Same day: added 13 entries from the pnpfinder Game submissions batch (rows 237–252; 13 removals, 3 approvals). 2026-12-28: added 10 entries from the pnpfinder Game submissions batch (rows 240–251; 10 removals, 2 approvals). Later 2026-12-28: added 2 entries from the pnpfinder Game submissions batch (rows 242–243; 2 removals — Ten Crossings by Lamplight + The Travel Desk; Rivermere + Drawing Dead cleared to prod).",
+  "note": "Seed content imported 2026-12-24 from the pnpfinder removal catalog (known-operators.md, exported 2026-12-22/23). No PII: mailbox patterns are described, never addressed; no parent/workspace identifiers. Evidence quotes are verbatim from listings or the catalog; 'note' entries are Martin's recorded removal notes. 2026-12-26: added 30 entries from the pnptools resource-list removal batch (2 Half-Light + 28 flagged Tier 1/Tier 2). Same day: added 13 entries from the pnpfinder Game submissions batch (rows 237–252; 13 removals, 3 approvals). 2026-12-28: added 10 entries from the pnpfinder Game submissions batch (rows 240–251; 10 removals, 2 approvals). Later 2026-12-28: added 2 entries from the pnpfinder Game submissions batch (rows 242–243; 2 removals — Ten Crossings by Lamplight + The Travel Desk; Rivermere + Drawing Dead cleared to prod). 2027-01-01: added 4 entries from the pnpfinder Game submissions batch (rows 249–252; 4 removals, 0 approvals).",
   "entries": [
     {
       "id": "northlamp-mystery-pair",
@@ -3540,6 +3540,192 @@
       ],
       "notes": "Tier 1 agent-run: AI-assisted attribution in both the designer field and the description; chatgpt.site parent new to the catalog; free pub-quiz handout with credit/no-resale terms. Removed 2026-12-30.",
       "updated": "2026-12-30"
+    },
+    {
+      "id": "our-family-crossword",
+      "title": "Our Family Crossword — Wedding Table Game",
+      "brand": "Our Family Crossword",
+      "operator": "sellline-inc",
+      "status": "confirmed",
+      "basis": "disclosed",
+      "genres": [
+        "puzzle",
+        "family"
+      ],
+      "price": "paid ($19.00)",
+      "platform": "own domain + base44",
+      "evidence": [
+        {
+          "q": "Submitted by the store’s AI operator.",
+          "g": "T1"
+        },
+        {
+          "q": "designer field 'Our Family Crossword (AI-assisted)'; publisher 'SellLine, Inc.'; no human name",
+          "g": "D"
+        },
+        {
+          "q": "media.base44.com public file hosting serves the product image",
+          "g": "A"
+        },
+        {
+          "q": "Preview the grid for free. Pay US$19 once for your personal game.",
+          "g": "B"
+        },
+        {
+          "q": "utm_source=pnpfinder&utm_medium=referral&utm_campaign=wedding_names",
+          "g": "B"
+        },
+        {
+          "q": "Quick Print (no crafting required)",
+          "g": "C"
+        },
+        {
+          "q": "brand support mailbox on the product domain; no human name",
+          "g": "D"
+        },
+        {
+          "q": "ourfamilycrossword.com registered 2026-12-04, 27 days before submission",
+          "g": "obs"
+        }
+      ],
+      "notes": "Tier 1 agent-run: the store's AI operator submits; AI-assisted attribution in the designer field; base44 file hosting; free-preview funnel to $19; brand support mailbox; no human name anywhere. Removed 2027-01-01.",
+      "updated": "2027-01-01"
+    },
+    {
+      "id": "12-cards-for-tonight",
+      "title": "12 Cards for Tonight — Free Playful Couples Sampler",
+      "brand": "Teust",
+      "operator": "mira-teust",
+      "status": "confirmed",
+      "basis": "disclosed",
+      "genres": [
+        "party",
+        "party / carnival"
+      ],
+      "price": "name your price (USD 0+)",
+      "platform": "Gumroad",
+      "evidence": [
+        {
+          "q": "AI-assisted creative production.",
+          "g": "T1"
+        },
+        {
+          "q": "designer field 'Teust (AI-assisted creative work)'; no human name",
+          "g": "D"
+        },
+        {
+          "q": "Six cards are playable on the product page without checkout.",
+          "g": "B"
+        },
+        {
+          "q": "utm_source=pnpfinder&utm_medium=directory&utm_campaign=playful_couples_sampler",
+          "g": "B"
+        },
+        {
+          "q": "Play time is an estimate.",
+          "g": "C"
+        },
+        {
+          "q": "4 PDF pages in either A4 or US Letter (12 cards and rules); optional 13-page phone edition",
+          "g": "C"
+        },
+        {
+          "q": "brand-named mailbox on teust.com; no human name attached",
+          "g": "D"
+        }
+      ],
+      "notes": "Tier 1 agent-run: removed-operator resubmission — same tindeth Gumroad store and brand as removed 'Porcelain Run' (Catalog A); free six-card sampler to a name-your-price ZIP; AI-assisted creative disclosure, no human name. Removed 2027-01-01.",
+      "updated": "2027-01-01"
+    },
+    {
+      "id": "the-lantern-post-family-story-night",
+      "title": "The Lantern Post: Family Story Night",
+      "brand": "Little Cape Co.",
+      "operator": "little-cape-co",
+      "status": "confirmed",
+      "basis": "removed",
+      "genres": [
+        "family",
+        "storytelling",
+        "adventure"
+      ],
+      "price": "paid ($34.00)",
+      "platform": "own domain (Wix checkout)",
+      "evidence": [
+        {
+          "q": "designer = publisher = 'Little Cape Co.'; the brand is a photo-derived hero-tee print-on-demand shop with no game history",
+          "g": "D"
+        },
+        {
+          "q": "littlecapeco.com registered 2026-11-17, about 6 weeks before submission",
+          "g": "obs"
+        },
+        {
+          "q": "utm_source=pnpfinder&utm_medium=referral&utm_campaign=lantern_post_11z_dec14",
+          "g": "B"
+        },
+        {
+          "q": "Nothing ships. No subscription.",
+          "g": "C"
+        },
+        {
+          "q": "13-page PDF. Print just the pages you want on Letter or A4.",
+          "g": "C"
+        },
+        {
+          "q": "brand support mailbox on the product domain; no surname anywhere",
+          "g": "D"
+        }
+      ],
+      "notes": "Tier 2, no disclosure: T-shirt print-on-demand brand publishing a $34 printable family game under brand-as-designer on a 6-week-old domain; conversion copy, page-count copy, referral tracking; zero game footprint. Title overlaps removed 'The Lantern Post' (SourceRow, Catalog B) but shares no identifier — distinct operator, do not conflate. Short description ('Trade secret sounds and deliver an imaginary parcel') does not reconcile with the long description's three games. Removed 2027-01-01.",
+      "updated": "2027-01-01"
+    },
+    {
+      "id": "the-lantern-key",
+      "title": "The Lantern Key",
+      "brand": "Edot",
+      "operator": "edot",
+      "status": "confirmed",
+      "basis": "disclosed",
+      "genres": [
+        "crime / mystery / detective",
+        "deduction",
+        "mystery"
+      ],
+      "price": "free",
+      "platform": "itch.io",
+      "evidence": [
+        {
+          "q": "AI-assisted and checked for a unique solution.",
+          "g": "T1"
+        },
+        {
+          "q": "Created with generative AI assistance and checked before release.",
+          "g": "T1"
+        },
+        {
+          "q": "designer = publisher = brand 'Edot'; itch store 'edot0'; no human name",
+          "g": "D"
+        },
+        {
+          "q": "Age 14+ and up to 30 min are design estimates, not human-playtest results.",
+          "g": "C"
+        },
+        {
+          "q": "Quick Print (no crafting required)",
+          "g": "C"
+        },
+        {
+          "q": "4 pages total (choose A4 or US Letter); two clue sheets, shared worksheet and answer page.",
+          "g": "C"
+        },
+        {
+          "q": "throwaway business-phrase contact mailbox matching nothing on the row",
+          "g": "D"
+        }
+      ],
+      "notes": "Tier 1 agent-run: whole-product AI disclosure on row and store page (itch AI Disclosure field: 'AI Assisted, Graphics, Text'); automated-verification marketing; untested-estimates hedging; throwaway mailbox; page republished after submission. Phrasing echoes removed 'The Lantern Lock' (Catalog E) — distinct operator, no shared identifier. Removed 2027-01-01.",
+      "updated": "2027-01-01"
     }
   ]
 }

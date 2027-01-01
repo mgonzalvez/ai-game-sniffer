@@ -101,8 +101,10 @@
       "id": "mira-teust",
       "brand": "Mira / Teust",
       "entries": [
-        "porcelain-run"
-      ]
+        "porcelain-run",
+        "12-cards-for-tonight"
+      ],
+      "patterns": "Same tindeth Gumroad store across both entries; AI-assisted disclosures with no human name; returned via the same store after the first removal."
     },
     {
       "id": "jordan-digiacomo",
@@ -947,6 +949,30 @@
         "the-spare-key"
       ],
       "patterns": "AI-assisted attribution in the designer field and description; chatgpt.site builder hosting serves product and cover; free handout with credit/resale terms; 'gpt'-suffixed mailbox."
+    },
+    {
+      "id": "sellline-inc",
+      "brand": "SellLine, Inc. / Our Family Crossword",
+      "entries": [
+        "our-family-crossword"
+      ],
+      "patterns": "Corporate publisher behind an AI-run store: 'Submitted by the store's AI operator'; base44 file hosting; free-preview funnel to a paid printable."
+    },
+    {
+      "id": "little-cape-co",
+      "brand": "Little Cape Co.",
+      "entries": [
+        "the-lantern-post-family-story-night"
+      ],
+      "patterns": "Photo-derived hero-tee print-on-demand brand publishing printables under brand-as-designer; 6-week-old domain; no game history."
+    },
+    {
+      "id": "edot",
+      "brand": "Edot",
+      "entries": [
+        "the-lantern-key"
+      ],
+      "patterns": "Brand-as-designer on itch.io with whole-product AI disclosure; automated-verification marketing; throwaway business-phrase contact mailbox."
     }
   ]
 }

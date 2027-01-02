@@ -7,7 +7,7 @@ Public tracker for AI-generated print-and-play projects: game entries, the opera
 - **Live**: GitHub Pages at `mgonzalvez.github.io/ai-game-sniffer/` **and** the custom domain `ai-sniffer.gonzhome.us` (CNAME restored 2026-12-31; DNS resolves to GitHub Pages, HTTPS serving). The old `sniff.gonzhome.us` name was dropped — use `ai-sniffer.` everywhere.
 - **AI Game Detection Wizard** (`rubric-wizard.html`) is implemented and linked as the "AI detection" nav pill on every page. `rubric-wizard-plan.md` still says "PROPOSAL" — that status line is stale; the wizard shipped 2026-12-30.
 - `rprintandplay-submissions-plan.md` (r/printandplay megathread tracking) is a real proposal: **on hold until Martin shares the data** — do not build against it.
-- Data scale (as of 2027-01-01): 146 entries (all confirmed), 119 operators, 26 telltale signs, 6 submission batches.
+- Data scale (as of 2027-01-02): 152 entries (all confirmed), 121 operators, 26 telltale signs, 7 submission batches.
 - Plan: `ai-game-sniffer-plan.md` (decisions locked 2026-12-24, all defaults approved).
 
 ## Architecture
@@ -38,7 +38,7 @@ Hand-editing: the JSON is the source of truth; one entity per line; ids are keba
 
 ## Testing
 
-- `node tools/validate.mjs` — data integrity + PII guard (last run 2027-01-01: 146 entries, clean).
+- `node tools/validate.mjs` — data integrity + PII guard (last run 2027-01-02: 152 entries, clean).
 - `node --check app.js && node --check wizard.js` — syntax.
 - Anti-pattern greps per DESIGN-STANDARD §11: `gradient`, `violet`, `translateY(-`, `backdrop-filter` outside header/dropdown, `transition: all`, fractional `font-weight`, `...` in display strings (use `…`).
 - Local preview: `python3 -m http.server 8087` from the repo root (fetch() needs http://, not file://) → open `http://127.0.0.1:8087/index.html`.

@@ -3726,6 +3726,278 @@
       ],
       "notes": "Tier 1 agent-run: whole-product AI disclosure on row and store page (itch AI Disclosure field: 'AI Assisted, Graphics, Text'); automated-verification marketing; untested-estimates hedging; throwaway mailbox; page republished after submission. Phrasing echoes removed 'The Lantern Lock' (Catalog E) — distinct operator, no shared identifier. Removed 2027-01-01.",
       "updated": "2027-01-01"
+    },
+    {
+      "id": "the-last-checkout",
+      "title": "The Last Checkout",
+      "brand": "Studio Editions",
+      "operator": "studio-editions",
+      "status": "confirmed",
+      "basis": "removed",
+      "genres": [
+        "crime / mystery / detective",
+        "deduction",
+        "storytelling"
+      ],
+      "price": "paid",
+      "platform": "Payhip",
+      "updated": "2027-01-02",
+      "evidence": [
+        {
+          "q": "designer = publisher = store 'Studio Editions'; Payhip $10 instant download; no human name",
+          "g": "D"
+        },
+        {
+          "q": "zero-reading gmail contact shared across all five Studio Editions products; address withheld per PII rule",
+          "g": "D"
+        },
+        {
+          "q": "Quick Print (no crafting required)",
+          "g": "C"
+        },
+        {
+          "q": "Includes a 10-page case file with a worksheet, a two-page hints and solution booklet",
+          "g": "C"
+        },
+        {
+          "q": "Allow about an hour.",
+          "g": "C"
+        },
+        {
+          "q": "an interactive offline edition of the same case",
+          "g": "B"
+        },
+        {
+          "q": "five products submitted in 48 minutes at uniform $10 with identical body-plus-four-page-guide structure; zero web footprint for the brand",
+          "g": "D"
+        }
+      ]
+    },
+    {
+      "id": "the-observatory-lockdown",
+      "title": "The Observatory Lockdown",
+      "brand": "Studio Editions",
+      "operator": "studio-editions",
+      "status": "confirmed",
+      "basis": "removed",
+      "genres": [
+        "puzzle",
+        "puzzle solving",
+        "pattern recognition"
+      ],
+      "price": "paid",
+      "platform": "Payhip",
+      "updated": "2027-01-02",
+      "evidence": [
+        {
+          "q": "designer = publisher = store 'Studio Editions'; Payhip $10 instant download; no human name",
+          "g": "D"
+        },
+        {
+          "q": "zero-reading gmail contact shared across all five Studio Editions products; address withheld per PII rule",
+          "g": "D"
+        },
+        {
+          "q": "Print eight single-sided pages in US Letter or A4. A separate four-page guide provides 14 hints and worked solutions.",
+          "g": "C"
+        },
+        {
+          "q": "Quick Print (no crafting required)",
+          "g": "C"
+        },
+        {
+          "q": "with a 35-minute target",
+          "g": "C"
+        },
+        {
+          "q": "an optional offline timer and code checker",
+          "g": "B"
+        },
+        {
+          "q": "five products submitted in 48 minutes at uniform $10 with identical body-plus-four-page-guide structure; zero web footprint for the brand",
+          "g": "D"
+        }
+      ]
+    },
+    {
+      "id": "operation-nightjar",
+      "title": "Operation Nightjar",
+      "brand": "Studio Editions",
+      "operator": "studio-editions",
+      "status": "confirmed",
+      "basis": "removed",
+      "genres": [
+        "puzzle",
+        "puzzle solving",
+        "pattern recognition"
+      ],
+      "price": "paid",
+      "platform": "Payhip",
+      "updated": "2027-01-02",
+      "evidence": [
+        {
+          "q": "designer = publisher = store 'Studio Editions'; Payhip $10 instant download; no human name",
+          "g": "D"
+        },
+        {
+          "q": "zero-reading gmail contact shared across all five Studio Editions products; address withheld per PII rule",
+          "g": "D"
+        },
+        {
+          "q": "Eight player sheets and a four-page host guide with worked answers.",
+          "g": "C"
+        },
+        {
+          "q": "Quick Print (no crafting required)",
+          "g": "C"
+        },
+        {
+          "q": "Allow about 25–40 minutes for the mission.",
+          "g": "C"
+        },
+        {
+          "q": "five products submitted in 48 minutes at uniform $10 with identical body-plus-four-page-guide structure; zero web footprint for the brand",
+          "g": "D"
+        }
+      ]
+    },
+    {
+      "id": "the-vanishing-canvas",
+      "title": "The Vanishing Canvas",
+      "brand": "Studio Editions",
+      "operator": "studio-editions",
+      "status": "confirmed",
+      "basis": "removed",
+      "genres": [
+        "crime / mystery / detective",
+        "deduction",
+        "puzzle solving"
+      ],
+      "price": "paid",
+      "platform": "Payhip",
+      "updated": "2027-01-02",
+      "evidence": [
+        {
+          "q": "designer = publisher = store 'Studio Editions'; Payhip $10 instant download; no human name",
+          "g": "D"
+        },
+        {
+          "q": "zero-reading gmail contact shared across all five Studio Editions products; address withheld per PII rule",
+          "g": "D"
+        },
+        {
+          "q": "Eight case pages with illustrated evidence, two logic grids and a case report.",
+          "g": "C"
+        },
+        {
+          "q": "Quick Print (no crafting required)",
+          "g": "C"
+        },
+        {
+          "q": "Allow about 40–60 minutes.",
+          "g": "C"
+        },
+        {
+          "q": "five products submitted in 48 minutes at uniform $10 with identical body-plus-four-page-guide structure; zero web footprint for the brand",
+          "g": "D"
+        }
+      ]
+    },
+    {
+      "id": "little-sprout",
+      "title": "Little Sprout",
+      "brand": "Studio Editions",
+      "operator": "studio-editions",
+      "status": "confirmed",
+      "basis": "removed",
+      "genres": [
+        "party / carnival",
+        "memory",
+        "bingo"
+      ],
+      "price": "paid",
+      "platform": "Payhip",
+      "updated": "2027-01-02",
+      "evidence": [
+        {
+          "q": "designer = publisher = store 'Studio Editions'; Payhip $10 instant download; no human name",
+          "g": "D"
+        },
+        {
+          "q": "zero-reading gmail contact shared across all five Studio Editions products; address withheld per PII rule",
+          "g": "D"
+        },
+        {
+          "q": "Eleven individual game sheets plus 30 distinct bingo boards, two to a page.",
+          "g": "C"
+        },
+        {
+          "q": "Quick Print (no crafting required)",
+          "g": "C"
+        },
+        {
+          "q": "Allow roughly 20–40 minutes for a selection of games.",
+          "g": "C"
+        },
+        {
+          "q": "baby-shower party bundle echoes removed 'The Baby Shower Social' — pattern only, no shared identifier",
+          "g": "D"
+        },
+        {
+          "q": "five products submitted in 48 minutes at uniform $10 with identical body-plus-four-page-guide structure; zero web footprint for the brand",
+          "g": "D"
+        }
+      ]
+    },
+    {
+      "id": "the-missing-weekend",
+      "title": "The Missing Weekend",
+      "brand": "LJIC Digital Studio",
+      "operator": "ljic-digital-studio",
+      "status": "confirmed",
+      "basis": "disclosed",
+      "genres": [
+        "crime / mystery / detective",
+        "deduction",
+        "puzzle solving"
+      ],
+      "price": "paid",
+      "platform": "Etsy + itch.io + own site",
+      "updated": "2027-01-02",
+      "evidence": [
+        {
+          "q": "AI-assisted artwork and creative development; digital download only.",
+          "g": "T1"
+        },
+        {
+          "q": "LJIC Digital Studio = removed operator: same brand as 'The Missing Letter' (Little Studio, Catalog F, removed); 'Missing' title family reused",
+          "g": "D"
+        },
+        {
+          "q": "designer = publisher = brand; no human name on row or product page",
+          "g": "D"
+        },
+        {
+          "q": "ljicinvestments.com registered 2026-11-25 (~5 weeks pre-submission); ljicdigitalstudio.itch.io + Etsy listing; product page is an Etsy funnel",
+          "g": "D"
+        },
+        {
+          "q": "Estimated 30–60 minutes; play time varies.",
+          "g": "C"
+        },
+        {
+          "q": "30 total pages (instructions, evidence, optional hints and separate solution)",
+          "g": "C"
+        },
+        {
+          "q": "Quick Print (no crafting required)",
+          "g": "C"
+        },
+        {
+          "q": "brand-domain contact mailbox (ljic@), no human name",
+          "g": "D"
+        }
+      ]
     }
   ]
 }

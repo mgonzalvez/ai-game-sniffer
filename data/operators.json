@@ -973,6 +973,26 @@
         "the-lantern-key"
       ],
       "patterns": "Brand-as-designer on itch.io with whole-product AI disclosure; automated-verification marketing; throwaway business-phrase contact mailbox."
+    },
+    {
+      "id": "studio-editions",
+      "brand": "Studio Editions",
+      "entries": [
+        "the-last-checkout",
+        "the-observatory-lockdown",
+        "operation-nightjar",
+        "the-vanishing-canvas",
+        "little-sprout"
+      ],
+      "patterns": "Payhip-only instant-download brand with zero web footprint: no domain, no store name anywhere, shared contact is a zero-reading gmail address with zero footprint (address withheld per PII rule). Five products in one evening at uniform $10 with identical body-plus-four-page-guide structure and copy templates; designer = publisher = store; no human name; no AI disclosure and no utm tracking on any row; Payhip product pages behind Cloudflare (unverifiable)."
+    },
+    {
+      "id": "ljic-digital-studio",
+      "brand": "LJIC Digital Studio",
+      "entries": [
+        "the-missing-weekend"
+      ],
+      "patterns": "Removed-operator resubmission: same brand as 'The Missing Letter' (Little Studio / LJIC Digital Studio, Catalog F, removed); reuses the 'Missing' title family. New infrastructure after removal: ljicinvestments.com (registered 2026-11-25) + ljicdigitalstudio.itch.io + Etsy listing; product page is an Etsy funnel. AI-assisted artwork disclosure with no human name; brand-domain contact mailbox (ljic@), no human name."
     }
   ]
 }

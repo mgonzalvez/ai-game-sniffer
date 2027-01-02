@@ -123,6 +123,7 @@ const QUESTIONS = [
       "Page-count and “low-ink edition” copy, like a print spec sheet",
       "Eight or more languages crammed into a short PDF",
       "Numbers that contradict each other between sections",
+      "Formulaic naming — “The Missing…”, “The … Hunt”, or lantern-and-midnight words reused across listings",
     ],
   },
   {
